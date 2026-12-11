@@ -1,0 +1,9 @@
+cohort,comparison,metric,people,difference,ci95_low,ci95_high
+Broward,XGBoost minus Logistic,Brier score,1543,-0.0054678405,-0.0086206923,-0.0023154898
+Broward,XGBoost minus Logistic,FPR at primary flag rate,841,-0.0095124851,-0.024337265,0.0058558366
+Broward,XGBoost minus Logistic,FNR at primary flag rate,702,-0.0071225071,-0.03207829,0.016301183
+Broward,XGBoost minus Logistic,ROC AUC,1543,0.011750866,0.0034301732,0.020299039
+Georgia,XGBoost minus Logistic,Brier score,7807,-0.0013471794,-0.0023740454,-0.0002948754
+Georgia,XGBoost minus Logistic,FPR at primary flag rate,4146,0.011095031,0.0026614889,0.018895566
+Georgia,XGBoost minus Logistic,FNR at primary flag rate,3661,-0.019939907,-0.030624086,-0.0096530958
+Georgia,XGBoost minus Logistic,ROC AUC,7807,0.0043867954,0.0006593732,0.0084190713

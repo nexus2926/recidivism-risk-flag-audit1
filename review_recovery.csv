@@ -1,0 +1,1261 @@
+cohort,model,scenario_family,flag_rate_target,group,people,eligible_people,eligible_opportunities,induced_flags,removed_flags,unique_affected_people,induced_per_1000_opportunities,strategy,budget,recovery_rate,ci95_low,ci95_high,recovered_flags_equivalent
+Broward,Logistic,primary,0.25,overall,1543,1543,7461,278,130,171,37.260421,Random,1,0.25,0.25,0.25,69.5
+Broward,Logistic,primary,0.25,overall,1543,1543,7461,278,130,171,37.260421,Random,2,0.5,0.5,0.5,139
+Broward,Logistic,primary,0.25,overall,1543,1543,7461,278,130,171,37.260421,Random,4,1,1,1,278
+Broward,Logistic,primary,0.25,overall,1543,1543,7461,278,130,171,37.260421,Fixed checklist,1,0.37410072,0.34396609,0.40068554,104
+Broward,Logistic,primary,0.25,overall,1543,1543,7461,278,130,171,37.260421,Fixed checklist,2,0.37410072,0.34396609,0.40068554,104
+Broward,Logistic,primary,0.25,overall,1543,1543,7461,278,130,171,37.260421,Fixed checklist,4,1,1,1,278
+Broward,Logistic,primary,0.25,overall,1543,1543,7461,278,130,171,37.260421,Validation checklist,1,0.37410072,0.34396609,0.40068554,104
+Broward,Logistic,primary,0.25,overall,1543,1543,7461,278,130,171,37.260421,Validation checklist,2,0.38489209,0.354009,0.41241323,107
+Broward,Logistic,primary,0.25,overall,1543,1543,7461,278,130,171,37.260421,Validation checklist,4,1,1,1,278
+Broward,Logistic,primary,0.25,overall,1543,1543,7461,278,130,171,37.260421,SHAP,1,0.65827338,0.60791367,0.70588836,183
+Broward,Logistic,primary,0.25,overall,1543,1543,7461,278,130,171,37.260421,SHAP,2,0.98920863,0.97646761,1,275
+Broward,Logistic,primary,0.25,overall,1543,1543,7461,278,130,171,37.260421,SHAP,4,1,1,1,278
+Broward,Logistic,primary,0.25,overall,1543,1543,7461,278,130,171,37.260421,Threshold sensitivity,1,0.91366906,0.88093854,0.94672248,254
+Broward,Logistic,primary,0.25,overall,1543,1543,7461,278,130,171,37.260421,Threshold sensitivity,2,0.99280576,0.98175015,1,276
+Broward,Logistic,primary,0.25,overall,1543,1543,7461,278,130,171,37.260421,Threshold sensitivity,4,1,1,1,278
+Broward,Logistic,primary,0.25,Race | African-American,798,798,3952,178,81,107,45.040486,Random,1,0.25,0.25,0.25,44.5
+Broward,Logistic,primary,0.25,Race | African-American,798,798,3952,178,81,107,45.040486,Random,2,0.5,0.5,0.5,89
+Broward,Logistic,primary,0.25,Race | African-American,798,798,3952,178,81,107,45.040486,Random,4,1,1,1,178
+Broward,Logistic,primary,0.25,Race | African-American,798,798,3952,178,81,107,45.040486,Fixed checklist,1,0.38202247,0.34693878,0.41340916,68
+Broward,Logistic,primary,0.25,Race | African-American,798,798,3952,178,81,107,45.040486,Fixed checklist,2,0.38202247,0.34693878,0.41340916,68
+Broward,Logistic,primary,0.25,Race | African-American,798,798,3952,178,81,107,45.040486,Fixed checklist,4,1,1,1,178
+Broward,Logistic,primary,0.25,Race | African-American,798,798,3952,178,81,107,45.040486,Validation checklist,1,0.38202247,0.34693878,0.41340916,68
+Broward,Logistic,primary,0.25,Race | African-American,798,798,3952,178,81,107,45.040486,Validation checklist,2,0.3988764,0.35849057,0.43169399,71
+Broward,Logistic,primary,0.25,Race | African-American,798,798,3952,178,81,107,45.040486,Validation checklist,4,1,1,1,178
+Broward,Logistic,primary,0.25,Race | African-American,798,798,3952,178,81,107,45.040486,SHAP,1,0.65168539,0.58856303,0.71353282,116
+Broward,Logistic,primary,0.25,Race | African-American,798,798,3952,178,81,107,45.040486,SHAP,2,0.98314607,0.96318938,1,175
+Broward,Logistic,primary,0.25,Race | African-American,798,798,3952,178,81,107,45.040486,SHAP,4,1,1,1,178
+Broward,Logistic,primary,0.25,Race | African-American,798,798,3952,178,81,107,45.040486,Threshold sensitivity,1,0.89325843,0.84655067,0.93828107,159
+Broward,Logistic,primary,0.25,Race | African-American,798,798,3952,178,81,107,45.040486,Threshold sensitivity,2,0.98876404,0.97058824,1,176
+Broward,Logistic,primary,0.25,Race | African-American,798,798,3952,178,81,107,45.040486,Threshold sensitivity,4,1,1,1,178
+Broward,Logistic,primary,0.25,Race | Caucasian,532,532,2520,66,40,43,26.190476,Random,1,0.25,0.25,0.25,16.5
+Broward,Logistic,primary,0.25,Race | Caucasian,532,532,2520,66,40,43,26.190476,Random,2,0.5,0.5,0.5,33
+Broward,Logistic,primary,0.25,Race | Caucasian,532,532,2520,66,40,43,26.190476,Random,4,1,1,1,66
+Broward,Logistic,primary,0.25,Race | Caucasian,532,532,2520,66,40,43,26.190476,Fixed checklist,1,0.34848485,0.27586207,0.40659806,23
+Broward,Logistic,primary,0.25,Race | Caucasian,532,532,2520,66,40,43,26.190476,Fixed checklist,2,0.34848485,0.27586207,0.40659806,23
+Broward,Logistic,primary,0.25,Race | Caucasian,532,532,2520,66,40,43,26.190476,Fixed checklist,4,1,1,1,66
+Broward,Logistic,primary,0.25,Race | Caucasian,532,532,2520,66,40,43,26.190476,Validation checklist,1,0.34848485,0.27586207,0.40659806,23
+Broward,Logistic,primary,0.25,Race | Caucasian,532,532,2520,66,40,43,26.190476,Validation checklist,2,0.34848485,0.27586207,0.40659806,23
+Broward,Logistic,primary,0.25,Race | Caucasian,532,532,2520,66,40,43,26.190476,Validation checklist,4,1,1,1,66
+Broward,Logistic,primary,0.25,Race | Caucasian,532,532,2520,66,40,43,26.190476,SHAP,1,0.71212121,0.61288677,0.81082356,47
+Broward,Logistic,primary,0.25,Race | Caucasian,532,532,2520,66,40,43,26.190476,SHAP,2,1,1,1,66
+Broward,Logistic,primary,0.25,Race | Caucasian,532,532,2520,66,40,43,26.190476,SHAP,4,1,1,1,66
+Broward,Logistic,primary,0.25,Race | Caucasian,532,532,2520,66,40,43,26.190476,Threshold sensitivity,1,0.93939394,0.87670174,0.98611111,62
+Broward,Logistic,primary,0.25,Race | Caucasian,532,532,2520,66,40,43,26.190476,Threshold sensitivity,2,1,1,1,66
+Broward,Logistic,primary,0.25,Race | Caucasian,532,532,2520,66,40,43,26.190476,Threshold sensitivity,4,1,1,1,66
+Broward,Logistic,primary,0.25,Race | Hispanic,129,129,608,24,8,15,39.473684,Random,1,0.25,,,6
+Broward,Logistic,primary,0.25,Race | Hispanic,129,129,608,24,8,15,39.473684,Random,2,0.5,,,12
+Broward,Logistic,primary,0.25,Race | Hispanic,129,129,608,24,8,15,39.473684,Random,4,1,,,24
+Broward,Logistic,primary,0.25,Race | Hispanic,129,129,608,24,8,15,39.473684,Fixed checklist,1,0.375,,,9
+Broward,Logistic,primary,0.25,Race | Hispanic,129,129,608,24,8,15,39.473684,Fixed checklist,2,0.375,,,9
+Broward,Logistic,primary,0.25,Race | Hispanic,129,129,608,24,8,15,39.473684,Fixed checklist,4,1,,,24
+Broward,Logistic,primary,0.25,Race | Hispanic,129,129,608,24,8,15,39.473684,Validation checklist,1,0.375,,,9
+Broward,Logistic,primary,0.25,Race | Hispanic,129,129,608,24,8,15,39.473684,Validation checklist,2,0.375,,,9
+Broward,Logistic,primary,0.25,Race | Hispanic,129,129,608,24,8,15,39.473684,Validation checklist,4,1,,,24
+Broward,Logistic,primary,0.25,Race | Hispanic,129,129,608,24,8,15,39.473684,SHAP,1,0.5,,,12
+Broward,Logistic,primary,0.25,Race | Hispanic,129,129,608,24,8,15,39.473684,SHAP,2,1,,,24
+Broward,Logistic,primary,0.25,Race | Hispanic,129,129,608,24,8,15,39.473684,SHAP,4,1,,,24
+Broward,Logistic,primary,0.25,Race | Hispanic,129,129,608,24,8,15,39.473684,Threshold sensitivity,1,0.95833333,,,23
+Broward,Logistic,primary,0.25,Race | Hispanic,129,129,608,24,8,15,39.473684,Threshold sensitivity,2,1,,,24
+Broward,Logistic,primary,0.25,Race | Hispanic,129,129,608,24,8,15,39.473684,Threshold sensitivity,4,1,,,24
+Broward,Logistic,primary,0.25,Race | Other,78,78,353,8,1,5,22.66289,Random,1,0.25,,,2
+Broward,Logistic,primary,0.25,Race | Other,78,78,353,8,1,5,22.66289,Random,2,0.5,,,4
+Broward,Logistic,primary,0.25,Race | Other,78,78,353,8,1,5,22.66289,Random,4,1,,,8
+Broward,Logistic,primary,0.25,Race | Other,78,78,353,8,1,5,22.66289,Fixed checklist,1,0.375,,,3
+Broward,Logistic,primary,0.25,Race | Other,78,78,353,8,1,5,22.66289,Fixed checklist,2,0.375,,,3
+Broward,Logistic,primary,0.25,Race | Other,78,78,353,8,1,5,22.66289,Fixed checklist,4,1,,,8
+Broward,Logistic,primary,0.25,Race | Other,78,78,353,8,1,5,22.66289,Validation checklist,1,0.375,,,3
+Broward,Logistic,primary,0.25,Race | Other,78,78,353,8,1,5,22.66289,Validation checklist,2,0.375,,,3
+Broward,Logistic,primary,0.25,Race | Other,78,78,353,8,1,5,22.66289,Validation checklist,4,1,,,8
+Broward,Logistic,primary,0.25,Race | Other,78,78,353,8,1,5,22.66289,SHAP,1,0.875,,,7
+Broward,Logistic,primary,0.25,Race | Other,78,78,353,8,1,5,22.66289,SHAP,2,1,,,8
+Broward,Logistic,primary,0.25,Race | Other,78,78,353,8,1,5,22.66289,SHAP,4,1,,,8
+Broward,Logistic,primary,0.25,Race | Other,78,78,353,8,1,5,22.66289,Threshold sensitivity,1,1,,,8
+Broward,Logistic,primary,0.25,Race | Other,78,78,353,8,1,5,22.66289,Threshold sensitivity,2,1,,,8
+Broward,Logistic,primary,0.25,Race | Other,78,78,353,8,1,5,22.66289,Threshold sensitivity,4,1,,,8
+Broward,Logistic,primary,0.25,Sex or gender | Female,300,300,1397,49,20,28,35.075161,Random,1,0.25,,,12.25
+Broward,Logistic,primary,0.25,Sex or gender | Female,300,300,1397,49,20,28,35.075161,Random,2,0.5,,,24.5
+Broward,Logistic,primary,0.25,Sex or gender | Female,300,300,1397,49,20,28,35.075161,Random,4,1,,,49
+Broward,Logistic,primary,0.25,Sex or gender | Female,300,300,1397,49,20,28,35.075161,Fixed checklist,1,0.42857143,,,21
+Broward,Logistic,primary,0.25,Sex or gender | Female,300,300,1397,49,20,28,35.075161,Fixed checklist,2,0.42857143,,,21
+Broward,Logistic,primary,0.25,Sex or gender | Female,300,300,1397,49,20,28,35.075161,Fixed checklist,4,1,,,49
+Broward,Logistic,primary,0.25,Sex or gender | Female,300,300,1397,49,20,28,35.075161,Validation checklist,1,0.42857143,,,21
+Broward,Logistic,primary,0.25,Sex or gender | Female,300,300,1397,49,20,28,35.075161,Validation checklist,2,0.42857143,,,21
+Broward,Logistic,primary,0.25,Sex or gender | Female,300,300,1397,49,20,28,35.075161,Validation checklist,4,1,,,49
+Broward,Logistic,primary,0.25,Sex or gender | Female,300,300,1397,49,20,28,35.075161,SHAP,1,0.81632653,,,40
+Broward,Logistic,primary,0.25,Sex or gender | Female,300,300,1397,49,20,28,35.075161,SHAP,2,1,,,49
+Broward,Logistic,primary,0.25,Sex or gender | Female,300,300,1397,49,20,28,35.075161,SHAP,4,1,,,49
+Broward,Logistic,primary,0.25,Sex or gender | Female,300,300,1397,49,20,28,35.075161,Threshold sensitivity,1,0.97959184,,,48
+Broward,Logistic,primary,0.25,Sex or gender | Female,300,300,1397,49,20,28,35.075161,Threshold sensitivity,2,1,,,49
+Broward,Logistic,primary,0.25,Sex or gender | Female,300,300,1397,49,20,28,35.075161,Threshold sensitivity,4,1,,,49
+Broward,Logistic,primary,0.25,Sex or gender | Male,1243,1243,6064,229,110,143,37.763852,Random,1,0.25,0.25,0.25,57.25
+Broward,Logistic,primary,0.25,Sex or gender | Male,1243,1243,6064,229,110,143,37.763852,Random,2,0.5,0.5,0.5,114.5
+Broward,Logistic,primary,0.25,Sex or gender | Male,1243,1243,6064,229,110,143,37.763852,Random,4,1,1,1,229
+Broward,Logistic,primary,0.25,Sex or gender | Male,1243,1243,6064,229,110,143,37.763852,Fixed checklist,1,0.36244541,0.32982197,0.39230769,83
+Broward,Logistic,primary,0.25,Sex or gender | Male,1243,1243,6064,229,110,143,37.763852,Fixed checklist,2,0.36244541,0.32982197,0.39230769,83
+Broward,Logistic,primary,0.25,Sex or gender | Male,1243,1243,6064,229,110,143,37.763852,Fixed checklist,4,1,1,1,229
+Broward,Logistic,primary,0.25,Sex or gender | Male,1243,1243,6064,229,110,143,37.763852,Validation checklist,1,0.36244541,0.32982197,0.39230769,83
+Broward,Logistic,primary,0.25,Sex or gender | Male,1243,1243,6064,229,110,143,37.763852,Validation checklist,2,0.37554585,0.34030628,0.40769231,86
+Broward,Logistic,primary,0.25,Sex or gender | Male,1243,1243,6064,229,110,143,37.763852,Validation checklist,4,1,1,1,229
+Broward,Logistic,primary,0.25,Sex or gender | Male,1243,1243,6064,229,110,143,37.763852,SHAP,1,0.62445415,0.56999051,0.68,143
+Broward,Logistic,primary,0.25,Sex or gender | Male,1243,1243,6064,229,110,143,37.763852,SHAP,2,0.98689956,0.97095133,1,226
+Broward,Logistic,primary,0.25,Sex or gender | Male,1243,1243,6064,229,110,143,37.763852,SHAP,4,1,1,1,229
+Broward,Logistic,primary,0.25,Sex or gender | Male,1243,1243,6064,229,110,143,37.763852,Threshold sensitivity,1,0.89956332,0.86016784,0.93782957,206
+Broward,Logistic,primary,0.25,Sex or gender | Male,1243,1243,6064,229,110,143,37.763852,Threshold sensitivity,2,0.99126638,0.97797113,1,227
+Broward,Logistic,primary,0.25,Sex or gender | Male,1243,1243,6064,229,110,143,37.763852,Threshold sensitivity,4,1,1,1,229
+Broward,Logistic,stress_magnitude,0.25,overall,1543,1543,7000,683,173,433,97.571429,Random,1,0.25,,,170.75
+Broward,Logistic,stress_magnitude,0.25,overall,1543,1543,7000,683,173,433,97.571429,Random,2,0.5,,,341.5
+Broward,Logistic,stress_magnitude,0.25,overall,1543,1543,7000,683,173,433,97.571429,Random,4,1,,,683
+Broward,Logistic,stress_magnitude,0.25,overall,1543,1543,7000,683,173,433,97.571429,Fixed checklist,1,0.36603221,,,250
+Broward,Logistic,stress_magnitude,0.25,overall,1543,1543,7000,683,173,433,97.571429,Fixed checklist,2,0.36603221,,,250
+Broward,Logistic,stress_magnitude,0.25,overall,1543,1543,7000,683,173,433,97.571429,Fixed checklist,4,1,,,683
+Broward,Logistic,stress_magnitude,0.25,overall,1543,1543,7000,683,173,433,97.571429,Validation checklist,1,0.36603221,,,250
+Broward,Logistic,stress_magnitude,0.25,overall,1543,1543,7000,683,173,433,97.571429,Validation checklist,2,0.36603221,,,250
+Broward,Logistic,stress_magnitude,0.25,overall,1543,1543,7000,683,173,433,97.571429,Validation checklist,4,1,,,683
+Broward,Logistic,stress_magnitude,0.25,overall,1543,1543,7000,683,173,433,97.571429,SHAP,1,0.79502196,,,543
+Broward,Logistic,stress_magnitude,0.25,overall,1543,1543,7000,683,173,433,97.571429,SHAP,2,1,,,683
+Broward,Logistic,stress_magnitude,0.25,overall,1543,1543,7000,683,173,433,97.571429,SHAP,4,1,,,683
+Broward,Logistic,stress_magnitude,0.25,overall,1543,1543,7000,683,173,433,97.571429,Threshold sensitivity,1,0.96486091,,,659
+Broward,Logistic,stress_magnitude,0.25,overall,1543,1543,7000,683,173,433,97.571429,Threshold sensitivity,2,1,,,683
+Broward,Logistic,stress_magnitude,0.25,overall,1543,1543,7000,683,173,433,97.571429,Threshold sensitivity,4,1,,,683
+Broward,Logistic,stress_pair,0.25,overall,1543,107,117,3,0,3,25.641026,Random,1,0.25,,,0.75
+Broward,Logistic,stress_pair,0.25,overall,1543,107,117,3,0,3,25.641026,Random,2,0.5,,,1.5
+Broward,Logistic,stress_pair,0.25,overall,1543,107,117,3,0,3,25.641026,Random,4,1,,,3
+Broward,Logistic,stress_pair,0.25,overall,1543,107,117,3,0,3,25.641026,Fixed checklist,1,0,,,0
+Broward,Logistic,stress_pair,0.25,overall,1543,107,117,3,0,3,25.641026,Fixed checklist,2,0,,,0
+Broward,Logistic,stress_pair,0.25,overall,1543,107,117,3,0,3,25.641026,Fixed checklist,4,1,,,3
+Broward,Logistic,stress_pair,0.25,overall,1543,107,117,3,0,3,25.641026,Validation checklist,1,0,,,0
+Broward,Logistic,stress_pair,0.25,overall,1543,107,117,3,0,3,25.641026,Validation checklist,2,1,,,3
+Broward,Logistic,stress_pair,0.25,overall,1543,107,117,3,0,3,25.641026,Validation checklist,4,1,,,3
+Broward,Logistic,stress_pair,0.25,overall,1543,107,117,3,0,3,25.641026,SHAP,1,0,,,0
+Broward,Logistic,stress_pair,0.25,overall,1543,107,117,3,0,3,25.641026,SHAP,2,0,,,0
+Broward,Logistic,stress_pair,0.25,overall,1543,107,117,3,0,3,25.641026,SHAP,4,1,,,3
+Broward,Logistic,stress_pair,0.25,overall,1543,107,117,3,0,3,25.641026,Threshold sensitivity,1,0,,,0
+Broward,Logistic,stress_pair,0.25,overall,1543,107,117,3,0,3,25.641026,Threshold sensitivity,2,0.33333333,,,1
+Broward,Logistic,stress_pair,0.25,overall,1543,107,117,3,0,3,25.641026,Threshold sensitivity,4,1,,,3
+Broward,Logistic,primary,0.15,overall,1543,1543,7461,124,56,77,16.619756,Random,1,0.25,,,31
+Broward,Logistic,primary,0.15,overall,1543,1543,7461,124,56,77,16.619756,Random,2,0.5,,,62
+Broward,Logistic,primary,0.15,overall,1543,1543,7461,124,56,77,16.619756,Random,4,1,,,124
+Broward,Logistic,primary,0.15,overall,1543,1543,7461,124,56,77,16.619756,Fixed checklist,1,0.37096774,,,46
+Broward,Logistic,primary,0.15,overall,1543,1543,7461,124,56,77,16.619756,Fixed checklist,2,0.37096774,,,46
+Broward,Logistic,primary,0.15,overall,1543,1543,7461,124,56,77,16.619756,Fixed checklist,4,1,,,124
+Broward,Logistic,primary,0.15,overall,1543,1543,7461,124,56,77,16.619756,Validation checklist,1,0.37096774,,,46
+Broward,Logistic,primary,0.15,overall,1543,1543,7461,124,56,77,16.619756,Validation checklist,2,0.37903226,,,47
+Broward,Logistic,primary,0.15,overall,1543,1543,7461,124,56,77,16.619756,Validation checklist,4,1,,,124
+Broward,Logistic,primary,0.15,overall,1543,1543,7461,124,56,77,16.619756,SHAP,1,0.47580645,,,59
+Broward,Logistic,primary,0.15,overall,1543,1543,7461,124,56,77,16.619756,SHAP,2,0.99193548,,,123
+Broward,Logistic,primary,0.15,overall,1543,1543,7461,124,56,77,16.619756,SHAP,4,1,,,124
+Broward,Logistic,primary,0.15,overall,1543,1543,7461,124,56,77,16.619756,Threshold sensitivity,1,0.90322581,,,112
+Broward,Logistic,primary,0.15,overall,1543,1543,7461,124,56,77,16.619756,Threshold sensitivity,2,1,,,124
+Broward,Logistic,primary,0.15,overall,1543,1543,7461,124,56,77,16.619756,Threshold sensitivity,4,1,,,124
+Broward,Logistic,stress_magnitude,0.15,overall,1543,1543,7000,328,94,208,46.857143,Random,1,0.25,,,82
+Broward,Logistic,stress_magnitude,0.15,overall,1543,1543,7000,328,94,208,46.857143,Random,2,0.5,,,164
+Broward,Logistic,stress_magnitude,0.15,overall,1543,1543,7000,328,94,208,46.857143,Random,4,1,,,328
+Broward,Logistic,stress_magnitude,0.15,overall,1543,1543,7000,328,94,208,46.857143,Fixed checklist,1,0.36585366,,,120
+Broward,Logistic,stress_magnitude,0.15,overall,1543,1543,7000,328,94,208,46.857143,Fixed checklist,2,0.36585366,,,120
+Broward,Logistic,stress_magnitude,0.15,overall,1543,1543,7000,328,94,208,46.857143,Fixed checklist,4,1,,,328
+Broward,Logistic,stress_magnitude,0.15,overall,1543,1543,7000,328,94,208,46.857143,Validation checklist,1,0.36585366,,,120
+Broward,Logistic,stress_magnitude,0.15,overall,1543,1543,7000,328,94,208,46.857143,Validation checklist,2,0.36585366,,,120
+Broward,Logistic,stress_magnitude,0.15,overall,1543,1543,7000,328,94,208,46.857143,Validation checklist,4,1,,,328
+Broward,Logistic,stress_magnitude,0.15,overall,1543,1543,7000,328,94,208,46.857143,SHAP,1,0.79268293,,,260
+Broward,Logistic,stress_magnitude,0.15,overall,1543,1543,7000,328,94,208,46.857143,SHAP,2,1,,,328
+Broward,Logistic,stress_magnitude,0.15,overall,1543,1543,7000,328,94,208,46.857143,SHAP,4,1,,,328
+Broward,Logistic,stress_magnitude,0.15,overall,1543,1543,7000,328,94,208,46.857143,Threshold sensitivity,1,0.89329268,,,293
+Broward,Logistic,stress_magnitude,0.15,overall,1543,1543,7000,328,94,208,46.857143,Threshold sensitivity,2,1,,,328
+Broward,Logistic,stress_magnitude,0.15,overall,1543,1543,7000,328,94,208,46.857143,Threshold sensitivity,4,1,,,328
+Broward,Logistic,stress_pair,0.15,overall,1543,107,117,1,0,1,8.5470085,Random,1,0.25,,,0.25
+Broward,Logistic,stress_pair,0.15,overall,1543,107,117,1,0,1,8.5470085,Random,2,0.5,,,0.5
+Broward,Logistic,stress_pair,0.15,overall,1543,107,117,1,0,1,8.5470085,Random,4,1,,,1
+Broward,Logistic,stress_pair,0.15,overall,1543,107,117,1,0,1,8.5470085,Fixed checklist,1,0,,,0
+Broward,Logistic,stress_pair,0.15,overall,1543,107,117,1,0,1,8.5470085,Fixed checklist,2,0,,,0
+Broward,Logistic,stress_pair,0.15,overall,1543,107,117,1,0,1,8.5470085,Fixed checklist,4,1,,,1
+Broward,Logistic,stress_pair,0.15,overall,1543,107,117,1,0,1,8.5470085,Validation checklist,1,0,,,0
+Broward,Logistic,stress_pair,0.15,overall,1543,107,117,1,0,1,8.5470085,Validation checklist,2,1,,,1
+Broward,Logistic,stress_pair,0.15,overall,1543,107,117,1,0,1,8.5470085,Validation checklist,4,1,,,1
+Broward,Logistic,stress_pair,0.15,overall,1543,107,117,1,0,1,8.5470085,SHAP,1,0,,,0
+Broward,Logistic,stress_pair,0.15,overall,1543,107,117,1,0,1,8.5470085,SHAP,2,0,,,0
+Broward,Logistic,stress_pair,0.15,overall,1543,107,117,1,0,1,8.5470085,SHAP,4,1,,,1
+Broward,Logistic,stress_pair,0.15,overall,1543,107,117,1,0,1,8.5470085,Threshold sensitivity,1,0,,,0
+Broward,Logistic,stress_pair,0.15,overall,1543,107,117,1,0,1,8.5470085,Threshold sensitivity,2,1,,,1
+Broward,Logistic,stress_pair,0.15,overall,1543,107,117,1,0,1,8.5470085,Threshold sensitivity,4,1,,,1
+Broward,Logistic,primary,0.35,overall,1543,1543,7461,440,146,259,58.973328,Random,1,0.25,,,110
+Broward,Logistic,primary,0.35,overall,1543,1543,7461,440,146,259,58.973328,Random,2,0.5,,,220
+Broward,Logistic,primary,0.35,overall,1543,1543,7461,440,146,259,58.973328,Random,4,1,,,440
+Broward,Logistic,primary,0.35,overall,1543,1543,7461,440,146,259,58.973328,Fixed checklist,1,0.40909091,,,180
+Broward,Logistic,primary,0.35,overall,1543,1543,7461,440,146,259,58.973328,Fixed checklist,2,0.40909091,,,180
+Broward,Logistic,primary,0.35,overall,1543,1543,7461,440,146,259,58.973328,Fixed checklist,4,1,,,440
+Broward,Logistic,primary,0.35,overall,1543,1543,7461,440,146,259,58.973328,Validation checklist,1,0.40909091,,,180
+Broward,Logistic,primary,0.35,overall,1543,1543,7461,440,146,259,58.973328,Validation checklist,2,0.41136364,,,181
+Broward,Logistic,primary,0.35,overall,1543,1543,7461,440,146,259,58.973328,Validation checklist,4,1,,,440
+Broward,Logistic,primary,0.35,overall,1543,1543,7461,440,146,259,58.973328,SHAP,1,0.59090909,,,260
+Broward,Logistic,primary,0.35,overall,1543,1543,7461,440,146,259,58.973328,SHAP,2,0.99772727,,,439
+Broward,Logistic,primary,0.35,overall,1543,1543,7461,440,146,259,58.973328,SHAP,4,1,,,440
+Broward,Logistic,primary,0.35,overall,1543,1543,7461,440,146,259,58.973328,Threshold sensitivity,1,0.98636364,,,434
+Broward,Logistic,primary,0.35,overall,1543,1543,7461,440,146,259,58.973328,Threshold sensitivity,2,1,,,440
+Broward,Logistic,primary,0.35,overall,1543,1543,7461,440,146,259,58.973328,Threshold sensitivity,4,1,,,440
+Broward,Logistic,stress_magnitude,0.35,overall,1543,1543,7000,820,206,486,117.14286,Random,1,0.25,,,205
+Broward,Logistic,stress_magnitude,0.35,overall,1543,1543,7000,820,206,486,117.14286,Random,2,0.5,,,410
+Broward,Logistic,stress_magnitude,0.35,overall,1543,1543,7000,820,206,486,117.14286,Random,4,1,,,820
+Broward,Logistic,stress_magnitude,0.35,overall,1543,1543,7000,820,206,486,117.14286,Fixed checklist,1,0.40731707,,,334
+Broward,Logistic,stress_magnitude,0.35,overall,1543,1543,7000,820,206,486,117.14286,Fixed checklist,2,0.40731707,,,334
+Broward,Logistic,stress_magnitude,0.35,overall,1543,1543,7000,820,206,486,117.14286,Fixed checklist,4,1,,,820
+Broward,Logistic,stress_magnitude,0.35,overall,1543,1543,7000,820,206,486,117.14286,Validation checklist,1,0.40731707,,,334
+Broward,Logistic,stress_magnitude,0.35,overall,1543,1543,7000,820,206,486,117.14286,Validation checklist,2,0.40731707,,,334
+Broward,Logistic,stress_magnitude,0.35,overall,1543,1543,7000,820,206,486,117.14286,Validation checklist,4,1,,,820
+Broward,Logistic,stress_magnitude,0.35,overall,1543,1543,7000,820,206,486,117.14286,SHAP,1,0.72439024,,,594
+Broward,Logistic,stress_magnitude,0.35,overall,1543,1543,7000,820,206,486,117.14286,SHAP,2,1,,,820
+Broward,Logistic,stress_magnitude,0.35,overall,1543,1543,7000,820,206,486,117.14286,SHAP,4,1,,,820
+Broward,Logistic,stress_magnitude,0.35,overall,1543,1543,7000,820,206,486,117.14286,Threshold sensitivity,1,0.99390244,,,815
+Broward,Logistic,stress_magnitude,0.35,overall,1543,1543,7000,820,206,486,117.14286,Threshold sensitivity,2,1,,,820
+Broward,Logistic,stress_magnitude,0.35,overall,1543,1543,7000,820,206,486,117.14286,Threshold sensitivity,4,1,,,820
+Broward,Logistic,stress_pair,0.35,overall,1543,107,117,1,0,1,8.5470085,Random,1,0.25,,,0.25
+Broward,Logistic,stress_pair,0.35,overall,1543,107,117,1,0,1,8.5470085,Random,2,0.5,,,0.5
+Broward,Logistic,stress_pair,0.35,overall,1543,107,117,1,0,1,8.5470085,Random,4,1,,,1
+Broward,Logistic,stress_pair,0.35,overall,1543,107,117,1,0,1,8.5470085,Fixed checklist,1,0,,,0
+Broward,Logistic,stress_pair,0.35,overall,1543,107,117,1,0,1,8.5470085,Fixed checklist,2,0,,,0
+Broward,Logistic,stress_pair,0.35,overall,1543,107,117,1,0,1,8.5470085,Fixed checklist,4,1,,,1
+Broward,Logistic,stress_pair,0.35,overall,1543,107,117,1,0,1,8.5470085,Validation checklist,1,0,,,0
+Broward,Logistic,stress_pair,0.35,overall,1543,107,117,1,0,1,8.5470085,Validation checklist,2,1,,,1
+Broward,Logistic,stress_pair,0.35,overall,1543,107,117,1,0,1,8.5470085,Validation checklist,4,1,,,1
+Broward,Logistic,stress_pair,0.35,overall,1543,107,117,1,0,1,8.5470085,SHAP,1,0,,,0
+Broward,Logistic,stress_pair,0.35,overall,1543,107,117,1,0,1,8.5470085,SHAP,2,0,,,0
+Broward,Logistic,stress_pair,0.35,overall,1543,107,117,1,0,1,8.5470085,SHAP,4,1,,,1
+Broward,Logistic,stress_pair,0.35,overall,1543,107,117,1,0,1,8.5470085,Threshold sensitivity,1,0,,,0
+Broward,Logistic,stress_pair,0.35,overall,1543,107,117,1,0,1,8.5470085,Threshold sensitivity,2,1,,,1
+Broward,Logistic,stress_pair,0.35,overall,1543,107,117,1,0,1,8.5470085,Threshold sensitivity,4,1,,,1
+Broward,Shallow tree,primary,0.25,overall,1543,1543,7461,117,77,117,15.681544,Random,1,0.25,0.25,0.25,29.25
+Broward,Shallow tree,primary,0.25,overall,1543,1543,7461,117,77,117,15.681544,Random,2,0.5,0.5,0.5,58.5
+Broward,Shallow tree,primary,0.25,overall,1543,1543,7461,117,77,117,15.681544,Random,4,1,1,1,117
+Broward,Shallow tree,primary,0.25,overall,1543,1543,7461,117,77,117,15.681544,Fixed checklist,1,1,1,1,117
+Broward,Shallow tree,primary,0.25,overall,1543,1543,7461,117,77,117,15.681544,Fixed checklist,2,1,1,1,117
+Broward,Shallow tree,primary,0.25,overall,1543,1543,7461,117,77,117,15.681544,Fixed checklist,4,1,1,1,117
+Broward,Shallow tree,primary,0.25,overall,1543,1543,7461,117,77,117,15.681544,Validation checklist,1,1,1,1,117
+Broward,Shallow tree,primary,0.25,overall,1543,1543,7461,117,77,117,15.681544,Validation checklist,2,1,1,1,117
+Broward,Shallow tree,primary,0.25,overall,1543,1543,7461,117,77,117,15.681544,Validation checklist,4,1,1,1,117
+Broward,Shallow tree,primary,0.25,overall,1543,1543,7461,117,77,117,15.681544,SHAP,1,1,1,1,117
+Broward,Shallow tree,primary,0.25,overall,1543,1543,7461,117,77,117,15.681544,SHAP,2,1,1,1,117
+Broward,Shallow tree,primary,0.25,overall,1543,1543,7461,117,77,117,15.681544,SHAP,4,1,1,1,117
+Broward,Shallow tree,primary,0.25,overall,1543,1543,7461,117,77,117,15.681544,Threshold sensitivity,1,1,1,1,117
+Broward,Shallow tree,primary,0.25,overall,1543,1543,7461,117,77,117,15.681544,Threshold sensitivity,2,1,1,1,117
+Broward,Shallow tree,primary,0.25,overall,1543,1543,7461,117,77,117,15.681544,Threshold sensitivity,4,1,1,1,117
+Broward,Shallow tree,primary,0.25,Race | African-American,798,798,3952,66,53,66,16.700405,Random,1,0.25,0.25,0.25,16.5
+Broward,Shallow tree,primary,0.25,Race | African-American,798,798,3952,66,53,66,16.700405,Random,2,0.5,0.5,0.5,33
+Broward,Shallow tree,primary,0.25,Race | African-American,798,798,3952,66,53,66,16.700405,Random,4,1,1,1,66
+Broward,Shallow tree,primary,0.25,Race | African-American,798,798,3952,66,53,66,16.700405,Fixed checklist,1,1,1,1,66
+Broward,Shallow tree,primary,0.25,Race | African-American,798,798,3952,66,53,66,16.700405,Fixed checklist,2,1,1,1,66
+Broward,Shallow tree,primary,0.25,Race | African-American,798,798,3952,66,53,66,16.700405,Fixed checklist,4,1,1,1,66
+Broward,Shallow tree,primary,0.25,Race | African-American,798,798,3952,66,53,66,16.700405,Validation checklist,1,1,1,1,66
+Broward,Shallow tree,primary,0.25,Race | African-American,798,798,3952,66,53,66,16.700405,Validation checklist,2,1,1,1,66
+Broward,Shallow tree,primary,0.25,Race | African-American,798,798,3952,66,53,66,16.700405,Validation checklist,4,1,1,1,66
+Broward,Shallow tree,primary,0.25,Race | African-American,798,798,3952,66,53,66,16.700405,SHAP,1,1,1,1,66
+Broward,Shallow tree,primary,0.25,Race | African-American,798,798,3952,66,53,66,16.700405,SHAP,2,1,1,1,66
+Broward,Shallow tree,primary,0.25,Race | African-American,798,798,3952,66,53,66,16.700405,SHAP,4,1,1,1,66
+Broward,Shallow tree,primary,0.25,Race | African-American,798,798,3952,66,53,66,16.700405,Threshold sensitivity,1,1,1,1,66
+Broward,Shallow tree,primary,0.25,Race | African-American,798,798,3952,66,53,66,16.700405,Threshold sensitivity,2,1,1,1,66
+Broward,Shallow tree,primary,0.25,Race | African-American,798,798,3952,66,53,66,16.700405,Threshold sensitivity,4,1,1,1,66
+Broward,Shallow tree,primary,0.25,Race | Caucasian,532,532,2520,41,15,41,16.269841,Random,1,0.25,0.25,0.25,10.25
+Broward,Shallow tree,primary,0.25,Race | Caucasian,532,532,2520,41,15,41,16.269841,Random,2,0.5,0.5,0.5,20.5
+Broward,Shallow tree,primary,0.25,Race | Caucasian,532,532,2520,41,15,41,16.269841,Random,4,1,1,1,41
+Broward,Shallow tree,primary,0.25,Race | Caucasian,532,532,2520,41,15,41,16.269841,Fixed checklist,1,1,1,1,41
+Broward,Shallow tree,primary,0.25,Race | Caucasian,532,532,2520,41,15,41,16.269841,Fixed checklist,2,1,1,1,41
+Broward,Shallow tree,primary,0.25,Race | Caucasian,532,532,2520,41,15,41,16.269841,Fixed checklist,4,1,1,1,41
+Broward,Shallow tree,primary,0.25,Race | Caucasian,532,532,2520,41,15,41,16.269841,Validation checklist,1,1,1,1,41
+Broward,Shallow tree,primary,0.25,Race | Caucasian,532,532,2520,41,15,41,16.269841,Validation checklist,2,1,1,1,41
+Broward,Shallow tree,primary,0.25,Race | Caucasian,532,532,2520,41,15,41,16.269841,Validation checklist,4,1,1,1,41
+Broward,Shallow tree,primary,0.25,Race | Caucasian,532,532,2520,41,15,41,16.269841,SHAP,1,1,1,1,41
+Broward,Shallow tree,primary,0.25,Race | Caucasian,532,532,2520,41,15,41,16.269841,SHAP,2,1,1,1,41
+Broward,Shallow tree,primary,0.25,Race | Caucasian,532,532,2520,41,15,41,16.269841,SHAP,4,1,1,1,41
+Broward,Shallow tree,primary,0.25,Race | Caucasian,532,532,2520,41,15,41,16.269841,Threshold sensitivity,1,1,1,1,41
+Broward,Shallow tree,primary,0.25,Race | Caucasian,532,532,2520,41,15,41,16.269841,Threshold sensitivity,2,1,1,1,41
+Broward,Shallow tree,primary,0.25,Race | Caucasian,532,532,2520,41,15,41,16.269841,Threshold sensitivity,4,1,1,1,41
+Broward,Shallow tree,primary,0.25,Race | Hispanic,129,129,608,7,6,7,11.513158,Random,1,0.25,,,1.75
+Broward,Shallow tree,primary,0.25,Race | Hispanic,129,129,608,7,6,7,11.513158,Random,2,0.5,,,3.5
+Broward,Shallow tree,primary,0.25,Race | Hispanic,129,129,608,7,6,7,11.513158,Random,4,1,,,7
+Broward,Shallow tree,primary,0.25,Race | Hispanic,129,129,608,7,6,7,11.513158,Fixed checklist,1,1,,,7
+Broward,Shallow tree,primary,0.25,Race | Hispanic,129,129,608,7,6,7,11.513158,Fixed checklist,2,1,,,7
+Broward,Shallow tree,primary,0.25,Race | Hispanic,129,129,608,7,6,7,11.513158,Fixed checklist,4,1,,,7
+Broward,Shallow tree,primary,0.25,Race | Hispanic,129,129,608,7,6,7,11.513158,Validation checklist,1,1,,,7
+Broward,Shallow tree,primary,0.25,Race | Hispanic,129,129,608,7,6,7,11.513158,Validation checklist,2,1,,,7
+Broward,Shallow tree,primary,0.25,Race | Hispanic,129,129,608,7,6,7,11.513158,Validation checklist,4,1,,,7
+Broward,Shallow tree,primary,0.25,Race | Hispanic,129,129,608,7,6,7,11.513158,SHAP,1,1,,,7
+Broward,Shallow tree,primary,0.25,Race | Hispanic,129,129,608,7,6,7,11.513158,SHAP,2,1,,,7
+Broward,Shallow tree,primary,0.25,Race | Hispanic,129,129,608,7,6,7,11.513158,SHAP,4,1,,,7
+Broward,Shallow tree,primary,0.25,Race | Hispanic,129,129,608,7,6,7,11.513158,Threshold sensitivity,1,1,,,7
+Broward,Shallow tree,primary,0.25,Race | Hispanic,129,129,608,7,6,7,11.513158,Threshold sensitivity,2,1,,,7
+Broward,Shallow tree,primary,0.25,Race | Hispanic,129,129,608,7,6,7,11.513158,Threshold sensitivity,4,1,,,7
+Broward,Shallow tree,primary,0.25,Race | Other,78,78,353,2,3,2,5.6657224,Random,1,0.25,,,0.5
+Broward,Shallow tree,primary,0.25,Race | Other,78,78,353,2,3,2,5.6657224,Random,2,0.5,,,1
+Broward,Shallow tree,primary,0.25,Race | Other,78,78,353,2,3,2,5.6657224,Random,4,1,,,2
+Broward,Shallow tree,primary,0.25,Race | Other,78,78,353,2,3,2,5.6657224,Fixed checklist,1,1,,,2
+Broward,Shallow tree,primary,0.25,Race | Other,78,78,353,2,3,2,5.6657224,Fixed checklist,2,1,,,2
+Broward,Shallow tree,primary,0.25,Race | Other,78,78,353,2,3,2,5.6657224,Fixed checklist,4,1,,,2
+Broward,Shallow tree,primary,0.25,Race | Other,78,78,353,2,3,2,5.6657224,Validation checklist,1,1,,,2
+Broward,Shallow tree,primary,0.25,Race | Other,78,78,353,2,3,2,5.6657224,Validation checklist,2,1,,,2
+Broward,Shallow tree,primary,0.25,Race | Other,78,78,353,2,3,2,5.6657224,Validation checklist,4,1,,,2
+Broward,Shallow tree,primary,0.25,Race | Other,78,78,353,2,3,2,5.6657224,SHAP,1,1,,,2
+Broward,Shallow tree,primary,0.25,Race | Other,78,78,353,2,3,2,5.6657224,SHAP,2,1,,,2
+Broward,Shallow tree,primary,0.25,Race | Other,78,78,353,2,3,2,5.6657224,SHAP,4,1,,,2
+Broward,Shallow tree,primary,0.25,Race | Other,78,78,353,2,3,2,5.6657224,Threshold sensitivity,1,1,,,2
+Broward,Shallow tree,primary,0.25,Race | Other,78,78,353,2,3,2,5.6657224,Threshold sensitivity,2,1,,,2
+Broward,Shallow tree,primary,0.25,Race | Other,78,78,353,2,3,2,5.6657224,Threshold sensitivity,4,1,,,2
+Broward,Shallow tree,primary,0.25,Sex or gender | Female,300,300,1397,23,17,23,16.463851,Random,1,0.25,,,5.75
+Broward,Shallow tree,primary,0.25,Sex or gender | Female,300,300,1397,23,17,23,16.463851,Random,2,0.5,,,11.5
+Broward,Shallow tree,primary,0.25,Sex or gender | Female,300,300,1397,23,17,23,16.463851,Random,4,1,,,23
+Broward,Shallow tree,primary,0.25,Sex or gender | Female,300,300,1397,23,17,23,16.463851,Fixed checklist,1,1,,,23
+Broward,Shallow tree,primary,0.25,Sex or gender | Female,300,300,1397,23,17,23,16.463851,Fixed checklist,2,1,,,23
+Broward,Shallow tree,primary,0.25,Sex or gender | Female,300,300,1397,23,17,23,16.463851,Fixed checklist,4,1,,,23
+Broward,Shallow tree,primary,0.25,Sex or gender | Female,300,300,1397,23,17,23,16.463851,Validation checklist,1,1,,,23
+Broward,Shallow tree,primary,0.25,Sex or gender | Female,300,300,1397,23,17,23,16.463851,Validation checklist,2,1,,,23
+Broward,Shallow tree,primary,0.25,Sex or gender | Female,300,300,1397,23,17,23,16.463851,Validation checklist,4,1,,,23
+Broward,Shallow tree,primary,0.25,Sex or gender | Female,300,300,1397,23,17,23,16.463851,SHAP,1,1,,,23
+Broward,Shallow tree,primary,0.25,Sex or gender | Female,300,300,1397,23,17,23,16.463851,SHAP,2,1,,,23
+Broward,Shallow tree,primary,0.25,Sex or gender | Female,300,300,1397,23,17,23,16.463851,SHAP,4,1,,,23
+Broward,Shallow tree,primary,0.25,Sex or gender | Female,300,300,1397,23,17,23,16.463851,Threshold sensitivity,1,1,,,23
+Broward,Shallow tree,primary,0.25,Sex or gender | Female,300,300,1397,23,17,23,16.463851,Threshold sensitivity,2,1,,,23
+Broward,Shallow tree,primary,0.25,Sex or gender | Female,300,300,1397,23,17,23,16.463851,Threshold sensitivity,4,1,,,23
+Broward,Shallow tree,primary,0.25,Sex or gender | Male,1243,1243,6064,94,60,94,15.501319,Random,1,0.25,0.25,0.25,23.5
+Broward,Shallow tree,primary,0.25,Sex or gender | Male,1243,1243,6064,94,60,94,15.501319,Random,2,0.5,0.5,0.5,47
+Broward,Shallow tree,primary,0.25,Sex or gender | Male,1243,1243,6064,94,60,94,15.501319,Random,4,1,1,1,94
+Broward,Shallow tree,primary,0.25,Sex or gender | Male,1243,1243,6064,94,60,94,15.501319,Fixed checklist,1,1,1,1,94
+Broward,Shallow tree,primary,0.25,Sex or gender | Male,1243,1243,6064,94,60,94,15.501319,Fixed checklist,2,1,1,1,94
+Broward,Shallow tree,primary,0.25,Sex or gender | Male,1243,1243,6064,94,60,94,15.501319,Fixed checklist,4,1,1,1,94
+Broward,Shallow tree,primary,0.25,Sex or gender | Male,1243,1243,6064,94,60,94,15.501319,Validation checklist,1,1,1,1,94
+Broward,Shallow tree,primary,0.25,Sex or gender | Male,1243,1243,6064,94,60,94,15.501319,Validation checklist,2,1,1,1,94
+Broward,Shallow tree,primary,0.25,Sex or gender | Male,1243,1243,6064,94,60,94,15.501319,Validation checklist,4,1,1,1,94
+Broward,Shallow tree,primary,0.25,Sex or gender | Male,1243,1243,6064,94,60,94,15.501319,SHAP,1,1,1,1,94
+Broward,Shallow tree,primary,0.25,Sex or gender | Male,1243,1243,6064,94,60,94,15.501319,SHAP,2,1,1,1,94
+Broward,Shallow tree,primary,0.25,Sex or gender | Male,1243,1243,6064,94,60,94,15.501319,SHAP,4,1,1,1,94
+Broward,Shallow tree,primary,0.25,Sex or gender | Male,1243,1243,6064,94,60,94,15.501319,Threshold sensitivity,1,1,1,1,94
+Broward,Shallow tree,primary,0.25,Sex or gender | Male,1243,1243,6064,94,60,94,15.501319,Threshold sensitivity,2,1,1,1,94
+Broward,Shallow tree,primary,0.25,Sex or gender | Male,1243,1243,6064,94,60,94,15.501319,Threshold sensitivity,4,1,1,1,94
+Broward,Shallow tree,stress_magnitude,0.25,overall,1543,1543,7000,316,130,316,45.142857,Random,1,0.25,,,79
+Broward,Shallow tree,stress_magnitude,0.25,overall,1543,1543,7000,316,130,316,45.142857,Random,2,0.5,,,158
+Broward,Shallow tree,stress_magnitude,0.25,overall,1543,1543,7000,316,130,316,45.142857,Random,4,1,,,316
+Broward,Shallow tree,stress_magnitude,0.25,overall,1543,1543,7000,316,130,316,45.142857,Fixed checklist,1,1,,,316
+Broward,Shallow tree,stress_magnitude,0.25,overall,1543,1543,7000,316,130,316,45.142857,Fixed checklist,2,1,,,316
+Broward,Shallow tree,stress_magnitude,0.25,overall,1543,1543,7000,316,130,316,45.142857,Fixed checklist,4,1,,,316
+Broward,Shallow tree,stress_magnitude,0.25,overall,1543,1543,7000,316,130,316,45.142857,Validation checklist,1,1,,,316
+Broward,Shallow tree,stress_magnitude,0.25,overall,1543,1543,7000,316,130,316,45.142857,Validation checklist,2,1,,,316
+Broward,Shallow tree,stress_magnitude,0.25,overall,1543,1543,7000,316,130,316,45.142857,Validation checklist,4,1,,,316
+Broward,Shallow tree,stress_magnitude,0.25,overall,1543,1543,7000,316,130,316,45.142857,SHAP,1,1,,,316
+Broward,Shallow tree,stress_magnitude,0.25,overall,1543,1543,7000,316,130,316,45.142857,SHAP,2,1,,,316
+Broward,Shallow tree,stress_magnitude,0.25,overall,1543,1543,7000,316,130,316,45.142857,SHAP,4,1,,,316
+Broward,Shallow tree,stress_magnitude,0.25,overall,1543,1543,7000,316,130,316,45.142857,Threshold sensitivity,1,1,,,316
+Broward,Shallow tree,stress_magnitude,0.25,overall,1543,1543,7000,316,130,316,45.142857,Threshold sensitivity,2,1,,,316
+Broward,Shallow tree,stress_magnitude,0.25,overall,1543,1543,7000,316,130,316,45.142857,Threshold sensitivity,4,1,,,316
+Broward,Shallow tree,stress_pair,0.25,overall,1543,107,117,0,0,0,0,Random,1,,,,0
+Broward,Shallow tree,stress_pair,0.25,overall,1543,107,117,0,0,0,0,Random,2,,,,0
+Broward,Shallow tree,stress_pair,0.25,overall,1543,107,117,0,0,0,0,Random,4,,,,0
+Broward,Shallow tree,stress_pair,0.25,overall,1543,107,117,0,0,0,0,Fixed checklist,1,,,,0
+Broward,Shallow tree,stress_pair,0.25,overall,1543,107,117,0,0,0,0,Fixed checklist,2,,,,0
+Broward,Shallow tree,stress_pair,0.25,overall,1543,107,117,0,0,0,0,Fixed checklist,4,,,,0
+Broward,Shallow tree,stress_pair,0.25,overall,1543,107,117,0,0,0,0,Validation checklist,1,,,,0
+Broward,Shallow tree,stress_pair,0.25,overall,1543,107,117,0,0,0,0,Validation checklist,2,,,,0
+Broward,Shallow tree,stress_pair,0.25,overall,1543,107,117,0,0,0,0,Validation checklist,4,,,,0
+Broward,Shallow tree,stress_pair,0.25,overall,1543,107,117,0,0,0,0,SHAP,1,,,,0
+Broward,Shallow tree,stress_pair,0.25,overall,1543,107,117,0,0,0,0,SHAP,2,,,,0
+Broward,Shallow tree,stress_pair,0.25,overall,1543,107,117,0,0,0,0,SHAP,4,,,,0
+Broward,Shallow tree,stress_pair,0.25,overall,1543,107,117,0,0,0,0,Threshold sensitivity,1,,,,0
+Broward,Shallow tree,stress_pair,0.25,overall,1543,107,117,0,0,0,0,Threshold sensitivity,2,,,,0
+Broward,Shallow tree,stress_pair,0.25,overall,1543,107,117,0,0,0,0,Threshold sensitivity,4,,,,0
+Broward,Shallow tree,primary,0.15,overall,1543,1543,7461,81,49,81,10.856454,Random,1,0.25,,,20.25
+Broward,Shallow tree,primary,0.15,overall,1543,1543,7461,81,49,81,10.856454,Random,2,0.5,,,40.5
+Broward,Shallow tree,primary,0.15,overall,1543,1543,7461,81,49,81,10.856454,Random,4,1,,,81
+Broward,Shallow tree,primary,0.15,overall,1543,1543,7461,81,49,81,10.856454,Fixed checklist,1,1,,,81
+Broward,Shallow tree,primary,0.15,overall,1543,1543,7461,81,49,81,10.856454,Fixed checklist,2,1,,,81
+Broward,Shallow tree,primary,0.15,overall,1543,1543,7461,81,49,81,10.856454,Fixed checklist,4,1,,,81
+Broward,Shallow tree,primary,0.15,overall,1543,1543,7461,81,49,81,10.856454,Validation checklist,1,1,,,81
+Broward,Shallow tree,primary,0.15,overall,1543,1543,7461,81,49,81,10.856454,Validation checklist,2,1,,,81
+Broward,Shallow tree,primary,0.15,overall,1543,1543,7461,81,49,81,10.856454,Validation checklist,4,1,,,81
+Broward,Shallow tree,primary,0.15,overall,1543,1543,7461,81,49,81,10.856454,SHAP,1,1,,,81
+Broward,Shallow tree,primary,0.15,overall,1543,1543,7461,81,49,81,10.856454,SHAP,2,1,,,81
+Broward,Shallow tree,primary,0.15,overall,1543,1543,7461,81,49,81,10.856454,SHAP,4,1,,,81
+Broward,Shallow tree,primary,0.15,overall,1543,1543,7461,81,49,81,10.856454,Threshold sensitivity,1,1,,,81
+Broward,Shallow tree,primary,0.15,overall,1543,1543,7461,81,49,81,10.856454,Threshold sensitivity,2,1,,,81
+Broward,Shallow tree,primary,0.15,overall,1543,1543,7461,81,49,81,10.856454,Threshold sensitivity,4,1,,,81
+Broward,Shallow tree,stress_magnitude,0.15,overall,1543,1543,7000,223,86,223,31.857143,Random,1,0.25,,,55.75
+Broward,Shallow tree,stress_magnitude,0.15,overall,1543,1543,7000,223,86,223,31.857143,Random,2,0.5,,,111.5
+Broward,Shallow tree,stress_magnitude,0.15,overall,1543,1543,7000,223,86,223,31.857143,Random,4,1,,,223
+Broward,Shallow tree,stress_magnitude,0.15,overall,1543,1543,7000,223,86,223,31.857143,Fixed checklist,1,1,,,223
+Broward,Shallow tree,stress_magnitude,0.15,overall,1543,1543,7000,223,86,223,31.857143,Fixed checklist,2,1,,,223
+Broward,Shallow tree,stress_magnitude,0.15,overall,1543,1543,7000,223,86,223,31.857143,Fixed checklist,4,1,,,223
+Broward,Shallow tree,stress_magnitude,0.15,overall,1543,1543,7000,223,86,223,31.857143,Validation checklist,1,1,,,223
+Broward,Shallow tree,stress_magnitude,0.15,overall,1543,1543,7000,223,86,223,31.857143,Validation checklist,2,1,,,223
+Broward,Shallow tree,stress_magnitude,0.15,overall,1543,1543,7000,223,86,223,31.857143,Validation checklist,4,1,,,223
+Broward,Shallow tree,stress_magnitude,0.15,overall,1543,1543,7000,223,86,223,31.857143,SHAP,1,1,,,223
+Broward,Shallow tree,stress_magnitude,0.15,overall,1543,1543,7000,223,86,223,31.857143,SHAP,2,1,,,223
+Broward,Shallow tree,stress_magnitude,0.15,overall,1543,1543,7000,223,86,223,31.857143,SHAP,4,1,,,223
+Broward,Shallow tree,stress_magnitude,0.15,overall,1543,1543,7000,223,86,223,31.857143,Threshold sensitivity,1,1,,,223
+Broward,Shallow tree,stress_magnitude,0.15,overall,1543,1543,7000,223,86,223,31.857143,Threshold sensitivity,2,1,,,223
+Broward,Shallow tree,stress_magnitude,0.15,overall,1543,1543,7000,223,86,223,31.857143,Threshold sensitivity,4,1,,,223
+Broward,Shallow tree,stress_pair,0.15,overall,1543,107,117,0,0,0,0,Random,1,,,,0
+Broward,Shallow tree,stress_pair,0.15,overall,1543,107,117,0,0,0,0,Random,2,,,,0
+Broward,Shallow tree,stress_pair,0.15,overall,1543,107,117,0,0,0,0,Random,4,,,,0
+Broward,Shallow tree,stress_pair,0.15,overall,1543,107,117,0,0,0,0,Fixed checklist,1,,,,0
+Broward,Shallow tree,stress_pair,0.15,overall,1543,107,117,0,0,0,0,Fixed checklist,2,,,,0
+Broward,Shallow tree,stress_pair,0.15,overall,1543,107,117,0,0,0,0,Fixed checklist,4,,,,0
+Broward,Shallow tree,stress_pair,0.15,overall,1543,107,117,0,0,0,0,Validation checklist,1,,,,0
+Broward,Shallow tree,stress_pair,0.15,overall,1543,107,117,0,0,0,0,Validation checklist,2,,,,0
+Broward,Shallow tree,stress_pair,0.15,overall,1543,107,117,0,0,0,0,Validation checklist,4,,,,0
+Broward,Shallow tree,stress_pair,0.15,overall,1543,107,117,0,0,0,0,SHAP,1,,,,0
+Broward,Shallow tree,stress_pair,0.15,overall,1543,107,117,0,0,0,0,SHAP,2,,,,0
+Broward,Shallow tree,stress_pair,0.15,overall,1543,107,117,0,0,0,0,SHAP,4,,,,0
+Broward,Shallow tree,stress_pair,0.15,overall,1543,107,117,0,0,0,0,Threshold sensitivity,1,,,,0
+Broward,Shallow tree,stress_pair,0.15,overall,1543,107,117,0,0,0,0,Threshold sensitivity,2,,,,0
+Broward,Shallow tree,stress_pair,0.15,overall,1543,107,117,0,0,0,0,Threshold sensitivity,4,,,,0
+Broward,Shallow tree,primary,0.35,overall,1543,1543,7461,116,82,116,15.547514,Random,1,0.25,,,29
+Broward,Shallow tree,primary,0.35,overall,1543,1543,7461,116,82,116,15.547514,Random,2,0.5,,,58
+Broward,Shallow tree,primary,0.35,overall,1543,1543,7461,116,82,116,15.547514,Random,4,1,,,116
+Broward,Shallow tree,primary,0.35,overall,1543,1543,7461,116,82,116,15.547514,Fixed checklist,1,1,,,116
+Broward,Shallow tree,primary,0.35,overall,1543,1543,7461,116,82,116,15.547514,Fixed checklist,2,1,,,116
+Broward,Shallow tree,primary,0.35,overall,1543,1543,7461,116,82,116,15.547514,Fixed checklist,4,1,,,116
+Broward,Shallow tree,primary,0.35,overall,1543,1543,7461,116,82,116,15.547514,Validation checklist,1,1,,,116
+Broward,Shallow tree,primary,0.35,overall,1543,1543,7461,116,82,116,15.547514,Validation checklist,2,1,,,116
+Broward,Shallow tree,primary,0.35,overall,1543,1543,7461,116,82,116,15.547514,Validation checklist,4,1,,,116
+Broward,Shallow tree,primary,0.35,overall,1543,1543,7461,116,82,116,15.547514,SHAP,1,1,,,116
+Broward,Shallow tree,primary,0.35,overall,1543,1543,7461,116,82,116,15.547514,SHAP,2,1,,,116
+Broward,Shallow tree,primary,0.35,overall,1543,1543,7461,116,82,116,15.547514,SHAP,4,1,,,116
+Broward,Shallow tree,primary,0.35,overall,1543,1543,7461,116,82,116,15.547514,Threshold sensitivity,1,1,,,116
+Broward,Shallow tree,primary,0.35,overall,1543,1543,7461,116,82,116,15.547514,Threshold sensitivity,2,1,,,116
+Broward,Shallow tree,primary,0.35,overall,1543,1543,7461,116,82,116,15.547514,Threshold sensitivity,4,1,,,116
+Broward,Shallow tree,stress_magnitude,0.35,overall,1543,1543,7000,298,139,298,42.571429,Random,1,0.25,,,74.5
+Broward,Shallow tree,stress_magnitude,0.35,overall,1543,1543,7000,298,139,298,42.571429,Random,2,0.5,,,149
+Broward,Shallow tree,stress_magnitude,0.35,overall,1543,1543,7000,298,139,298,42.571429,Random,4,1,,,298
+Broward,Shallow tree,stress_magnitude,0.35,overall,1543,1543,7000,298,139,298,42.571429,Fixed checklist,1,1,,,298
+Broward,Shallow tree,stress_magnitude,0.35,overall,1543,1543,7000,298,139,298,42.571429,Fixed checklist,2,1,,,298
+Broward,Shallow tree,stress_magnitude,0.35,overall,1543,1543,7000,298,139,298,42.571429,Fixed checklist,4,1,,,298
+Broward,Shallow tree,stress_magnitude,0.35,overall,1543,1543,7000,298,139,298,42.571429,Validation checklist,1,1,,,298
+Broward,Shallow tree,stress_magnitude,0.35,overall,1543,1543,7000,298,139,298,42.571429,Validation checklist,2,1,,,298
+Broward,Shallow tree,stress_magnitude,0.35,overall,1543,1543,7000,298,139,298,42.571429,Validation checklist,4,1,,,298
+Broward,Shallow tree,stress_magnitude,0.35,overall,1543,1543,7000,298,139,298,42.571429,SHAP,1,1,,,298
+Broward,Shallow tree,stress_magnitude,0.35,overall,1543,1543,7000,298,139,298,42.571429,SHAP,2,1,,,298
+Broward,Shallow tree,stress_magnitude,0.35,overall,1543,1543,7000,298,139,298,42.571429,SHAP,4,1,,,298
+Broward,Shallow tree,stress_magnitude,0.35,overall,1543,1543,7000,298,139,298,42.571429,Threshold sensitivity,1,1,,,298
+Broward,Shallow tree,stress_magnitude,0.35,overall,1543,1543,7000,298,139,298,42.571429,Threshold sensitivity,2,1,,,298
+Broward,Shallow tree,stress_magnitude,0.35,overall,1543,1543,7000,298,139,298,42.571429,Threshold sensitivity,4,1,,,298
+Broward,Shallow tree,stress_pair,0.35,overall,1543,107,117,0,0,0,0,Random,1,,,,0
+Broward,Shallow tree,stress_pair,0.35,overall,1543,107,117,0,0,0,0,Random,2,,,,0
+Broward,Shallow tree,stress_pair,0.35,overall,1543,107,117,0,0,0,0,Random,4,,,,0
+Broward,Shallow tree,stress_pair,0.35,overall,1543,107,117,0,0,0,0,Fixed checklist,1,,,,0
+Broward,Shallow tree,stress_pair,0.35,overall,1543,107,117,0,0,0,0,Fixed checklist,2,,,,0
+Broward,Shallow tree,stress_pair,0.35,overall,1543,107,117,0,0,0,0,Fixed checklist,4,,,,0
+Broward,Shallow tree,stress_pair,0.35,overall,1543,107,117,0,0,0,0,Validation checklist,1,,,,0
+Broward,Shallow tree,stress_pair,0.35,overall,1543,107,117,0,0,0,0,Validation checklist,2,,,,0
+Broward,Shallow tree,stress_pair,0.35,overall,1543,107,117,0,0,0,0,Validation checklist,4,,,,0
+Broward,Shallow tree,stress_pair,0.35,overall,1543,107,117,0,0,0,0,SHAP,1,,,,0
+Broward,Shallow tree,stress_pair,0.35,overall,1543,107,117,0,0,0,0,SHAP,2,,,,0
+Broward,Shallow tree,stress_pair,0.35,overall,1543,107,117,0,0,0,0,SHAP,4,,,,0
+Broward,Shallow tree,stress_pair,0.35,overall,1543,107,117,0,0,0,0,Threshold sensitivity,1,,,,0
+Broward,Shallow tree,stress_pair,0.35,overall,1543,107,117,0,0,0,0,Threshold sensitivity,2,,,,0
+Broward,Shallow tree,stress_pair,0.35,overall,1543,107,117,0,0,0,0,Threshold sensitivity,4,,,,0
+Broward,XGBoost,primary,0.25,overall,1543,1543,7461,265,94,193,35.518027,Random,1,0.25,0.25,0.25,66.25
+Broward,XGBoost,primary,0.25,overall,1543,1543,7461,265,94,193,35.518027,Random,2,0.5,0.5,0.5,132.5
+Broward,XGBoost,primary,0.25,overall,1543,1543,7461,265,94,193,35.518027,Random,4,1,1,1,265
+Broward,XGBoost,primary,0.25,overall,1543,1543,7461,265,94,193,35.518027,Fixed checklist,1,0.52075472,0.48015807,0.56031128,138
+Broward,XGBoost,primary,0.25,overall,1543,1543,7461,265,94,193,35.518027,Fixed checklist,2,0.52075472,0.48015807,0.56031128,138
+Broward,XGBoost,primary,0.25,overall,1543,1543,7461,265,94,193,35.518027,Fixed checklist,4,1,1,1,265
+Broward,XGBoost,primary,0.25,overall,1543,1543,7461,265,94,193,35.518027,Validation checklist,1,0.52075472,0.48015807,0.56031128,138
+Broward,XGBoost,primary,0.25,overall,1543,1543,7461,265,94,193,35.518027,Validation checklist,2,1,1,1,265
+Broward,XGBoost,primary,0.25,overall,1543,1543,7461,265,94,193,35.518027,Validation checklist,4,1,1,1,265
+Broward,XGBoost,primary,0.25,overall,1543,1543,7461,265,94,193,35.518027,SHAP,1,0.52075472,0.48015807,0.56031128,138
+Broward,XGBoost,primary,0.25,overall,1543,1543,7461,265,94,193,35.518027,SHAP,2,1,1,1,265
+Broward,XGBoost,primary,0.25,overall,1543,1543,7461,265,94,193,35.518027,SHAP,4,1,1,1,265
+Broward,XGBoost,primary,0.25,overall,1543,1543,7461,265,94,193,35.518027,Threshold sensitivity,1,0.82641509,0.78135585,0.86879731,219
+Broward,XGBoost,primary,0.25,overall,1543,1543,7461,265,94,193,35.518027,Threshold sensitivity,2,1,1,1,265
+Broward,XGBoost,primary,0.25,overall,1543,1543,7461,265,94,193,35.518027,Threshold sensitivity,4,1,1,1,265
+Broward,XGBoost,primary,0.25,Race | African-American,798,798,3952,166,63,119,42.004049,Random,1,0.25,0.25,0.25,41.5
+Broward,XGBoost,primary,0.25,Race | African-American,798,798,3952,166,63,119,42.004049,Random,2,0.5,0.5,0.5,83
+Broward,XGBoost,primary,0.25,Race | African-American,798,798,3952,166,63,119,42.004049,Random,4,1,1,1,166
+Broward,XGBoost,primary,0.25,Race | African-American,798,798,3952,166,63,119,42.004049,Fixed checklist,1,0.5060241,0.45453151,0.55555556,84
+Broward,XGBoost,primary,0.25,Race | African-American,798,798,3952,166,63,119,42.004049,Fixed checklist,2,0.5060241,0.45453151,0.55555556,84
+Broward,XGBoost,primary,0.25,Race | African-American,798,798,3952,166,63,119,42.004049,Fixed checklist,4,1,1,1,166
+Broward,XGBoost,primary,0.25,Race | African-American,798,798,3952,166,63,119,42.004049,Validation checklist,1,0.5060241,0.45453151,0.55555556,84
+Broward,XGBoost,primary,0.25,Race | African-American,798,798,3952,166,63,119,42.004049,Validation checklist,2,1,1,1,166
+Broward,XGBoost,primary,0.25,Race | African-American,798,798,3952,166,63,119,42.004049,Validation checklist,4,1,1,1,166
+Broward,XGBoost,primary,0.25,Race | African-American,798,798,3952,166,63,119,42.004049,SHAP,1,0.5060241,0.45453151,0.55555556,84
+Broward,XGBoost,primary,0.25,Race | African-American,798,798,3952,166,63,119,42.004049,SHAP,2,1,1,1,166
+Broward,XGBoost,primary,0.25,Race | African-American,798,798,3952,166,63,119,42.004049,SHAP,4,1,1,1,166
+Broward,XGBoost,primary,0.25,Race | African-American,798,798,3952,166,63,119,42.004049,Threshold sensitivity,1,0.80722892,0.74850208,0.86286466,134
+Broward,XGBoost,primary,0.25,Race | African-American,798,798,3952,166,63,119,42.004049,Threshold sensitivity,2,1,1,1,166
+Broward,XGBoost,primary,0.25,Race | African-American,798,798,3952,166,63,119,42.004049,Threshold sensitivity,4,1,1,1,166
+Broward,XGBoost,primary,0.25,Race | Caucasian,532,532,2520,69,23,55,27.380952,Random,1,0.25,0.25,0.25,17.25
+Broward,XGBoost,primary,0.25,Race | Caucasian,532,532,2520,69,23,55,27.380952,Random,2,0.5,0.5,0.5,34.5
+Broward,XGBoost,primary,0.25,Race | Caucasian,532,532,2520,69,23,55,27.380952,Random,4,1,1,1,69
+Broward,XGBoost,primary,0.25,Race | Caucasian,532,532,2520,69,23,55,27.380952,Fixed checklist,1,0.53623188,0.44066102,0.62122236,37
+Broward,XGBoost,primary,0.25,Race | Caucasian,532,532,2520,69,23,55,27.380952,Fixed checklist,2,0.53623188,0.44066102,0.62122236,37
+Broward,XGBoost,primary,0.25,Race | Caucasian,532,532,2520,69,23,55,27.380952,Fixed checklist,4,1,1,1,69
+Broward,XGBoost,primary,0.25,Race | Caucasian,532,532,2520,69,23,55,27.380952,Validation checklist,1,0.53623188,0.44066102,0.62122236,37
+Broward,XGBoost,primary,0.25,Race | Caucasian,532,532,2520,69,23,55,27.380952,Validation checklist,2,1,1,1,69
+Broward,XGBoost,primary,0.25,Race | Caucasian,532,532,2520,69,23,55,27.380952,Validation checklist,4,1,1,1,69
+Broward,XGBoost,primary,0.25,Race | Caucasian,532,532,2520,69,23,55,27.380952,SHAP,1,0.53623188,0.44066102,0.62122236,37
+Broward,XGBoost,primary,0.25,Race | Caucasian,532,532,2520,69,23,55,27.380952,SHAP,2,1,1,1,69
+Broward,XGBoost,primary,0.25,Race | Caucasian,532,532,2520,69,23,55,27.380952,SHAP,4,1,1,1,69
+Broward,XGBoost,primary,0.25,Race | Caucasian,532,532,2520,69,23,55,27.380952,Threshold sensitivity,1,0.84057971,0.75409206,0.91666667,58
+Broward,XGBoost,primary,0.25,Race | Caucasian,532,532,2520,69,23,55,27.380952,Threshold sensitivity,2,1,1,1,69
+Broward,XGBoost,primary,0.25,Race | Caucasian,532,532,2520,69,23,55,27.380952,Threshold sensitivity,4,1,1,1,69
+Broward,XGBoost,primary,0.25,Race | Hispanic,129,129,608,15,4,11,24.671053,Random,1,0.25,,,3.75
+Broward,XGBoost,primary,0.25,Race | Hispanic,129,129,608,15,4,11,24.671053,Random,2,0.5,,,7.5
+Broward,XGBoost,primary,0.25,Race | Hispanic,129,129,608,15,4,11,24.671053,Random,4,1,,,15
+Broward,XGBoost,primary,0.25,Race | Hispanic,129,129,608,15,4,11,24.671053,Fixed checklist,1,0.66666667,,,10
+Broward,XGBoost,primary,0.25,Race | Hispanic,129,129,608,15,4,11,24.671053,Fixed checklist,2,0.66666667,,,10
+Broward,XGBoost,primary,0.25,Race | Hispanic,129,129,608,15,4,11,24.671053,Fixed checklist,4,1,,,15
+Broward,XGBoost,primary,0.25,Race | Hispanic,129,129,608,15,4,11,24.671053,Validation checklist,1,0.66666667,,,10
+Broward,XGBoost,primary,0.25,Race | Hispanic,129,129,608,15,4,11,24.671053,Validation checklist,2,1,,,15
+Broward,XGBoost,primary,0.25,Race | Hispanic,129,129,608,15,4,11,24.671053,Validation checklist,4,1,,,15
+Broward,XGBoost,primary,0.25,Race | Hispanic,129,129,608,15,4,11,24.671053,SHAP,1,0.66666667,,,10
+Broward,XGBoost,primary,0.25,Race | Hispanic,129,129,608,15,4,11,24.671053,SHAP,2,1,,,15
+Broward,XGBoost,primary,0.25,Race | Hispanic,129,129,608,15,4,11,24.671053,SHAP,4,1,,,15
+Broward,XGBoost,primary,0.25,Race | Hispanic,129,129,608,15,4,11,24.671053,Threshold sensitivity,1,0.93333333,,,14
+Broward,XGBoost,primary,0.25,Race | Hispanic,129,129,608,15,4,11,24.671053,Threshold sensitivity,2,1,,,15
+Broward,XGBoost,primary,0.25,Race | Hispanic,129,129,608,15,4,11,24.671053,Threshold sensitivity,4,1,,,15
+Broward,XGBoost,primary,0.25,Race | Other,78,78,353,15,4,8,42.492918,Random,1,0.25,,,3.75
+Broward,XGBoost,primary,0.25,Race | Other,78,78,353,15,4,8,42.492918,Random,2,0.5,,,7.5
+Broward,XGBoost,primary,0.25,Race | Other,78,78,353,15,4,8,42.492918,Random,4,1,,,15
+Broward,XGBoost,primary,0.25,Race | Other,78,78,353,15,4,8,42.492918,Fixed checklist,1,0.46666667,,,7
+Broward,XGBoost,primary,0.25,Race | Other,78,78,353,15,4,8,42.492918,Fixed checklist,2,0.46666667,,,7
+Broward,XGBoost,primary,0.25,Race | Other,78,78,353,15,4,8,42.492918,Fixed checklist,4,1,,,15
+Broward,XGBoost,primary,0.25,Race | Other,78,78,353,15,4,8,42.492918,Validation checklist,1,0.46666667,,,7
+Broward,XGBoost,primary,0.25,Race | Other,78,78,353,15,4,8,42.492918,Validation checklist,2,1,,,15
+Broward,XGBoost,primary,0.25,Race | Other,78,78,353,15,4,8,42.492918,Validation checklist,4,1,,,15
+Broward,XGBoost,primary,0.25,Race | Other,78,78,353,15,4,8,42.492918,SHAP,1,0.46666667,,,7
+Broward,XGBoost,primary,0.25,Race | Other,78,78,353,15,4,8,42.492918,SHAP,2,1,,,15
+Broward,XGBoost,primary,0.25,Race | Other,78,78,353,15,4,8,42.492918,SHAP,4,1,,,15
+Broward,XGBoost,primary,0.25,Race | Other,78,78,353,15,4,8,42.492918,Threshold sensitivity,1,0.86666667,,,13
+Broward,XGBoost,primary,0.25,Race | Other,78,78,353,15,4,8,42.492918,Threshold sensitivity,2,1,,,15
+Broward,XGBoost,primary,0.25,Race | Other,78,78,353,15,4,8,42.492918,Threshold sensitivity,4,1,,,15
+Broward,XGBoost,primary,0.25,Sex or gender | Female,300,300,1397,39,12,29,27.916965,Random,1,0.25,,,9.75
+Broward,XGBoost,primary,0.25,Sex or gender | Female,300,300,1397,39,12,29,27.916965,Random,2,0.5,,,19.5
+Broward,XGBoost,primary,0.25,Sex or gender | Female,300,300,1397,39,12,29,27.916965,Random,4,1,,,39
+Broward,XGBoost,primary,0.25,Sex or gender | Female,300,300,1397,39,12,29,27.916965,Fixed checklist,1,0.51282051,,,20
+Broward,XGBoost,primary,0.25,Sex or gender | Female,300,300,1397,39,12,29,27.916965,Fixed checklist,2,0.51282051,,,20
+Broward,XGBoost,primary,0.25,Sex or gender | Female,300,300,1397,39,12,29,27.916965,Fixed checklist,4,1,,,39
+Broward,XGBoost,primary,0.25,Sex or gender | Female,300,300,1397,39,12,29,27.916965,Validation checklist,1,0.51282051,,,20
+Broward,XGBoost,primary,0.25,Sex or gender | Female,300,300,1397,39,12,29,27.916965,Validation checklist,2,1,,,39
+Broward,XGBoost,primary,0.25,Sex or gender | Female,300,300,1397,39,12,29,27.916965,Validation checklist,4,1,,,39
+Broward,XGBoost,primary,0.25,Sex or gender | Female,300,300,1397,39,12,29,27.916965,SHAP,1,0.51282051,,,20
+Broward,XGBoost,primary,0.25,Sex or gender | Female,300,300,1397,39,12,29,27.916965,SHAP,2,1,,,39
+Broward,XGBoost,primary,0.25,Sex or gender | Female,300,300,1397,39,12,29,27.916965,SHAP,4,1,,,39
+Broward,XGBoost,primary,0.25,Sex or gender | Female,300,300,1397,39,12,29,27.916965,Threshold sensitivity,1,0.74358974,,,29
+Broward,XGBoost,primary,0.25,Sex or gender | Female,300,300,1397,39,12,29,27.916965,Threshold sensitivity,2,1,,,39
+Broward,XGBoost,primary,0.25,Sex or gender | Female,300,300,1397,39,12,29,27.916965,Threshold sensitivity,4,1,,,39
+Broward,XGBoost,primary,0.25,Sex or gender | Male,1243,1243,6064,226,82,164,37.269129,Random,1,0.25,0.25,0.25,56.5
+Broward,XGBoost,primary,0.25,Sex or gender | Male,1243,1243,6064,226,82,164,37.269129,Random,2,0.5,0.5,0.5,113
+Broward,XGBoost,primary,0.25,Sex or gender | Male,1243,1243,6064,226,82,164,37.269129,Random,4,1,1,1,226
+Broward,XGBoost,primary,0.25,Sex or gender | Male,1243,1243,6064,226,82,164,37.269129,Fixed checklist,1,0.52212389,0.47747236,0.56542056,118
+Broward,XGBoost,primary,0.25,Sex or gender | Male,1243,1243,6064,226,82,164,37.269129,Fixed checklist,2,0.52212389,0.47747236,0.56542056,118
+Broward,XGBoost,primary,0.25,Sex or gender | Male,1243,1243,6064,226,82,164,37.269129,Fixed checklist,4,1,1,1,226
+Broward,XGBoost,primary,0.25,Sex or gender | Male,1243,1243,6064,226,82,164,37.269129,Validation checklist,1,0.52212389,0.47747236,0.56542056,118
+Broward,XGBoost,primary,0.25,Sex or gender | Male,1243,1243,6064,226,82,164,37.269129,Validation checklist,2,1,1,1,226
+Broward,XGBoost,primary,0.25,Sex or gender | Male,1243,1243,6064,226,82,164,37.269129,Validation checklist,4,1,1,1,226
+Broward,XGBoost,primary,0.25,Sex or gender | Male,1243,1243,6064,226,82,164,37.269129,SHAP,1,0.52212389,0.47747236,0.56542056,118
+Broward,XGBoost,primary,0.25,Sex or gender | Male,1243,1243,6064,226,82,164,37.269129,SHAP,2,1,1,1,226
+Broward,XGBoost,primary,0.25,Sex or gender | Male,1243,1243,6064,226,82,164,37.269129,SHAP,4,1,1,1,226
+Broward,XGBoost,primary,0.25,Sex or gender | Male,1243,1243,6064,226,82,164,37.269129,Threshold sensitivity,1,0.84070796,0.79653288,0.88656057,190
+Broward,XGBoost,primary,0.25,Sex or gender | Male,1243,1243,6064,226,82,164,37.269129,Threshold sensitivity,2,1,1,1,226
+Broward,XGBoost,primary,0.25,Sex or gender | Male,1243,1243,6064,226,82,164,37.269129,Threshold sensitivity,4,1,1,1,226
+Broward,XGBoost,stress_magnitude,0.25,overall,1543,1543,7000,416,136,331,59.428571,Random,1,0.25,,,104
+Broward,XGBoost,stress_magnitude,0.25,overall,1543,1543,7000,416,136,331,59.428571,Random,2,0.5,,,208
+Broward,XGBoost,stress_magnitude,0.25,overall,1543,1543,7000,416,136,331,59.428571,Random,4,1,,,416
+Broward,XGBoost,stress_magnitude,0.25,overall,1543,1543,7000,416,136,331,59.428571,Fixed checklist,1,0.70432692,,,293
+Broward,XGBoost,stress_magnitude,0.25,overall,1543,1543,7000,416,136,331,59.428571,Fixed checklist,2,0.70432692,,,293
+Broward,XGBoost,stress_magnitude,0.25,overall,1543,1543,7000,416,136,331,59.428571,Fixed checklist,4,1,,,416
+Broward,XGBoost,stress_magnitude,0.25,overall,1543,1543,7000,416,136,331,59.428571,Validation checklist,1,0.70432692,,,293
+Broward,XGBoost,stress_magnitude,0.25,overall,1543,1543,7000,416,136,331,59.428571,Validation checklist,2,1,,,416
+Broward,XGBoost,stress_magnitude,0.25,overall,1543,1543,7000,416,136,331,59.428571,Validation checklist,4,1,,,416
+Broward,XGBoost,stress_magnitude,0.25,overall,1543,1543,7000,416,136,331,59.428571,SHAP,1,0.70192308,,,292
+Broward,XGBoost,stress_magnitude,0.25,overall,1543,1543,7000,416,136,331,59.428571,SHAP,2,1,,,416
+Broward,XGBoost,stress_magnitude,0.25,overall,1543,1543,7000,416,136,331,59.428571,SHAP,4,1,,,416
+Broward,XGBoost,stress_magnitude,0.25,overall,1543,1543,7000,416,136,331,59.428571,Threshold sensitivity,1,0.69230769,,,288
+Broward,XGBoost,stress_magnitude,0.25,overall,1543,1543,7000,416,136,331,59.428571,Threshold sensitivity,2,0.70432692,,,293
+Broward,XGBoost,stress_magnitude,0.25,overall,1543,1543,7000,416,136,331,59.428571,Threshold sensitivity,4,1,,,416
+Broward,XGBoost,stress_pair,0.25,overall,1543,107,117,0,0,0,0,Random,1,,,,0
+Broward,XGBoost,stress_pair,0.25,overall,1543,107,117,0,0,0,0,Random,2,,,,0
+Broward,XGBoost,stress_pair,0.25,overall,1543,107,117,0,0,0,0,Random,4,,,,0
+Broward,XGBoost,stress_pair,0.25,overall,1543,107,117,0,0,0,0,Fixed checklist,1,,,,0
+Broward,XGBoost,stress_pair,0.25,overall,1543,107,117,0,0,0,0,Fixed checklist,2,,,,0
+Broward,XGBoost,stress_pair,0.25,overall,1543,107,117,0,0,0,0,Fixed checklist,4,,,,0
+Broward,XGBoost,stress_pair,0.25,overall,1543,107,117,0,0,0,0,Validation checklist,1,,,,0
+Broward,XGBoost,stress_pair,0.25,overall,1543,107,117,0,0,0,0,Validation checklist,2,,,,0
+Broward,XGBoost,stress_pair,0.25,overall,1543,107,117,0,0,0,0,Validation checklist,4,,,,0
+Broward,XGBoost,stress_pair,0.25,overall,1543,107,117,0,0,0,0,SHAP,1,,,,0
+Broward,XGBoost,stress_pair,0.25,overall,1543,107,117,0,0,0,0,SHAP,2,,,,0
+Broward,XGBoost,stress_pair,0.25,overall,1543,107,117,0,0,0,0,SHAP,4,,,,0
+Broward,XGBoost,stress_pair,0.25,overall,1543,107,117,0,0,0,0,Threshold sensitivity,1,,,,0
+Broward,XGBoost,stress_pair,0.25,overall,1543,107,117,0,0,0,0,Threshold sensitivity,2,,,,0
+Broward,XGBoost,stress_pair,0.25,overall,1543,107,117,0,0,0,0,Threshold sensitivity,4,,,,0
+Broward,XGBoost,primary,0.15,overall,1543,1543,7461,194,69,158,26.001876,Random,1,0.25,,,48.5
+Broward,XGBoost,primary,0.15,overall,1543,1543,7461,194,69,158,26.001876,Random,2,0.5,,,97
+Broward,XGBoost,primary,0.15,overall,1543,1543,7461,194,69,158,26.001876,Random,4,1,,,194
+Broward,XGBoost,primary,0.15,overall,1543,1543,7461,194,69,158,26.001876,Fixed checklist,1,0.3814433,,,74
+Broward,XGBoost,primary,0.15,overall,1543,1543,7461,194,69,158,26.001876,Fixed checklist,2,0.3814433,,,74
+Broward,XGBoost,primary,0.15,overall,1543,1543,7461,194,69,158,26.001876,Fixed checklist,4,1,,,194
+Broward,XGBoost,primary,0.15,overall,1543,1543,7461,194,69,158,26.001876,Validation checklist,1,0.3814433,,,74
+Broward,XGBoost,primary,0.15,overall,1543,1543,7461,194,69,158,26.001876,Validation checklist,2,1,,,194
+Broward,XGBoost,primary,0.15,overall,1543,1543,7461,194,69,158,26.001876,Validation checklist,4,1,,,194
+Broward,XGBoost,primary,0.15,overall,1543,1543,7461,194,69,158,26.001876,SHAP,1,0.38659794,,,75
+Broward,XGBoost,primary,0.15,overall,1543,1543,7461,194,69,158,26.001876,SHAP,2,1,,,194
+Broward,XGBoost,primary,0.15,overall,1543,1543,7461,194,69,158,26.001876,SHAP,4,1,,,194
+Broward,XGBoost,primary,0.15,overall,1543,1543,7461,194,69,158,26.001876,Threshold sensitivity,1,0.83505155,,,162
+Broward,XGBoost,primary,0.15,overall,1543,1543,7461,194,69,158,26.001876,Threshold sensitivity,2,1,,,194
+Broward,XGBoost,primary,0.15,overall,1543,1543,7461,194,69,158,26.001876,Threshold sensitivity,4,1,,,194
+Broward,XGBoost,stress_magnitude,0.15,overall,1543,1543,7000,263,80,198,37.571429,Random,1,0.25,,,65.75
+Broward,XGBoost,stress_magnitude,0.15,overall,1543,1543,7000,263,80,198,37.571429,Random,2,0.5,,,131.5
+Broward,XGBoost,stress_magnitude,0.15,overall,1543,1543,7000,263,80,198,37.571429,Random,4,1,,,263
+Broward,XGBoost,stress_magnitude,0.15,overall,1543,1543,7000,263,80,198,37.571429,Fixed checklist,1,0.58935361,,,155
+Broward,XGBoost,stress_magnitude,0.15,overall,1543,1543,7000,263,80,198,37.571429,Fixed checklist,2,0.58935361,,,155
+Broward,XGBoost,stress_magnitude,0.15,overall,1543,1543,7000,263,80,198,37.571429,Fixed checklist,4,1,,,263
+Broward,XGBoost,stress_magnitude,0.15,overall,1543,1543,7000,263,80,198,37.571429,Validation checklist,1,0.58935361,,,155
+Broward,XGBoost,stress_magnitude,0.15,overall,1543,1543,7000,263,80,198,37.571429,Validation checklist,2,1,,,263
+Broward,XGBoost,stress_magnitude,0.15,overall,1543,1543,7000,263,80,198,37.571429,Validation checklist,4,1,,,263
+Broward,XGBoost,stress_magnitude,0.15,overall,1543,1543,7000,263,80,198,37.571429,SHAP,1,0.56273764,,,148
+Broward,XGBoost,stress_magnitude,0.15,overall,1543,1543,7000,263,80,198,37.571429,SHAP,2,1,,,263
+Broward,XGBoost,stress_magnitude,0.15,overall,1543,1543,7000,263,80,198,37.571429,SHAP,4,1,,,263
+Broward,XGBoost,stress_magnitude,0.15,overall,1543,1543,7000,263,80,198,37.571429,Threshold sensitivity,1,0.51711027,,,136
+Broward,XGBoost,stress_magnitude,0.15,overall,1543,1543,7000,263,80,198,37.571429,Threshold sensitivity,2,0.58935361,,,155
+Broward,XGBoost,stress_magnitude,0.15,overall,1543,1543,7000,263,80,198,37.571429,Threshold sensitivity,4,1,,,263
+Broward,XGBoost,stress_pair,0.15,overall,1543,107,117,0,0,0,0,Random,1,,,,0
+Broward,XGBoost,stress_pair,0.15,overall,1543,107,117,0,0,0,0,Random,2,,,,0
+Broward,XGBoost,stress_pair,0.15,overall,1543,107,117,0,0,0,0,Random,4,,,,0
+Broward,XGBoost,stress_pair,0.15,overall,1543,107,117,0,0,0,0,Fixed checklist,1,,,,0
+Broward,XGBoost,stress_pair,0.15,overall,1543,107,117,0,0,0,0,Fixed checklist,2,,,,0
+Broward,XGBoost,stress_pair,0.15,overall,1543,107,117,0,0,0,0,Fixed checklist,4,,,,0
+Broward,XGBoost,stress_pair,0.15,overall,1543,107,117,0,0,0,0,Validation checklist,1,,,,0
+Broward,XGBoost,stress_pair,0.15,overall,1543,107,117,0,0,0,0,Validation checklist,2,,,,0
+Broward,XGBoost,stress_pair,0.15,overall,1543,107,117,0,0,0,0,Validation checklist,4,,,,0
+Broward,XGBoost,stress_pair,0.15,overall,1543,107,117,0,0,0,0,SHAP,1,,,,0
+Broward,XGBoost,stress_pair,0.15,overall,1543,107,117,0,0,0,0,SHAP,2,,,,0
+Broward,XGBoost,stress_pair,0.15,overall,1543,107,117,0,0,0,0,SHAP,4,,,,0
+Broward,XGBoost,stress_pair,0.15,overall,1543,107,117,0,0,0,0,Threshold sensitivity,1,,,,0
+Broward,XGBoost,stress_pair,0.15,overall,1543,107,117,0,0,0,0,Threshold sensitivity,2,,,,0
+Broward,XGBoost,stress_pair,0.15,overall,1543,107,117,0,0,0,0,Threshold sensitivity,4,,,,0
+Broward,XGBoost,primary,0.35,overall,1543,1543,7461,299,122,200,40.075057,Random,1,0.25,,,74.75
+Broward,XGBoost,primary,0.35,overall,1543,1543,7461,299,122,200,40.075057,Random,2,0.5,,,149.5
+Broward,XGBoost,primary,0.35,overall,1543,1543,7461,299,122,200,40.075057,Random,4,1,,,299
+Broward,XGBoost,primary,0.35,overall,1543,1543,7461,299,122,200,40.075057,Fixed checklist,1,0.56856187,,,170
+Broward,XGBoost,primary,0.35,overall,1543,1543,7461,299,122,200,40.075057,Fixed checklist,2,0.56856187,,,170
+Broward,XGBoost,primary,0.35,overall,1543,1543,7461,299,122,200,40.075057,Fixed checklist,4,1,,,299
+Broward,XGBoost,primary,0.35,overall,1543,1543,7461,299,122,200,40.075057,Validation checklist,1,0.56856187,,,170
+Broward,XGBoost,primary,0.35,overall,1543,1543,7461,299,122,200,40.075057,Validation checklist,2,1,,,299
+Broward,XGBoost,primary,0.35,overall,1543,1543,7461,299,122,200,40.075057,Validation checklist,4,1,,,299
+Broward,XGBoost,primary,0.35,overall,1543,1543,7461,299,122,200,40.075057,SHAP,1,0.66555184,,,199
+Broward,XGBoost,primary,0.35,overall,1543,1543,7461,299,122,200,40.075057,SHAP,2,1,,,299
+Broward,XGBoost,primary,0.35,overall,1543,1543,7461,299,122,200,40.075057,SHAP,4,1,,,299
+Broward,XGBoost,primary,0.35,overall,1543,1543,7461,299,122,200,40.075057,Threshold sensitivity,1,0.79598662,,,238
+Broward,XGBoost,primary,0.35,overall,1543,1543,7461,299,122,200,40.075057,Threshold sensitivity,2,1,,,299
+Broward,XGBoost,primary,0.35,overall,1543,1543,7461,299,122,200,40.075057,Threshold sensitivity,4,1,,,299
+Broward,XGBoost,stress_magnitude,0.35,overall,1543,1543,7000,455,163,346,65,Random,1,0.25,,,113.75
+Broward,XGBoost,stress_magnitude,0.35,overall,1543,1543,7000,455,163,346,65,Random,2,0.5,,,227.5
+Broward,XGBoost,stress_magnitude,0.35,overall,1543,1543,7000,455,163,346,65,Random,4,1,,,455
+Broward,XGBoost,stress_magnitude,0.35,overall,1543,1543,7000,455,163,346,65,Fixed checklist,1,0.75164835,,,342
+Broward,XGBoost,stress_magnitude,0.35,overall,1543,1543,7000,455,163,346,65,Fixed checklist,2,0.75164835,,,342
+Broward,XGBoost,stress_magnitude,0.35,overall,1543,1543,7000,455,163,346,65,Fixed checklist,4,1,,,455
+Broward,XGBoost,stress_magnitude,0.35,overall,1543,1543,7000,455,163,346,65,Validation checklist,1,0.75164835,,,342
+Broward,XGBoost,stress_magnitude,0.35,overall,1543,1543,7000,455,163,346,65,Validation checklist,2,1,,,455
+Broward,XGBoost,stress_magnitude,0.35,overall,1543,1543,7000,455,163,346,65,Validation checklist,4,1,,,455
+Broward,XGBoost,stress_magnitude,0.35,overall,1543,1543,7000,455,163,346,65,SHAP,1,0.81538462,,,371
+Broward,XGBoost,stress_magnitude,0.35,overall,1543,1543,7000,455,163,346,65,SHAP,2,1,,,455
+Broward,XGBoost,stress_magnitude,0.35,overall,1543,1543,7000,455,163,346,65,SHAP,4,1,,,455
+Broward,XGBoost,stress_magnitude,0.35,overall,1543,1543,7000,455,163,346,65,Threshold sensitivity,1,0.74945055,,,341
+Broward,XGBoost,stress_magnitude,0.35,overall,1543,1543,7000,455,163,346,65,Threshold sensitivity,2,0.75164835,,,342
+Broward,XGBoost,stress_magnitude,0.35,overall,1543,1543,7000,455,163,346,65,Threshold sensitivity,4,1,,,455
+Broward,XGBoost,stress_pair,0.35,overall,1543,107,117,0,0,0,0,Random,1,,,,0
+Broward,XGBoost,stress_pair,0.35,overall,1543,107,117,0,0,0,0,Random,2,,,,0
+Broward,XGBoost,stress_pair,0.35,overall,1543,107,117,0,0,0,0,Random,4,,,,0
+Broward,XGBoost,stress_pair,0.35,overall,1543,107,117,0,0,0,0,Fixed checklist,1,,,,0
+Broward,XGBoost,stress_pair,0.35,overall,1543,107,117,0,0,0,0,Fixed checklist,2,,,,0
+Broward,XGBoost,stress_pair,0.35,overall,1543,107,117,0,0,0,0,Fixed checklist,4,,,,0
+Broward,XGBoost,stress_pair,0.35,overall,1543,107,117,0,0,0,0,Validation checklist,1,,,,0
+Broward,XGBoost,stress_pair,0.35,overall,1543,107,117,0,0,0,0,Validation checklist,2,,,,0
+Broward,XGBoost,stress_pair,0.35,overall,1543,107,117,0,0,0,0,Validation checklist,4,,,,0
+Broward,XGBoost,stress_pair,0.35,overall,1543,107,117,0,0,0,0,SHAP,1,,,,0
+Broward,XGBoost,stress_pair,0.35,overall,1543,107,117,0,0,0,0,SHAP,2,,,,0
+Broward,XGBoost,stress_pair,0.35,overall,1543,107,117,0,0,0,0,SHAP,4,,,,0
+Broward,XGBoost,stress_pair,0.35,overall,1543,107,117,0,0,0,0,Threshold sensitivity,1,,,,0
+Broward,XGBoost,stress_pair,0.35,overall,1543,107,117,0,0,0,0,Threshold sensitivity,2,,,,0
+Broward,XGBoost,stress_pair,0.35,overall,1543,107,117,0,0,0,0,Threshold sensitivity,4,,,,0
+Georgia,Logistic,primary,0.25,overall,7807,7217,37139,792,631,445,21.325291,Random,1,0.25,0.25,0.25,198
+Georgia,Logistic,primary,0.25,overall,7807,7217,37139,792,631,445,21.325291,Random,2,0.5,0.5,0.5,396
+Georgia,Logistic,primary,0.25,overall,7807,7217,37139,792,631,445,21.325291,Random,4,1,1,1,792
+Georgia,Logistic,primary,0.25,overall,7807,7217,37139,792,631,445,21.325291,Fixed checklist,1,0.51641414,0.48833692,0.54834395,409
+Georgia,Logistic,primary,0.25,overall,7807,7217,37139,792,631,445,21.325291,Fixed checklist,2,0.75757576,0.73263653,0.78581265,600
+Georgia,Logistic,primary,0.25,overall,7807,7217,37139,792,631,445,21.325291,Fixed checklist,4,1,1,1,792
+Georgia,Logistic,primary,0.25,overall,7807,7217,37139,792,631,445,21.325291,Validation checklist,1,0.51641414,0.48833692,0.54834395,409
+Georgia,Logistic,primary,0.25,overall,7807,7217,37139,792,631,445,21.325291,Validation checklist,2,0.75757576,0.73263653,0.78581265,600
+Georgia,Logistic,primary,0.25,overall,7807,7217,37139,792,631,445,21.325291,Validation checklist,4,1,1,1,792
+Georgia,Logistic,primary,0.25,overall,7807,7217,37139,792,631,445,21.325291,SHAP,1,0.34848485,0.31758486,0.38069152,276
+Georgia,Logistic,primary,0.25,overall,7807,7217,37139,792,631,445,21.325291,SHAP,2,0.62121212,0.58927922,0.65569827,492
+Georgia,Logistic,primary,0.25,overall,7807,7217,37139,792,631,445,21.325291,SHAP,4,1,1,1,792
+Georgia,Logistic,primary,0.25,overall,7807,7217,37139,792,631,445,21.325291,Threshold sensitivity,1,0.54924242,0.52090552,0.5805578,435
+Georgia,Logistic,primary,0.25,overall,7807,7217,37139,792,631,445,21.325291,Threshold sensitivity,2,0.83080808,0.80649321,0.85733206,658
+Georgia,Logistic,primary,0.25,overall,7807,7217,37139,792,631,445,21.325291,Threshold sensitivity,4,1,1,1,792
+Georgia,Logistic,primary,0.25,Race | BLACK,4534,4208,21684,495,373,274,22.827892,Random,1,0.25,0.25,0.25,123.75
+Georgia,Logistic,primary,0.25,Race | BLACK,4534,4208,21684,495,373,274,22.827892,Random,2,0.5,0.5,0.5,247.5
+Georgia,Logistic,primary,0.25,Race | BLACK,4534,4208,21684,495,373,274,22.827892,Random,4,1,1,1,495
+Georgia,Logistic,primary,0.25,Race | BLACK,4534,4208,21684,495,373,274,22.827892,Fixed checklist,1,0.50909091,0.47627858,0.54592209,252
+Georgia,Logistic,primary,0.25,Race | BLACK,4534,4208,21684,495,373,274,22.827892,Fixed checklist,2,0.75555556,0.72275131,0.78969368,374
+Georgia,Logistic,primary,0.25,Race | BLACK,4534,4208,21684,495,373,274,22.827892,Fixed checklist,4,1,1,1,495
+Georgia,Logistic,primary,0.25,Race | BLACK,4534,4208,21684,495,373,274,22.827892,Validation checklist,1,0.50909091,0.47627858,0.54592209,252
+Georgia,Logistic,primary,0.25,Race | BLACK,4534,4208,21684,495,373,274,22.827892,Validation checklist,2,0.75555556,0.72275131,0.78969368,374
+Georgia,Logistic,primary,0.25,Race | BLACK,4534,4208,21684,495,373,274,22.827892,Validation checklist,4,1,1,1,495
+Georgia,Logistic,primary,0.25,Race | BLACK,4534,4208,21684,495,373,274,22.827892,SHAP,1,0.33737374,0.29849376,0.37784032,167
+Georgia,Logistic,primary,0.25,Race | BLACK,4534,4208,21684,495,373,274,22.827892,SHAP,2,0.61414141,0.57168795,0.65732367,304
+Georgia,Logistic,primary,0.25,Race | BLACK,4534,4208,21684,495,373,274,22.827892,SHAP,4,1,1,1,495
+Georgia,Logistic,primary,0.25,Race | BLACK,4534,4208,21684,495,373,274,22.827892,Threshold sensitivity,1,0.54545455,0.51189897,0.58465752,270
+Georgia,Logistic,primary,0.25,Race | BLACK,4534,4208,21684,495,373,274,22.827892,Threshold sensitivity,2,0.83232323,0.8012292,0.86475951,412
+Georgia,Logistic,primary,0.25,Race | BLACK,4534,4208,21684,495,373,274,22.827892,Threshold sensitivity,4,1,1,1,495
+Georgia,Logistic,primary,0.25,Race | WHITE,3273,3009,15455,297,258,171,19.217082,Random,1,0.25,0.25,0.25,74.25
+Georgia,Logistic,primary,0.25,Race | WHITE,3273,3009,15455,297,258,171,19.217082,Random,2,0.5,0.5,0.5,148.5
+Georgia,Logistic,primary,0.25,Race | WHITE,3273,3009,15455,297,258,171,19.217082,Random,4,1,1,1,297
+Georgia,Logistic,primary,0.25,Race | WHITE,3273,3009,15455,297,258,171,19.217082,Fixed checklist,1,0.52861953,0.48160535,0.5791498,157
+Georgia,Logistic,primary,0.25,Race | WHITE,3273,3009,15455,297,258,171,19.217082,Fixed checklist,2,0.76094276,0.72099953,0.80458048,226
+Georgia,Logistic,primary,0.25,Race | WHITE,3273,3009,15455,297,258,171,19.217082,Fixed checklist,4,1,1,1,297
+Georgia,Logistic,primary,0.25,Race | WHITE,3273,3009,15455,297,258,171,19.217082,Validation checklist,1,0.52861953,0.48160535,0.5791498,157
+Georgia,Logistic,primary,0.25,Race | WHITE,3273,3009,15455,297,258,171,19.217082,Validation checklist,2,0.76094276,0.72099953,0.80458048,226
+Georgia,Logistic,primary,0.25,Race | WHITE,3273,3009,15455,297,258,171,19.217082,Validation checklist,4,1,1,1,297
+Georgia,Logistic,primary,0.25,Race | WHITE,3273,3009,15455,297,258,171,19.217082,SHAP,1,0.36700337,0.31999051,0.41841133,109
+Georgia,Logistic,primary,0.25,Race | WHITE,3273,3009,15455,297,258,171,19.217082,SHAP,2,0.63299663,0.58302676,0.6866311,188
+Georgia,Logistic,primary,0.25,Race | WHITE,3273,3009,15455,297,258,171,19.217082,SHAP,4,1,1,1,297
+Georgia,Logistic,primary,0.25,Race | WHITE,3273,3009,15455,297,258,171,19.217082,Threshold sensitivity,1,0.55555556,0.50689306,0.60793128,165
+Georgia,Logistic,primary,0.25,Race | WHITE,3273,3009,15455,297,258,171,19.217082,Threshold sensitivity,2,0.82828283,0.79,0.87086112,246
+Georgia,Logistic,primary,0.25,Race | WHITE,3273,3009,15455,297,258,171,19.217082,Threshold sensitivity,4,1,1,1,297
+Georgia,Logistic,primary,0.25,Sex or gender | F,950,901,4803,83,66,45,17.280866,Random,1,0.25,0.25,0.25,20.75
+Georgia,Logistic,primary,0.25,Sex or gender | F,950,901,4803,83,66,45,17.280866,Random,2,0.5,0.5,0.5,41.5
+Georgia,Logistic,primary,0.25,Sex or gender | F,950,901,4803,83,66,45,17.280866,Random,4,1,1,1,83
+Georgia,Logistic,primary,0.25,Sex or gender | F,950,901,4803,83,66,45,17.280866,Fixed checklist,1,0.4939759,0.41461312,0.6,41
+Georgia,Logistic,primary,0.25,Sex or gender | F,950,901,4803,83,66,45,17.280866,Fixed checklist,2,0.71084337,0.64285714,0.7924691,59
+Georgia,Logistic,primary,0.25,Sex or gender | F,950,901,4803,83,66,45,17.280866,Fixed checklist,4,1,1,1,83
+Georgia,Logistic,primary,0.25,Sex or gender | F,950,901,4803,83,66,45,17.280866,Validation checklist,1,0.4939759,0.41461312,0.6,41
+Georgia,Logistic,primary,0.25,Sex or gender | F,950,901,4803,83,66,45,17.280866,Validation checklist,2,0.71084337,0.64285714,0.7924691,59
+Georgia,Logistic,primary,0.25,Sex or gender | F,950,901,4803,83,66,45,17.280866,Validation checklist,4,1,1,1,83
+Georgia,Logistic,primary,0.25,Sex or gender | F,950,901,4803,83,66,45,17.280866,SHAP,1,0.3253012,0.24297649,0.42861664,27
+Georgia,Logistic,primary,0.25,Sex or gender | F,950,901,4803,83,66,45,17.280866,SHAP,2,0.59036145,0.48809524,0.69318182,49
+Georgia,Logistic,primary,0.25,Sex or gender | F,950,901,4803,83,66,45,17.280866,SHAP,4,1,1,1,83
+Georgia,Logistic,primary,0.25,Sex or gender | F,950,901,4803,83,66,45,17.280866,Threshold sensitivity,1,0.53012048,0.44953464,0.63492063,44
+Georgia,Logistic,primary,0.25,Sex or gender | F,950,901,4803,83,66,45,17.280866,Threshold sensitivity,2,0.80722892,0.72826087,0.88888889,67
+Georgia,Logistic,primary,0.25,Sex or gender | F,950,901,4803,83,66,45,17.280866,Threshold sensitivity,4,1,1,1,83
+Georgia,Logistic,primary,0.25,Sex or gender | M,6857,6316,32336,709,565,400,21.926027,Random,1,0.25,0.25,0.25,177.25
+Georgia,Logistic,primary,0.25,Sex or gender | M,6857,6316,32336,709,565,400,21.926027,Random,2,0.5,0.5,0.5,354.5
+Georgia,Logistic,primary,0.25,Sex or gender | M,6857,6316,32336,709,565,400,21.926027,Random,4,1,1,1,709
+Georgia,Logistic,primary,0.25,Sex or gender | M,6857,6316,32336,709,565,400,21.926027,Fixed checklist,1,0.5190409,0.48917666,0.54976896,368
+Georgia,Logistic,primary,0.25,Sex or gender | M,6857,6316,32336,709,565,400,21.926027,Fixed checklist,2,0.76304654,0.73490205,0.79111111,541
+Georgia,Logistic,primary,0.25,Sex or gender | M,6857,6316,32336,709,565,400,21.926027,Fixed checklist,4,1,1,1,709
+Georgia,Logistic,primary,0.25,Sex or gender | M,6857,6316,32336,709,565,400,21.926027,Validation checklist,1,0.5190409,0.48917666,0.54976896,368
+Georgia,Logistic,primary,0.25,Sex or gender | M,6857,6316,32336,709,565,400,21.926027,Validation checklist,2,0.76304654,0.73490205,0.79111111,541
+Georgia,Logistic,primary,0.25,Sex or gender | M,6857,6316,32336,709,565,400,21.926027,Validation checklist,4,1,1,1,709
+Georgia,Logistic,primary,0.25,Sex or gender | M,6857,6316,32336,709,565,400,21.926027,SHAP,1,0.35119887,0.31926422,0.38495022,249
+Georgia,Logistic,primary,0.25,Sex or gender | M,6857,6316,32336,709,565,400,21.926027,SHAP,2,0.6248237,0.59063181,0.65934321,443
+Georgia,Logistic,primary,0.25,Sex or gender | M,6857,6316,32336,709,565,400,21.926027,SHAP,4,1,1,1,709
+Georgia,Logistic,primary,0.25,Sex or gender | M,6857,6316,32336,709,565,400,21.926027,Threshold sensitivity,1,0.55148096,0.52199223,0.58103346,391
+Georgia,Logistic,primary,0.25,Sex or gender | M,6857,6316,32336,709,565,400,21.926027,Threshold sensitivity,2,0.83356841,0.8085632,0.85905257,591
+Georgia,Logistic,primary,0.25,Sex or gender | M,6857,6316,32336,709,565,400,21.926027,Threshold sensitivity,4,1,1,1,709
+Georgia,Logistic,stress_magnitude,0.25,overall,7807,7153,27112,1321,1058,843,48.723812,Random,1,0.25,,,330.25
+Georgia,Logistic,stress_magnitude,0.25,overall,7807,7153,27112,1321,1058,843,48.723812,Random,2,0.5,,,660.5
+Georgia,Logistic,stress_magnitude,0.25,overall,7807,7153,27112,1321,1058,843,48.723812,Random,4,1,,,1321
+Georgia,Logistic,stress_magnitude,0.25,overall,7807,7153,27112,1321,1058,843,48.723812,Fixed checklist,1,0.57380772,,,758
+Georgia,Logistic,stress_magnitude,0.25,overall,7807,7153,27112,1321,1058,843,48.723812,Fixed checklist,2,0.81150643,,,1072
+Georgia,Logistic,stress_magnitude,0.25,overall,7807,7153,27112,1321,1058,843,48.723812,Fixed checklist,4,1,,,1321
+Georgia,Logistic,stress_magnitude,0.25,overall,7807,7153,27112,1321,1058,843,48.723812,Validation checklist,1,0.57380772,,,758
+Georgia,Logistic,stress_magnitude,0.25,overall,7807,7153,27112,1321,1058,843,48.723812,Validation checklist,2,0.81150643,,,1072
+Georgia,Logistic,stress_magnitude,0.25,overall,7807,7153,27112,1321,1058,843,48.723812,Validation checklist,4,1,,,1321
+Georgia,Logistic,stress_magnitude,0.25,overall,7807,7153,27112,1321,1058,843,48.723812,SHAP,1,0.35352006,,,467
+Georgia,Logistic,stress_magnitude,0.25,overall,7807,7153,27112,1321,1058,843,48.723812,SHAP,2,0.64420893,,,851
+Georgia,Logistic,stress_magnitude,0.25,overall,7807,7153,27112,1321,1058,843,48.723812,SHAP,4,1,,,1321
+Georgia,Logistic,stress_magnitude,0.25,overall,7807,7153,27112,1321,1058,843,48.723812,Threshold sensitivity,1,0.60635882,,,801
+Georgia,Logistic,stress_magnitude,0.25,overall,7807,7153,27112,1321,1058,843,48.723812,Threshold sensitivity,2,0.8652536,,,1143
+Georgia,Logistic,stress_magnitude,0.25,overall,7807,7153,27112,1321,1058,843,48.723812,Threshold sensitivity,4,1,,,1321
+Georgia,Logistic,stress_pair,0.25,overall,7807,4579,7431,98,70,98,13.187996,Random,1,0.25,,,24.5
+Georgia,Logistic,stress_pair,0.25,overall,7807,4579,7431,98,70,98,13.187996,Random,2,0.5,,,49
+Georgia,Logistic,stress_pair,0.25,overall,7807,4579,7431,98,70,98,13.187996,Random,4,1,,,98
+Georgia,Logistic,stress_pair,0.25,overall,7807,4579,7431,98,70,98,13.187996,Fixed checklist,1,1,,,98
+Georgia,Logistic,stress_pair,0.25,overall,7807,4579,7431,98,70,98,13.187996,Fixed checklist,2,1,,,98
+Georgia,Logistic,stress_pair,0.25,overall,7807,4579,7431,98,70,98,13.187996,Fixed checklist,4,1,,,98
+Georgia,Logistic,stress_pair,0.25,overall,7807,4579,7431,98,70,98,13.187996,Validation checklist,1,1,,,98
+Georgia,Logistic,stress_pair,0.25,overall,7807,4579,7431,98,70,98,13.187996,Validation checklist,2,1,,,98
+Georgia,Logistic,stress_pair,0.25,overall,7807,4579,7431,98,70,98,13.187996,Validation checklist,4,1,,,98
+Georgia,Logistic,stress_pair,0.25,overall,7807,4579,7431,98,70,98,13.187996,SHAP,1,0.58163265,,,57
+Georgia,Logistic,stress_pair,0.25,overall,7807,4579,7431,98,70,98,13.187996,SHAP,2,0.81632653,,,80
+Georgia,Logistic,stress_pair,0.25,overall,7807,4579,7431,98,70,98,13.187996,SHAP,4,1,,,98
+Georgia,Logistic,stress_pair,0.25,overall,7807,4579,7431,98,70,98,13.187996,Threshold sensitivity,1,1,,,98
+Georgia,Logistic,stress_pair,0.25,overall,7807,4579,7431,98,70,98,13.187996,Threshold sensitivity,2,1,,,98
+Georgia,Logistic,stress_pair,0.25,overall,7807,4579,7431,98,70,98,13.187996,Threshold sensitivity,4,1,,,98
+Georgia,Logistic,primary,0.15,overall,7807,7217,37139,559,475,328,15.051563,Random,1,0.25,,,139.75
+Georgia,Logistic,primary,0.15,overall,7807,7217,37139,559,475,328,15.051563,Random,2,0.5,,,279.5
+Georgia,Logistic,primary,0.15,overall,7807,7217,37139,559,475,328,15.051563,Random,4,1,,,559
+Georgia,Logistic,primary,0.15,overall,7807,7217,37139,559,475,328,15.051563,Fixed checklist,1,0.52057245,,,291
+Georgia,Logistic,primary,0.15,overall,7807,7217,37139,559,475,328,15.051563,Fixed checklist,2,0.73703041,,,412
+Georgia,Logistic,primary,0.15,overall,7807,7217,37139,559,475,328,15.051563,Fixed checklist,4,1,,,559
+Georgia,Logistic,primary,0.15,overall,7807,7217,37139,559,475,328,15.051563,Validation checklist,1,0.52057245,,,291
+Georgia,Logistic,primary,0.15,overall,7807,7217,37139,559,475,328,15.051563,Validation checklist,2,0.73703041,,,412
+Georgia,Logistic,primary,0.15,overall,7807,7217,37139,559,475,328,15.051563,Validation checklist,4,1,,,559
+Georgia,Logistic,primary,0.15,overall,7807,7217,37139,559,475,328,15.051563,SHAP,1,0.34347048,,,192
+Georgia,Logistic,primary,0.15,overall,7807,7217,37139,559,475,328,15.051563,SHAP,2,0.58318426,,,326
+Georgia,Logistic,primary,0.15,overall,7807,7217,37139,559,475,328,15.051563,SHAP,4,1,,,559
+Georgia,Logistic,primary,0.15,overall,7807,7217,37139,559,475,328,15.051563,Threshold sensitivity,1,0.56350626,,,315
+Georgia,Logistic,primary,0.15,overall,7807,7217,37139,559,475,328,15.051563,Threshold sensitivity,2,0.81216458,,,454
+Georgia,Logistic,primary,0.15,overall,7807,7217,37139,559,475,328,15.051563,Threshold sensitivity,4,1,,,559
+Georgia,Logistic,stress_magnitude,0.15,overall,7807,7153,27112,891,748,598,32.863677,Random,1,0.25,,,222.75
+Georgia,Logistic,stress_magnitude,0.15,overall,7807,7153,27112,891,748,598,32.863677,Random,2,0.5,,,445.5
+Georgia,Logistic,stress_magnitude,0.15,overall,7807,7153,27112,891,748,598,32.863677,Random,4,1,,,891
+Georgia,Logistic,stress_magnitude,0.15,overall,7807,7153,27112,891,748,598,32.863677,Fixed checklist,1,0.58473625,,,521
+Georgia,Logistic,stress_magnitude,0.15,overall,7807,7153,27112,891,748,598,32.863677,Fixed checklist,2,0.81705948,,,728
+Georgia,Logistic,stress_magnitude,0.15,overall,7807,7153,27112,891,748,598,32.863677,Fixed checklist,4,1,,,891
+Georgia,Logistic,stress_magnitude,0.15,overall,7807,7153,27112,891,748,598,32.863677,Validation checklist,1,0.58473625,,,521
+Georgia,Logistic,stress_magnitude,0.15,overall,7807,7153,27112,891,748,598,32.863677,Validation checklist,2,0.81705948,,,728
+Georgia,Logistic,stress_magnitude,0.15,overall,7807,7153,27112,891,748,598,32.863677,Validation checklist,4,1,,,891
+Georgia,Logistic,stress_magnitude,0.15,overall,7807,7153,27112,891,748,598,32.863677,SHAP,1,0.40516274,,,361
+Georgia,Logistic,stress_magnitude,0.15,overall,7807,7153,27112,891,748,598,32.863677,SHAP,2,0.65207632,,,581
+Georgia,Logistic,stress_magnitude,0.15,overall,7807,7153,27112,891,748,598,32.863677,SHAP,4,1,,,891
+Georgia,Logistic,stress_magnitude,0.15,overall,7807,7153,27112,891,748,598,32.863677,Threshold sensitivity,1,0.62177329,,,554
+Georgia,Logistic,stress_magnitude,0.15,overall,7807,7153,27112,891,748,598,32.863677,Threshold sensitivity,2,0.86195286,,,768
+Georgia,Logistic,stress_magnitude,0.15,overall,7807,7153,27112,891,748,598,32.863677,Threshold sensitivity,4,1,,,891
+Georgia,Logistic,stress_pair,0.15,overall,7807,4579,7431,69,62,69,9.2854259,Random,1,0.25,,,17.25
+Georgia,Logistic,stress_pair,0.15,overall,7807,4579,7431,69,62,69,9.2854259,Random,2,0.5,,,34.5
+Georgia,Logistic,stress_pair,0.15,overall,7807,4579,7431,69,62,69,9.2854259,Random,4,1,,,69
+Georgia,Logistic,stress_pair,0.15,overall,7807,4579,7431,69,62,69,9.2854259,Fixed checklist,1,1,,,69
+Georgia,Logistic,stress_pair,0.15,overall,7807,4579,7431,69,62,69,9.2854259,Fixed checklist,2,1,,,69
+Georgia,Logistic,stress_pair,0.15,overall,7807,4579,7431,69,62,69,9.2854259,Fixed checklist,4,1,,,69
+Georgia,Logistic,stress_pair,0.15,overall,7807,4579,7431,69,62,69,9.2854259,Validation checklist,1,1,,,69
+Georgia,Logistic,stress_pair,0.15,overall,7807,4579,7431,69,62,69,9.2854259,Validation checklist,2,1,,,69
+Georgia,Logistic,stress_pair,0.15,overall,7807,4579,7431,69,62,69,9.2854259,Validation checklist,4,1,,,69
+Georgia,Logistic,stress_pair,0.15,overall,7807,4579,7431,69,62,69,9.2854259,SHAP,1,0.55072464,,,38
+Georgia,Logistic,stress_pair,0.15,overall,7807,4579,7431,69,62,69,9.2854259,SHAP,2,0.76811594,,,53
+Georgia,Logistic,stress_pair,0.15,overall,7807,4579,7431,69,62,69,9.2854259,SHAP,4,1,,,69
+Georgia,Logistic,stress_pair,0.15,overall,7807,4579,7431,69,62,69,9.2854259,Threshold sensitivity,1,1,,,69
+Georgia,Logistic,stress_pair,0.15,overall,7807,4579,7431,69,62,69,9.2854259,Threshold sensitivity,2,1,,,69
+Georgia,Logistic,stress_pair,0.15,overall,7807,4579,7431,69,62,69,9.2854259,Threshold sensitivity,4,1,,,69
+Georgia,Logistic,primary,0.35,overall,7807,7217,37139,893,855,480,24.044805,Random,1,0.25,,,223.25
+Georgia,Logistic,primary,0.35,overall,7807,7217,37139,893,855,480,24.044805,Random,2,0.5,,,446.5
+Georgia,Logistic,primary,0.35,overall,7807,7217,37139,893,855,480,24.044805,Random,4,1,,,893
+Georgia,Logistic,primary,0.35,overall,7807,7217,37139,893,855,480,24.044805,Fixed checklist,1,0.49048152,,,438
+Georgia,Logistic,primary,0.35,overall,7807,7217,37139,893,855,480,24.044805,Fixed checklist,2,0.74804031,,,668
+Georgia,Logistic,primary,0.35,overall,7807,7217,37139,893,855,480,24.044805,Fixed checklist,4,1,,,893
+Georgia,Logistic,primary,0.35,overall,7807,7217,37139,893,855,480,24.044805,Validation checklist,1,0.49048152,,,438
+Georgia,Logistic,primary,0.35,overall,7807,7217,37139,893,855,480,24.044805,Validation checklist,2,0.74804031,,,668
+Georgia,Logistic,primary,0.35,overall,7807,7217,37139,893,855,480,24.044805,Validation checklist,4,1,,,893
+Georgia,Logistic,primary,0.35,overall,7807,7217,37139,893,855,480,24.044805,SHAP,1,0.30347144,,,271
+Georgia,Logistic,primary,0.35,overall,7807,7217,37139,893,855,480,24.044805,SHAP,2,0.60582307,,,541
+Georgia,Logistic,primary,0.35,overall,7807,7217,37139,893,855,480,24.044805,SHAP,4,1,,,893
+Georgia,Logistic,primary,0.35,overall,7807,7217,37139,893,855,480,24.044805,Threshold sensitivity,1,0.52743561,,,471
+Georgia,Logistic,primary,0.35,overall,7807,7217,37139,893,855,480,24.044805,Threshold sensitivity,2,0.81075028,,,724
+Georgia,Logistic,primary,0.35,overall,7807,7217,37139,893,855,480,24.044805,Threshold sensitivity,4,1,,,893
+Georgia,Logistic,stress_magnitude,0.35,overall,7807,7153,27112,1473,1326,881,54.330186,Random,1,0.25,,,368.25
+Georgia,Logistic,stress_magnitude,0.35,overall,7807,7153,27112,1473,1326,881,54.330186,Random,2,0.5,,,736.5
+Georgia,Logistic,stress_magnitude,0.35,overall,7807,7153,27112,1473,1326,881,54.330186,Random,4,1,,,1473
+Georgia,Logistic,stress_magnitude,0.35,overall,7807,7153,27112,1473,1326,881,54.330186,Fixed checklist,1,0.55600815,,,819
+Georgia,Logistic,stress_magnitude,0.35,overall,7807,7153,27112,1473,1326,881,54.330186,Fixed checklist,2,0.79361847,,,1169
+Georgia,Logistic,stress_magnitude,0.35,overall,7807,7153,27112,1473,1326,881,54.330186,Fixed checklist,4,1,,,1473
+Georgia,Logistic,stress_magnitude,0.35,overall,7807,7153,27112,1473,1326,881,54.330186,Validation checklist,1,0.55600815,,,819
+Georgia,Logistic,stress_magnitude,0.35,overall,7807,7153,27112,1473,1326,881,54.330186,Validation checklist,2,0.79361847,,,1169
+Georgia,Logistic,stress_magnitude,0.35,overall,7807,7153,27112,1473,1326,881,54.330186,Validation checklist,4,1,,,1473
+Georgia,Logistic,stress_magnitude,0.35,overall,7807,7153,27112,1473,1326,881,54.330186,SHAP,1,0.29531568,,,435
+Georgia,Logistic,stress_magnitude,0.35,overall,7807,7153,27112,1473,1326,881,54.330186,SHAP,2,0.59674134,,,879
+Georgia,Logistic,stress_magnitude,0.35,overall,7807,7153,27112,1473,1326,881,54.330186,SHAP,4,1,,,1473
+Georgia,Logistic,stress_magnitude,0.35,overall,7807,7153,27112,1473,1326,881,54.330186,Threshold sensitivity,1,0.58044807,,,855
+Georgia,Logistic,stress_magnitude,0.35,overall,7807,7153,27112,1473,1326,881,54.330186,Threshold sensitivity,2,0.84996606,,,1252
+Georgia,Logistic,stress_magnitude,0.35,overall,7807,7153,27112,1473,1326,881,54.330186,Threshold sensitivity,4,1,,,1473
+Georgia,Logistic,stress_pair,0.35,overall,7807,4579,7431,115,116,115,15.47571,Random,1,0.25,,,28.75
+Georgia,Logistic,stress_pair,0.35,overall,7807,4579,7431,115,116,115,15.47571,Random,2,0.5,,,57.5
+Georgia,Logistic,stress_pair,0.35,overall,7807,4579,7431,115,116,115,15.47571,Random,4,1,,,115
+Georgia,Logistic,stress_pair,0.35,overall,7807,4579,7431,115,116,115,15.47571,Fixed checklist,1,1,,,115
+Georgia,Logistic,stress_pair,0.35,overall,7807,4579,7431,115,116,115,15.47571,Fixed checklist,2,1,,,115
+Georgia,Logistic,stress_pair,0.35,overall,7807,4579,7431,115,116,115,15.47571,Fixed checklist,4,1,,,115
+Georgia,Logistic,stress_pair,0.35,overall,7807,4579,7431,115,116,115,15.47571,Validation checklist,1,1,,,115
+Georgia,Logistic,stress_pair,0.35,overall,7807,4579,7431,115,116,115,15.47571,Validation checklist,2,1,,,115
+Georgia,Logistic,stress_pair,0.35,overall,7807,4579,7431,115,116,115,15.47571,Validation checklist,4,1,,,115
+Georgia,Logistic,stress_pair,0.35,overall,7807,4579,7431,115,116,115,15.47571,SHAP,1,0.50434783,,,58
+Georgia,Logistic,stress_pair,0.35,overall,7807,4579,7431,115,116,115,15.47571,SHAP,2,0.87826087,,,101
+Georgia,Logistic,stress_pair,0.35,overall,7807,4579,7431,115,116,115,15.47571,SHAP,4,1,,,115
+Georgia,Logistic,stress_pair,0.35,overall,7807,4579,7431,115,116,115,15.47571,Threshold sensitivity,1,1,,,115
+Georgia,Logistic,stress_pair,0.35,overall,7807,4579,7431,115,116,115,15.47571,Threshold sensitivity,2,1,,,115
+Georgia,Logistic,stress_pair,0.35,overall,7807,4579,7431,115,116,115,15.47571,Threshold sensitivity,4,1,,,115
+Georgia,Shallow tree,primary,0.25,overall,7807,7217,37139,547,534,547,14.728453,Random,1,0.25,0.25,0.25,136.75
+Georgia,Shallow tree,primary,0.25,overall,7807,7217,37139,547,534,547,14.728453,Random,2,0.5,0.5,0.5,273.5
+Georgia,Shallow tree,primary,0.25,overall,7807,7217,37139,547,534,547,14.728453,Random,4,1,1,1,547
+Georgia,Shallow tree,primary,0.25,overall,7807,7217,37139,547,534,547,14.728453,Fixed checklist,1,0.88299817,0.85509774,0.90945923,483
+Georgia,Shallow tree,primary,0.25,overall,7807,7217,37139,547,534,547,14.728453,Fixed checklist,2,1,1,1,547
+Georgia,Shallow tree,primary,0.25,overall,7807,7217,37139,547,534,547,14.728453,Fixed checklist,4,1,1,1,547
+Georgia,Shallow tree,primary,0.25,overall,7807,7217,37139,547,534,547,14.728453,Validation checklist,1,0.88299817,0.85509774,0.90945923,483
+Georgia,Shallow tree,primary,0.25,overall,7807,7217,37139,547,534,547,14.728453,Validation checklist,2,1,1,1,547
+Georgia,Shallow tree,primary,0.25,overall,7807,7217,37139,547,534,547,14.728453,Validation checklist,4,1,1,1,547
+Georgia,Shallow tree,primary,0.25,overall,7807,7217,37139,547,534,547,14.728453,SHAP,1,0.48994516,0.44878437,0.53215043,268
+Georgia,Shallow tree,primary,0.25,overall,7807,7217,37139,547,534,547,14.728453,SHAP,2,1,1,1,547
+Georgia,Shallow tree,primary,0.25,overall,7807,7217,37139,547,534,547,14.728453,SHAP,4,1,1,1,547
+Georgia,Shallow tree,primary,0.25,overall,7807,7217,37139,547,534,547,14.728453,Threshold sensitivity,1,0.96526508,0.94899621,0.9795558,528
+Georgia,Shallow tree,primary,0.25,overall,7807,7217,37139,547,534,547,14.728453,Threshold sensitivity,2,1,1,1,547
+Georgia,Shallow tree,primary,0.25,overall,7807,7217,37139,547,534,547,14.728453,Threshold sensitivity,4,1,1,1,547
+Georgia,Shallow tree,primary,0.25,Race | BLACK,4534,4208,21684,347,332,347,16.002583,Random,1,0.25,0.25,0.25,86.75
+Georgia,Shallow tree,primary,0.25,Race | BLACK,4534,4208,21684,347,332,347,16.002583,Random,2,0.5,0.5,0.5,173.5
+Georgia,Shallow tree,primary,0.25,Race | BLACK,4534,4208,21684,347,332,347,16.002583,Random,4,1,1,1,347
+Georgia,Shallow tree,primary,0.25,Race | BLACK,4534,4208,21684,347,332,347,16.002583,Fixed checklist,1,0.88472622,0.85015249,0.91718235,307
+Georgia,Shallow tree,primary,0.25,Race | BLACK,4534,4208,21684,347,332,347,16.002583,Fixed checklist,2,1,1,1,347
+Georgia,Shallow tree,primary,0.25,Race | BLACK,4534,4208,21684,347,332,347,16.002583,Fixed checklist,4,1,1,1,347
+Georgia,Shallow tree,primary,0.25,Race | BLACK,4534,4208,21684,347,332,347,16.002583,Validation checklist,1,0.88472622,0.85015249,0.91718235,307
+Georgia,Shallow tree,primary,0.25,Race | BLACK,4534,4208,21684,347,332,347,16.002583,Validation checklist,2,1,1,1,347
+Georgia,Shallow tree,primary,0.25,Race | BLACK,4534,4208,21684,347,332,347,16.002583,Validation checklist,4,1,1,1,347
+Georgia,Shallow tree,primary,0.25,Race | BLACK,4534,4208,21684,347,332,347,16.002583,SHAP,1,0.4870317,0.43604474,0.53909621,169
+Georgia,Shallow tree,primary,0.25,Race | BLACK,4534,4208,21684,347,332,347,16.002583,SHAP,2,1,1,1,347
+Georgia,Shallow tree,primary,0.25,Race | BLACK,4534,4208,21684,347,332,347,16.002583,SHAP,4,1,1,1,347
+Georgia,Shallow tree,primary,0.25,Race | BLACK,4534,4208,21684,347,332,347,16.002583,Threshold sensitivity,1,0.96541787,0.94531191,0.98413318,335
+Georgia,Shallow tree,primary,0.25,Race | BLACK,4534,4208,21684,347,332,347,16.002583,Threshold sensitivity,2,1,1,1,347
+Georgia,Shallow tree,primary,0.25,Race | BLACK,4534,4208,21684,347,332,347,16.002583,Threshold sensitivity,4,1,1,1,347
+Georgia,Shallow tree,primary,0.25,Race | WHITE,3273,3009,15455,200,202,200,12.940796,Random,1,0.25,0.25,0.25,50
+Georgia,Shallow tree,primary,0.25,Race | WHITE,3273,3009,15455,200,202,200,12.940796,Random,2,0.5,0.5,0.5,100
+Georgia,Shallow tree,primary,0.25,Race | WHITE,3273,3009,15455,200,202,200,12.940796,Random,4,1,1,1,200
+Georgia,Shallow tree,primary,0.25,Race | WHITE,3273,3009,15455,200,202,200,12.940796,Fixed checklist,1,0.88,0.83333333,0.92268103,176
+Georgia,Shallow tree,primary,0.25,Race | WHITE,3273,3009,15455,200,202,200,12.940796,Fixed checklist,2,1,1,1,200
+Georgia,Shallow tree,primary,0.25,Race | WHITE,3273,3009,15455,200,202,200,12.940796,Fixed checklist,4,1,1,1,200
+Georgia,Shallow tree,primary,0.25,Race | WHITE,3273,3009,15455,200,202,200,12.940796,Validation checklist,1,0.88,0.83333333,0.92268103,176
+Georgia,Shallow tree,primary,0.25,Race | WHITE,3273,3009,15455,200,202,200,12.940796,Validation checklist,2,1,1,1,200
+Georgia,Shallow tree,primary,0.25,Race | WHITE,3273,3009,15455,200,202,200,12.940796,Validation checklist,4,1,1,1,200
+Georgia,Shallow tree,primary,0.25,Race | WHITE,3273,3009,15455,200,202,200,12.940796,SHAP,1,0.495,0.42364242,0.56383661,99
+Georgia,Shallow tree,primary,0.25,Race | WHITE,3273,3009,15455,200,202,200,12.940796,SHAP,2,1,1,1,200
+Georgia,Shallow tree,primary,0.25,Race | WHITE,3273,3009,15455,200,202,200,12.940796,SHAP,4,1,1,1,200
+Georgia,Shallow tree,primary,0.25,Race | WHITE,3273,3009,15455,200,202,200,12.940796,Threshold sensitivity,1,0.965,0.93808918,0.98942076,193
+Georgia,Shallow tree,primary,0.25,Race | WHITE,3273,3009,15455,200,202,200,12.940796,Threshold sensitivity,2,1,1,1,200
+Georgia,Shallow tree,primary,0.25,Race | WHITE,3273,3009,15455,200,202,200,12.940796,Threshold sensitivity,4,1,1,1,200
+Georgia,Shallow tree,primary,0.25,Sex or gender | F,950,901,4803,51,54,51,10.618364,Random,1,0.25,0.25,0.25,12.75
+Georgia,Shallow tree,primary,0.25,Sex or gender | F,950,901,4803,51,54,51,10.618364,Random,2,0.5,0.5,0.5,25.5
+Georgia,Shallow tree,primary,0.25,Sex or gender | F,950,901,4803,51,54,51,10.618364,Random,4,1,1,1,51
+Georgia,Shallow tree,primary,0.25,Sex or gender | F,950,901,4803,51,54,51,10.618364,Fixed checklist,1,0.94117647,0.86666667,1,48
+Georgia,Shallow tree,primary,0.25,Sex or gender | F,950,901,4803,51,54,51,10.618364,Fixed checklist,2,1,1,1,51
+Georgia,Shallow tree,primary,0.25,Sex or gender | F,950,901,4803,51,54,51,10.618364,Fixed checklist,4,1,1,1,51
+Georgia,Shallow tree,primary,0.25,Sex or gender | F,950,901,4803,51,54,51,10.618364,Validation checklist,1,0.94117647,0.86666667,1,48
+Georgia,Shallow tree,primary,0.25,Sex or gender | F,950,901,4803,51,54,51,10.618364,Validation checklist,2,1,1,1,51
+Georgia,Shallow tree,primary,0.25,Sex or gender | F,950,901,4803,51,54,51,10.618364,Validation checklist,4,1,1,1,51
+Georgia,Shallow tree,primary,0.25,Sex or gender | F,950,901,4803,51,54,51,10.618364,SHAP,1,0.68627451,0.54761905,0.80851064,35
+Georgia,Shallow tree,primary,0.25,Sex or gender | F,950,901,4803,51,54,51,10.618364,SHAP,2,1,1,1,51
+Georgia,Shallow tree,primary,0.25,Sex or gender | F,950,901,4803,51,54,51,10.618364,SHAP,4,1,1,1,51
+Georgia,Shallow tree,primary,0.25,Sex or gender | F,950,901,4803,51,54,51,10.618364,Threshold sensitivity,1,0.98039216,0.9347737,1,50
+Georgia,Shallow tree,primary,0.25,Sex or gender | F,950,901,4803,51,54,51,10.618364,Threshold sensitivity,2,1,1,1,51
+Georgia,Shallow tree,primary,0.25,Sex or gender | F,950,901,4803,51,54,51,10.618364,Threshold sensitivity,4,1,1,1,51
+Georgia,Shallow tree,primary,0.25,Sex or gender | M,6857,6316,32336,496,480,496,15.338941,Random,1,0.25,0.25,0.25,124
+Georgia,Shallow tree,primary,0.25,Sex or gender | M,6857,6316,32336,496,480,496,15.338941,Random,2,0.5,0.5,0.5,248
+Georgia,Shallow tree,primary,0.25,Sex or gender | M,6857,6316,32336,496,480,496,15.338941,Random,4,1,1,1,496
+Georgia,Shallow tree,primary,0.25,Sex or gender | M,6857,6316,32336,496,480,496,15.338941,Fixed checklist,1,0.87701613,0.84868246,0.90546423,435
+Georgia,Shallow tree,primary,0.25,Sex or gender | M,6857,6316,32336,496,480,496,15.338941,Fixed checklist,2,1,1,1,496
+Georgia,Shallow tree,primary,0.25,Sex or gender | M,6857,6316,32336,496,480,496,15.338941,Fixed checklist,4,1,1,1,496
+Georgia,Shallow tree,primary,0.25,Sex or gender | M,6857,6316,32336,496,480,496,15.338941,Validation checklist,1,0.87701613,0.84868246,0.90546423,435
+Georgia,Shallow tree,primary,0.25,Sex or gender | M,6857,6316,32336,496,480,496,15.338941,Validation checklist,2,1,1,1,496
+Georgia,Shallow tree,primary,0.25,Sex or gender | M,6857,6316,32336,496,480,496,15.338941,Validation checklist,4,1,1,1,496
+Georgia,Shallow tree,primary,0.25,Sex or gender | M,6857,6316,32336,496,480,496,15.338941,SHAP,1,0.46975806,0.42629482,0.51395131,233
+Georgia,Shallow tree,primary,0.25,Sex or gender | M,6857,6316,32336,496,480,496,15.338941,SHAP,2,1,1,1,496
+Georgia,Shallow tree,primary,0.25,Sex or gender | M,6857,6316,32336,496,480,496,15.338941,SHAP,4,1,1,1,496
+Georgia,Shallow tree,primary,0.25,Sex or gender | M,6857,6316,32336,496,480,496,15.338941,Threshold sensitivity,1,0.96370968,0.94714424,0.97885947,478
+Georgia,Shallow tree,primary,0.25,Sex or gender | M,6857,6316,32336,496,480,496,15.338941,Threshold sensitivity,2,1,1,1,496
+Georgia,Shallow tree,primary,0.25,Sex or gender | M,6857,6316,32336,496,480,496,15.338941,Threshold sensitivity,4,1,1,1,496
+Georgia,Shallow tree,stress_magnitude,0.25,overall,7807,7153,27112,1017,985,1017,37.511065,Random,1,0.25,,,254.25
+Georgia,Shallow tree,stress_magnitude,0.25,overall,7807,7153,27112,1017,985,1017,37.511065,Random,2,0.5,,,508.5
+Georgia,Shallow tree,stress_magnitude,0.25,overall,7807,7153,27112,1017,985,1017,37.511065,Random,4,1,,,1017
+Georgia,Shallow tree,stress_magnitude,0.25,overall,7807,7153,27112,1017,985,1017,37.511065,Fixed checklist,1,0.88003933,,,895
+Georgia,Shallow tree,stress_magnitude,0.25,overall,7807,7153,27112,1017,985,1017,37.511065,Fixed checklist,2,1,,,1017
+Georgia,Shallow tree,stress_magnitude,0.25,overall,7807,7153,27112,1017,985,1017,37.511065,Fixed checklist,4,1,,,1017
+Georgia,Shallow tree,stress_magnitude,0.25,overall,7807,7153,27112,1017,985,1017,37.511065,Validation checklist,1,0.88003933,,,895
+Georgia,Shallow tree,stress_magnitude,0.25,overall,7807,7153,27112,1017,985,1017,37.511065,Validation checklist,2,1,,,1017
+Georgia,Shallow tree,stress_magnitude,0.25,overall,7807,7153,27112,1017,985,1017,37.511065,Validation checklist,4,1,,,1017
+Georgia,Shallow tree,stress_magnitude,0.25,overall,7807,7153,27112,1017,985,1017,37.511065,SHAP,1,0.45427729,,,462
+Georgia,Shallow tree,stress_magnitude,0.25,overall,7807,7153,27112,1017,985,1017,37.511065,SHAP,2,1,,,1017
+Georgia,Shallow tree,stress_magnitude,0.25,overall,7807,7153,27112,1017,985,1017,37.511065,SHAP,4,1,,,1017
+Georgia,Shallow tree,stress_magnitude,0.25,overall,7807,7153,27112,1017,985,1017,37.511065,Threshold sensitivity,1,0.84365782,,,858
+Georgia,Shallow tree,stress_magnitude,0.25,overall,7807,7153,27112,1017,985,1017,37.511065,Threshold sensitivity,2,1,,,1017
+Georgia,Shallow tree,stress_magnitude,0.25,overall,7807,7153,27112,1017,985,1017,37.511065,Threshold sensitivity,4,1,,,1017
+Georgia,Shallow tree,stress_pair,0.25,overall,7807,4579,7431,339,408,339,45.619701,Random,1,0.25,,,84.75
+Georgia,Shallow tree,stress_pair,0.25,overall,7807,4579,7431,339,408,339,45.619701,Random,2,0.5,,,169.5
+Georgia,Shallow tree,stress_pair,0.25,overall,7807,4579,7431,339,408,339,45.619701,Random,4,1,,,339
+Georgia,Shallow tree,stress_pair,0.25,overall,7807,4579,7431,339,408,339,45.619701,Fixed checklist,1,0.8820059,,,299
+Georgia,Shallow tree,stress_pair,0.25,overall,7807,4579,7431,339,408,339,45.619701,Fixed checklist,2,1,,,339
+Georgia,Shallow tree,stress_pair,0.25,overall,7807,4579,7431,339,408,339,45.619701,Fixed checklist,4,1,,,339
+Georgia,Shallow tree,stress_pair,0.25,overall,7807,4579,7431,339,408,339,45.619701,Validation checklist,1,0.8820059,,,299
+Georgia,Shallow tree,stress_pair,0.25,overall,7807,4579,7431,339,408,339,45.619701,Validation checklist,2,1,,,339
+Georgia,Shallow tree,stress_pair,0.25,overall,7807,4579,7431,339,408,339,45.619701,Validation checklist,4,1,,,339
+Georgia,Shallow tree,stress_pair,0.25,overall,7807,4579,7431,339,408,339,45.619701,SHAP,1,0.35988201,,,122
+Georgia,Shallow tree,stress_pair,0.25,overall,7807,4579,7431,339,408,339,45.619701,SHAP,2,1,,,339
+Georgia,Shallow tree,stress_pair,0.25,overall,7807,4579,7431,339,408,339,45.619701,SHAP,4,1,,,339
+Georgia,Shallow tree,stress_pair,0.25,overall,7807,4579,7431,339,408,339,45.619701,Threshold sensitivity,1,0.96165192,,,326
+Georgia,Shallow tree,stress_pair,0.25,overall,7807,4579,7431,339,408,339,45.619701,Threshold sensitivity,2,1,,,339
+Georgia,Shallow tree,stress_pair,0.25,overall,7807,4579,7431,339,408,339,45.619701,Threshold sensitivity,4,1,,,339
+Georgia,Shallow tree,primary,0.15,overall,7807,7217,37139,443,493,443,11.928162,Random,1,0.25,,,110.75
+Georgia,Shallow tree,primary,0.15,overall,7807,7217,37139,443,493,443,11.928162,Random,2,0.5,,,221.5
+Georgia,Shallow tree,primary,0.15,overall,7807,7217,37139,443,493,443,11.928162,Random,4,1,,,443
+Georgia,Shallow tree,primary,0.15,overall,7807,7217,37139,443,493,443,11.928162,Fixed checklist,1,0.37923251,,,168
+Georgia,Shallow tree,primary,0.15,overall,7807,7217,37139,443,493,443,11.928162,Fixed checklist,2,1,,,443
+Georgia,Shallow tree,primary,0.15,overall,7807,7217,37139,443,493,443,11.928162,Fixed checklist,4,1,,,443
+Georgia,Shallow tree,primary,0.15,overall,7807,7217,37139,443,493,443,11.928162,Validation checklist,1,0.37923251,,,168
+Georgia,Shallow tree,primary,0.15,overall,7807,7217,37139,443,493,443,11.928162,Validation checklist,2,1,,,443
+Georgia,Shallow tree,primary,0.15,overall,7807,7217,37139,443,493,443,11.928162,Validation checklist,4,1,,,443
+Georgia,Shallow tree,primary,0.15,overall,7807,7217,37139,443,493,443,11.928162,SHAP,1,0.37923251,,,168
+Georgia,Shallow tree,primary,0.15,overall,7807,7217,37139,443,493,443,11.928162,SHAP,2,1,,,443
+Georgia,Shallow tree,primary,0.15,overall,7807,7217,37139,443,493,443,11.928162,SHAP,4,1,,,443
+Georgia,Shallow tree,primary,0.15,overall,7807,7217,37139,443,493,443,11.928162,Threshold sensitivity,1,0.83295711,,,369
+Georgia,Shallow tree,primary,0.15,overall,7807,7217,37139,443,493,443,11.928162,Threshold sensitivity,2,1,,,443
+Georgia,Shallow tree,primary,0.15,overall,7807,7217,37139,443,493,443,11.928162,Threshold sensitivity,4,1,,,443
+Georgia,Shallow tree,stress_magnitude,0.15,overall,7807,7153,27112,852,927,852,31.425199,Random,1,0.25,,,213
+Georgia,Shallow tree,stress_magnitude,0.15,overall,7807,7153,27112,852,927,852,31.425199,Random,2,0.5,,,426
+Georgia,Shallow tree,stress_magnitude,0.15,overall,7807,7153,27112,852,927,852,31.425199,Random,4,1,,,852
+Georgia,Shallow tree,stress_magnitude,0.15,overall,7807,7153,27112,852,927,852,31.425199,Fixed checklist,1,0.34859155,,,297
+Georgia,Shallow tree,stress_magnitude,0.15,overall,7807,7153,27112,852,927,852,31.425199,Fixed checklist,2,1,,,852
+Georgia,Shallow tree,stress_magnitude,0.15,overall,7807,7153,27112,852,927,852,31.425199,Fixed checklist,4,1,,,852
+Georgia,Shallow tree,stress_magnitude,0.15,overall,7807,7153,27112,852,927,852,31.425199,Validation checklist,1,0.34859155,,,297
+Georgia,Shallow tree,stress_magnitude,0.15,overall,7807,7153,27112,852,927,852,31.425199,Validation checklist,2,1,,,852
+Georgia,Shallow tree,stress_magnitude,0.15,overall,7807,7153,27112,852,927,852,31.425199,Validation checklist,4,1,,,852
+Georgia,Shallow tree,stress_magnitude,0.15,overall,7807,7153,27112,852,927,852,31.425199,SHAP,1,0.34859155,,,297
+Georgia,Shallow tree,stress_magnitude,0.15,overall,7807,7153,27112,852,927,852,31.425199,SHAP,2,1,,,852
+Georgia,Shallow tree,stress_magnitude,0.15,overall,7807,7153,27112,852,927,852,31.425199,SHAP,4,1,,,852
+Georgia,Shallow tree,stress_magnitude,0.15,overall,7807,7153,27112,852,927,852,31.425199,Threshold sensitivity,1,0.49295775,,,420
+Georgia,Shallow tree,stress_magnitude,0.15,overall,7807,7153,27112,852,927,852,31.425199,Threshold sensitivity,2,1,,,852
+Georgia,Shallow tree,stress_magnitude,0.15,overall,7807,7153,27112,852,927,852,31.425199,Threshold sensitivity,4,1,,,852
+Georgia,Shallow tree,stress_pair,0.15,overall,7807,4579,7431,244,348,244,32.835419,Random,1,0.25,,,61
+Georgia,Shallow tree,stress_pair,0.15,overall,7807,4579,7431,244,348,244,32.835419,Random,2,0.5,,,122
+Georgia,Shallow tree,stress_pair,0.15,overall,7807,4579,7431,244,348,244,32.835419,Random,4,1,,,244
+Georgia,Shallow tree,stress_pair,0.15,overall,7807,4579,7431,244,348,244,32.835419,Fixed checklist,1,0.25409836,,,62
+Georgia,Shallow tree,stress_pair,0.15,overall,7807,4579,7431,244,348,244,32.835419,Fixed checklist,2,1,,,244
+Georgia,Shallow tree,stress_pair,0.15,overall,7807,4579,7431,244,348,244,32.835419,Fixed checklist,4,1,,,244
+Georgia,Shallow tree,stress_pair,0.15,overall,7807,4579,7431,244,348,244,32.835419,Validation checklist,1,0.25409836,,,62
+Georgia,Shallow tree,stress_pair,0.15,overall,7807,4579,7431,244,348,244,32.835419,Validation checklist,2,1,,,244
+Georgia,Shallow tree,stress_pair,0.15,overall,7807,4579,7431,244,348,244,32.835419,Validation checklist,4,1,,,244
+Georgia,Shallow tree,stress_pair,0.15,overall,7807,4579,7431,244,348,244,32.835419,SHAP,1,0.25409836,,,62
+Georgia,Shallow tree,stress_pair,0.15,overall,7807,4579,7431,244,348,244,32.835419,SHAP,2,1,,,244
+Georgia,Shallow tree,stress_pair,0.15,overall,7807,4579,7431,244,348,244,32.835419,SHAP,4,1,,,244
+Georgia,Shallow tree,stress_pair,0.15,overall,7807,4579,7431,244,348,244,32.835419,Threshold sensitivity,1,0.73770492,,,180
+Georgia,Shallow tree,stress_pair,0.15,overall,7807,4579,7431,244,348,244,32.835419,Threshold sensitivity,2,1,,,244
+Georgia,Shallow tree,stress_pair,0.15,overall,7807,4579,7431,244,348,244,32.835419,Threshold sensitivity,4,1,,,244
+Georgia,Shallow tree,primary,0.35,overall,7807,7217,37139,654,600,654,17.609521,Random,1,0.25,,,163.5
+Georgia,Shallow tree,primary,0.35,overall,7807,7217,37139,654,600,654,17.609521,Random,2,0.5,,,327
+Georgia,Shallow tree,primary,0.35,overall,7807,7217,37139,654,600,654,17.609521,Random,4,1,,,654
+Georgia,Shallow tree,primary,0.35,overall,7807,7217,37139,654,600,654,17.609521,Fixed checklist,1,1,,,654
+Georgia,Shallow tree,primary,0.35,overall,7807,7217,37139,654,600,654,17.609521,Fixed checklist,2,1,,,654
+Georgia,Shallow tree,primary,0.35,overall,7807,7217,37139,654,600,654,17.609521,Fixed checklist,4,1,,,654
+Georgia,Shallow tree,primary,0.35,overall,7807,7217,37139,654,600,654,17.609521,Validation checklist,1,1,,,654
+Georgia,Shallow tree,primary,0.35,overall,7807,7217,37139,654,600,654,17.609521,Validation checklist,2,1,,,654
+Georgia,Shallow tree,primary,0.35,overall,7807,7217,37139,654,600,654,17.609521,Validation checklist,4,1,,,654
+Georgia,Shallow tree,primary,0.35,overall,7807,7217,37139,654,600,654,17.609521,SHAP,1,0.5764526,,,377
+Georgia,Shallow tree,primary,0.35,overall,7807,7217,37139,654,600,654,17.609521,SHAP,2,1,,,654
+Georgia,Shallow tree,primary,0.35,overall,7807,7217,37139,654,600,654,17.609521,SHAP,4,1,,,654
+Georgia,Shallow tree,primary,0.35,overall,7807,7217,37139,654,600,654,17.609521,Threshold sensitivity,1,1,,,654
+Georgia,Shallow tree,primary,0.35,overall,7807,7217,37139,654,600,654,17.609521,Threshold sensitivity,2,1,,,654
+Georgia,Shallow tree,primary,0.35,overall,7807,7217,37139,654,600,654,17.609521,Threshold sensitivity,4,1,,,654
+Georgia,Shallow tree,stress_magnitude,0.35,overall,7807,7153,27112,1126,1045,1126,41.531425,Random,1,0.25,,,281.5
+Georgia,Shallow tree,stress_magnitude,0.35,overall,7807,7153,27112,1126,1045,1126,41.531425,Random,2,0.5,,,563
+Georgia,Shallow tree,stress_magnitude,0.35,overall,7807,7153,27112,1126,1045,1126,41.531425,Random,4,1,,,1126
+Georgia,Shallow tree,stress_magnitude,0.35,overall,7807,7153,27112,1126,1045,1126,41.531425,Fixed checklist,1,1,,,1126
+Georgia,Shallow tree,stress_magnitude,0.35,overall,7807,7153,27112,1126,1045,1126,41.531425,Fixed checklist,2,1,,,1126
+Georgia,Shallow tree,stress_magnitude,0.35,overall,7807,7153,27112,1126,1045,1126,41.531425,Fixed checklist,4,1,,,1126
+Georgia,Shallow tree,stress_magnitude,0.35,overall,7807,7153,27112,1126,1045,1126,41.531425,Validation checklist,1,1,,,1126
+Georgia,Shallow tree,stress_magnitude,0.35,overall,7807,7153,27112,1126,1045,1126,41.531425,Validation checklist,2,1,,,1126
+Georgia,Shallow tree,stress_magnitude,0.35,overall,7807,7153,27112,1126,1045,1126,41.531425,Validation checklist,4,1,,,1126
+Georgia,Shallow tree,stress_magnitude,0.35,overall,7807,7153,27112,1126,1045,1126,41.531425,SHAP,1,0.50888099,,,573
+Georgia,Shallow tree,stress_magnitude,0.35,overall,7807,7153,27112,1126,1045,1126,41.531425,SHAP,2,1,,,1126
+Georgia,Shallow tree,stress_magnitude,0.35,overall,7807,7153,27112,1126,1045,1126,41.531425,SHAP,4,1,,,1126
+Georgia,Shallow tree,stress_magnitude,0.35,overall,7807,7153,27112,1126,1045,1126,41.531425,Threshold sensitivity,1,0.93694494,,,1055
+Georgia,Shallow tree,stress_magnitude,0.35,overall,7807,7153,27112,1126,1045,1126,41.531425,Threshold sensitivity,2,1,,,1126
+Georgia,Shallow tree,stress_magnitude,0.35,overall,7807,7153,27112,1126,1045,1126,41.531425,Threshold sensitivity,4,1,,,1126
+Georgia,Shallow tree,stress_pair,0.35,overall,7807,4579,7431,416,438,416,55.981698,Random,1,0.25,,,104
+Georgia,Shallow tree,stress_pair,0.35,overall,7807,4579,7431,416,438,416,55.981698,Random,2,0.5,,,208
+Georgia,Shallow tree,stress_pair,0.35,overall,7807,4579,7431,416,438,416,55.981698,Random,4,1,,,416
+Georgia,Shallow tree,stress_pair,0.35,overall,7807,4579,7431,416,438,416,55.981698,Fixed checklist,1,1,,,416
+Georgia,Shallow tree,stress_pair,0.35,overall,7807,4579,7431,416,438,416,55.981698,Fixed checklist,2,1,,,416
+Georgia,Shallow tree,stress_pair,0.35,overall,7807,4579,7431,416,438,416,55.981698,Fixed checklist,4,1,,,416
+Georgia,Shallow tree,stress_pair,0.35,overall,7807,4579,7431,416,438,416,55.981698,Validation checklist,1,1,,,416
+Georgia,Shallow tree,stress_pair,0.35,overall,7807,4579,7431,416,438,416,55.981698,Validation checklist,2,1,,,416
+Georgia,Shallow tree,stress_pair,0.35,overall,7807,4579,7431,416,438,416,55.981698,Validation checklist,4,1,,,416
+Georgia,Shallow tree,stress_pair,0.35,overall,7807,4579,7431,416,438,416,55.981698,SHAP,1,0.45913462,,,191
+Georgia,Shallow tree,stress_pair,0.35,overall,7807,4579,7431,416,438,416,55.981698,SHAP,2,1,,,416
+Georgia,Shallow tree,stress_pair,0.35,overall,7807,4579,7431,416,438,416,55.981698,SHAP,4,1,,,416
+Georgia,Shallow tree,stress_pair,0.35,overall,7807,4579,7431,416,438,416,55.981698,Threshold sensitivity,1,1,,,416
+Georgia,Shallow tree,stress_pair,0.35,overall,7807,4579,7431,416,438,416,55.981698,Threshold sensitivity,2,1,,,416
+Georgia,Shallow tree,stress_pair,0.35,overall,7807,4579,7431,416,438,416,55.981698,Threshold sensitivity,4,1,,,416
+Georgia,XGBoost,primary,0.25,overall,7807,7217,37139,804,784,504,21.648402,Random,1,0.25,0.25,0.25,201
+Georgia,XGBoost,primary,0.25,overall,7807,7217,37139,804,784,504,21.648402,Random,2,0.5,0.5,0.5,402
+Georgia,XGBoost,primary,0.25,overall,7807,7217,37139,804,784,504,21.648402,Random,4,1,1,1,804
+Georgia,XGBoost,primary,0.25,overall,7807,7217,37139,804,784,504,21.648402,Fixed checklist,1,0.46641791,0.4349727,0.49934811,375
+Georgia,XGBoost,primary,0.25,overall,7807,7217,37139,804,784,504,21.648402,Fixed checklist,2,0.71144279,0.68271231,0.74149924,572
+Georgia,XGBoost,primary,0.25,overall,7807,7217,37139,804,784,504,21.648402,Fixed checklist,4,1,1,1,804
+Georgia,XGBoost,primary,0.25,overall,7807,7217,37139,804,784,504,21.648402,Validation checklist,1,0.46641791,0.4349727,0.49934811,375
+Georgia,XGBoost,primary,0.25,overall,7807,7217,37139,804,784,504,21.648402,Validation checklist,2,0.71144279,0.68271231,0.74149924,572
+Georgia,XGBoost,primary,0.25,overall,7807,7217,37139,804,784,504,21.648402,Validation checklist,4,1,1,1,804
+Georgia,XGBoost,primary,0.25,overall,7807,7217,37139,804,784,504,21.648402,SHAP,1,0.28731343,0.25425644,0.31857405,231
+Georgia,XGBoost,primary,0.25,overall,7807,7217,37139,804,784,504,21.648402,SHAP,2,0.56343284,0.52571985,0.59680027,453
+Georgia,XGBoost,primary,0.25,overall,7807,7217,37139,804,784,504,21.648402,SHAP,4,1,1,1,804
+Georgia,XGBoost,primary,0.25,overall,7807,7217,37139,804,784,504,21.648402,Threshold sensitivity,1,0.58830846,0.54698513,0.62826926,473
+Georgia,XGBoost,primary,0.25,overall,7807,7217,37139,804,784,504,21.648402,Threshold sensitivity,2,0.89925373,0.8713439,0.92413457,723
+Georgia,XGBoost,primary,0.25,overall,7807,7217,37139,804,784,504,21.648402,Threshold sensitivity,4,1,1,1,804
+Georgia,XGBoost,primary,0.25,Race | BLACK,4534,4208,21684,524,480,323,24.165283,Random,1,0.25,0.25,0.25,131
+Georgia,XGBoost,primary,0.25,Race | BLACK,4534,4208,21684,524,480,323,24.165283,Random,2,0.5,0.5,0.5,262
+Georgia,XGBoost,primary,0.25,Race | BLACK,4534,4208,21684,524,480,323,24.165283,Random,4,1,1,1,524
+Georgia,XGBoost,primary,0.25,Race | BLACK,4534,4208,21684,524,480,323,24.165283,Fixed checklist,1,0.44847328,0.40969637,0.48723312,235
+Georgia,XGBoost,primary,0.25,Race | BLACK,4534,4208,21684,524,480,323,24.165283,Fixed checklist,2,0.70419847,0.66720209,0.74263526,369
+Georgia,XGBoost,primary,0.25,Race | BLACK,4534,4208,21684,524,480,323,24.165283,Fixed checklist,4,1,1,1,524
+Georgia,XGBoost,primary,0.25,Race | BLACK,4534,4208,21684,524,480,323,24.165283,Validation checklist,1,0.44847328,0.40969637,0.48723312,235
+Georgia,XGBoost,primary,0.25,Race | BLACK,4534,4208,21684,524,480,323,24.165283,Validation checklist,2,0.70419847,0.66720209,0.74263526,369
+Georgia,XGBoost,primary,0.25,Race | BLACK,4534,4208,21684,524,480,323,24.165283,Validation checklist,4,1,1,1,524
+Georgia,XGBoost,primary,0.25,Race | BLACK,4534,4208,21684,524,480,323,24.165283,SHAP,1,0.27671756,0.23767606,0.31837783,145
+Georgia,XGBoost,primary,0.25,Race | BLACK,4534,4208,21684,524,480,323,24.165283,SHAP,2,0.54389313,0.5,0.58730977,285
+Georgia,XGBoost,primary,0.25,Race | BLACK,4534,4208,21684,524,480,323,24.165283,SHAP,4,1,1,1,524
+Georgia,XGBoost,primary,0.25,Race | BLACK,4534,4208,21684,524,480,323,24.165283,Threshold sensitivity,1,0.55343511,0.50527677,0.60038702,290
+Georgia,XGBoost,primary,0.25,Race | BLACK,4534,4208,21684,524,480,323,24.165283,Threshold sensitivity,2,0.89312977,0.85925858,0.92549124,468
+Georgia,XGBoost,primary,0.25,Race | BLACK,4534,4208,21684,524,480,323,24.165283,Threshold sensitivity,4,1,1,1,524
+Georgia,XGBoost,primary,0.25,Race | WHITE,3273,3009,15455,280,304,181,18.117114,Random,1,0.25,0.25,0.25,70
+Georgia,XGBoost,primary,0.25,Race | WHITE,3273,3009,15455,280,304,181,18.117114,Random,2,0.5,0.5,0.5,140
+Georgia,XGBoost,primary,0.25,Race | WHITE,3273,3009,15455,280,304,181,18.117114,Random,4,1,1,1,280
+Georgia,XGBoost,primary,0.25,Race | WHITE,3273,3009,15455,280,304,181,18.117114,Fixed checklist,1,0.5,0.44515393,0.5568193,140
+Georgia,XGBoost,primary,0.25,Race | WHITE,3273,3009,15455,280,304,181,18.117114,Fixed checklist,2,0.725,0.67471648,0.77703455,203
+Georgia,XGBoost,primary,0.25,Race | WHITE,3273,3009,15455,280,304,181,18.117114,Fixed checklist,4,1,1,1,280
+Georgia,XGBoost,primary,0.25,Race | WHITE,3273,3009,15455,280,304,181,18.117114,Validation checklist,1,0.5,0.44515393,0.5568193,140
+Georgia,XGBoost,primary,0.25,Race | WHITE,3273,3009,15455,280,304,181,18.117114,Validation checklist,2,0.725,0.67471648,0.77703455,203
+Georgia,XGBoost,primary,0.25,Race | WHITE,3273,3009,15455,280,304,181,18.117114,Validation checklist,4,1,1,1,280
+Georgia,XGBoost,primary,0.25,Race | WHITE,3273,3009,15455,280,304,181,18.117114,SHAP,1,0.30714286,0.25224366,0.36633918,86
+Georgia,XGBoost,primary,0.25,Race | WHITE,3273,3009,15455,280,304,181,18.117114,SHAP,2,0.6,0.53332721,0.66030714,168
+Georgia,XGBoost,primary,0.25,Race | WHITE,3273,3009,15455,280,304,181,18.117114,SHAP,4,1,1,1,280
+Georgia,XGBoost,primary,0.25,Race | WHITE,3273,3009,15455,280,304,181,18.117114,Threshold sensitivity,1,0.65357143,0.58711332,0.72111739,183
+Georgia,XGBoost,primary,0.25,Race | WHITE,3273,3009,15455,280,304,181,18.117114,Threshold sensitivity,2,0.91071429,0.87096226,0.94717478,255
+Georgia,XGBoost,primary,0.25,Race | WHITE,3273,3009,15455,280,304,181,18.117114,Threshold sensitivity,4,1,1,1,280
+Georgia,XGBoost,primary,0.25,Sex or gender | F,950,901,4803,66,82,41,13.741412,Random,1,0.25,0.25,0.25,16.5
+Georgia,XGBoost,primary,0.25,Sex or gender | F,950,901,4803,66,82,41,13.741412,Random,2,0.5,0.5,0.5,33
+Georgia,XGBoost,primary,0.25,Sex or gender | F,950,901,4803,66,82,41,13.741412,Random,4,1,1,1,66
+Georgia,XGBoost,primary,0.25,Sex or gender | F,950,901,4803,66,82,41,13.741412,Fixed checklist,1,0.31818182,0.20632746,0.45284277,21
+Georgia,XGBoost,primary,0.25,Sex or gender | F,950,901,4803,66,82,41,13.741412,Fixed checklist,2,0.54545455,0.42857143,0.67213115,36
+Georgia,XGBoost,primary,0.25,Sex or gender | F,950,901,4803,66,82,41,13.741412,Fixed checklist,4,1,1,1,66
+Georgia,XGBoost,primary,0.25,Sex or gender | F,950,901,4803,66,82,41,13.741412,Validation checklist,1,0.31818182,0.20632746,0.45284277,21
+Georgia,XGBoost,primary,0.25,Sex or gender | F,950,901,4803,66,82,41,13.741412,Validation checklist,2,0.54545455,0.42857143,0.67213115,36
+Georgia,XGBoost,primary,0.25,Sex or gender | F,950,901,4803,66,82,41,13.741412,Validation checklist,4,1,1,1,66
+Georgia,XGBoost,primary,0.25,Sex or gender | F,950,901,4803,66,82,41,13.741412,SHAP,1,0.24242424,0.14060938,0.35616438,16
+Georgia,XGBoost,primary,0.25,Sex or gender | F,950,901,4803,66,82,41,13.741412,SHAP,2,0.46969697,0.34920635,0.59574468,31
+Georgia,XGBoost,primary,0.25,Sex or gender | F,950,901,4803,66,82,41,13.741412,SHAP,4,1,1,1,66
+Georgia,XGBoost,primary,0.25,Sex or gender | F,950,901,4803,66,82,41,13.741412,Threshold sensitivity,1,0.59090909,0.44926143,0.75409836,39
+Georgia,XGBoost,primary,0.25,Sex or gender | F,950,901,4803,66,82,41,13.741412,Threshold sensitivity,2,0.89393939,0.80882353,0.96611582,59
+Georgia,XGBoost,primary,0.25,Sex or gender | F,950,901,4803,66,82,41,13.741412,Threshold sensitivity,4,1,1,1,66
+Georgia,XGBoost,primary,0.25,Sex or gender | M,6857,6316,32336,738,702,463,22.82286,Random,1,0.25,0.25,0.25,184.5
+Georgia,XGBoost,primary,0.25,Sex or gender | M,6857,6316,32336,738,702,463,22.82286,Random,2,0.5,0.5,0.5,369
+Georgia,XGBoost,primary,0.25,Sex or gender | M,6857,6316,32336,738,702,463,22.82286,Random,4,1,1,1,738
+Georgia,XGBoost,primary,0.25,Sex or gender | M,6857,6316,32336,738,702,463,22.82286,Fixed checklist,1,0.4796748,0.44683505,0.51020618,354
+Georgia,XGBoost,primary,0.25,Sex or gender | M,6857,6316,32336,738,702,463,22.82286,Fixed checklist,2,0.72628726,0.69571226,0.75518891,536
+Georgia,XGBoost,primary,0.25,Sex or gender | M,6857,6316,32336,738,702,463,22.82286,Fixed checklist,4,1,1,1,738
+Georgia,XGBoost,primary,0.25,Sex or gender | M,6857,6316,32336,738,702,463,22.82286,Validation checklist,1,0.4796748,0.44683505,0.51020618,354
+Georgia,XGBoost,primary,0.25,Sex or gender | M,6857,6316,32336,738,702,463,22.82286,Validation checklist,2,0.72628726,0.69571226,0.75518891,536
+Georgia,XGBoost,primary,0.25,Sex or gender | M,6857,6316,32336,738,702,463,22.82286,Validation checklist,4,1,1,1,738
+Georgia,XGBoost,primary,0.25,Sex or gender | M,6857,6316,32336,738,702,463,22.82286,SHAP,1,0.29132791,0.25698952,0.32640187,215
+Georgia,XGBoost,primary,0.25,Sex or gender | M,6857,6316,32336,738,702,463,22.82286,SHAP,2,0.57181572,0.53571429,0.61030197,422
+Georgia,XGBoost,primary,0.25,Sex or gender | M,6857,6316,32336,738,702,463,22.82286,SHAP,4,1,1,1,738
+Georgia,XGBoost,primary,0.25,Sex or gender | M,6857,6316,32336,738,702,463,22.82286,Threshold sensitivity,1,0.58807588,0.54842515,0.62865406,434
+Georgia,XGBoost,primary,0.25,Sex or gender | M,6857,6316,32336,738,702,463,22.82286,Threshold sensitivity,2,0.899729,0.87292771,0.92482927,664
+Georgia,XGBoost,primary,0.25,Sex or gender | M,6857,6316,32336,738,702,463,22.82286,Threshold sensitivity,4,1,1,1,738
+Georgia,XGBoost,stress_magnitude,0.25,overall,7807,7153,27112,1178,1108,759,43.449395,Random,1,0.25,,,294.5
+Georgia,XGBoost,stress_magnitude,0.25,overall,7807,7153,27112,1178,1108,759,43.449395,Random,2,0.5,,,589
+Georgia,XGBoost,stress_magnitude,0.25,overall,7807,7153,27112,1178,1108,759,43.449395,Random,4,1,,,1178
+Georgia,XGBoost,stress_magnitude,0.25,overall,7807,7153,27112,1178,1108,759,43.449395,Fixed checklist,1,0.49490662,,,583
+Georgia,XGBoost,stress_magnitude,0.25,overall,7807,7153,27112,1178,1108,759,43.449395,Fixed checklist,2,0.80814941,,,952
+Georgia,XGBoost,stress_magnitude,0.25,overall,7807,7153,27112,1178,1108,759,43.449395,Fixed checklist,4,1,,,1178
+Georgia,XGBoost,stress_magnitude,0.25,overall,7807,7153,27112,1178,1108,759,43.449395,Validation checklist,1,0.49490662,,,583
+Georgia,XGBoost,stress_magnitude,0.25,overall,7807,7153,27112,1178,1108,759,43.449395,Validation checklist,2,0.80814941,,,952
+Georgia,XGBoost,stress_magnitude,0.25,overall,7807,7153,27112,1178,1108,759,43.449395,Validation checklist,4,1,,,1178
+Georgia,XGBoost,stress_magnitude,0.25,overall,7807,7153,27112,1178,1108,759,43.449395,SHAP,1,0.27758913,,,327
+Georgia,XGBoost,stress_magnitude,0.25,overall,7807,7153,27112,1178,1108,759,43.449395,SHAP,2,0.58658744,,,691
+Georgia,XGBoost,stress_magnitude,0.25,overall,7807,7153,27112,1178,1108,759,43.449395,SHAP,4,1,,,1178
+Georgia,XGBoost,stress_magnitude,0.25,overall,7807,7153,27112,1178,1108,759,43.449395,Threshold sensitivity,1,0.45840407,,,540
+Georgia,XGBoost,stress_magnitude,0.25,overall,7807,7153,27112,1178,1108,759,43.449395,Threshold sensitivity,2,0.7852292,,,925
+Georgia,XGBoost,stress_magnitude,0.25,overall,7807,7153,27112,1178,1108,759,43.449395,Threshold sensitivity,4,1,,,1178
+Georgia,XGBoost,stress_pair,0.25,overall,7807,4579,7431,153,208,139,20.589423,Random,1,0.25816993,,,39.5
+Georgia,XGBoost,stress_pair,0.25,overall,7807,4579,7431,153,208,139,20.589423,Random,2,0.51089325,,,78.166667
+Georgia,XGBoost,stress_pair,0.25,overall,7807,4579,7431,153,208,139,20.589423,Random,4,1,,,153
+Georgia,XGBoost,stress_pair,0.25,overall,7807,4579,7431,153,208,139,20.589423,Fixed checklist,1,0.75163399,,,115
+Georgia,XGBoost,stress_pair,0.25,overall,7807,4579,7431,153,208,139,20.589423,Fixed checklist,2,1,,,153
+Georgia,XGBoost,stress_pair,0.25,overall,7807,4579,7431,153,208,139,20.589423,Fixed checklist,4,1,,,153
+Georgia,XGBoost,stress_pair,0.25,overall,7807,4579,7431,153,208,139,20.589423,Validation checklist,1,0.75163399,,,115
+Georgia,XGBoost,stress_pair,0.25,overall,7807,4579,7431,153,208,139,20.589423,Validation checklist,2,1,,,153
+Georgia,XGBoost,stress_pair,0.25,overall,7807,4579,7431,153,208,139,20.589423,Validation checklist,4,1,,,153
+Georgia,XGBoost,stress_pair,0.25,overall,7807,4579,7431,153,208,139,20.589423,SHAP,1,0.47058824,,,72
+Georgia,XGBoost,stress_pair,0.25,overall,7807,4579,7431,153,208,139,20.589423,SHAP,2,0.78431373,,,120
+Georgia,XGBoost,stress_pair,0.25,overall,7807,4579,7431,153,208,139,20.589423,SHAP,4,1,,,153
+Georgia,XGBoost,stress_pair,0.25,overall,7807,4579,7431,153,208,139,20.589423,Threshold sensitivity,1,0.81699346,,,125
+Georgia,XGBoost,stress_pair,0.25,overall,7807,4579,7431,153,208,139,20.589423,Threshold sensitivity,2,0.92156863,,,141
+Georgia,XGBoost,stress_pair,0.25,overall,7807,4579,7431,153,208,139,20.589423,Threshold sensitivity,4,1,,,153
+Georgia,XGBoost,primary,0.15,overall,7807,7217,37139,600,606,408,16.155524,Random,1,0.25,,,150
+Georgia,XGBoost,primary,0.15,overall,7807,7217,37139,600,606,408,16.155524,Random,2,0.5,,,300
+Georgia,XGBoost,primary,0.15,overall,7807,7217,37139,600,606,408,16.155524,Random,4,1,,,600
+Georgia,XGBoost,primary,0.15,overall,7807,7217,37139,600,606,408,16.155524,Fixed checklist,1,0.465,,,279
+Georgia,XGBoost,primary,0.15,overall,7807,7217,37139,600,606,408,16.155524,Fixed checklist,2,0.76,,,456
+Georgia,XGBoost,primary,0.15,overall,7807,7217,37139,600,606,408,16.155524,Fixed checklist,4,1,,,600
+Georgia,XGBoost,primary,0.15,overall,7807,7217,37139,600,606,408,16.155524,Validation checklist,1,0.465,,,279
+Georgia,XGBoost,primary,0.15,overall,7807,7217,37139,600,606,408,16.155524,Validation checklist,2,0.76,,,456
+Georgia,XGBoost,primary,0.15,overall,7807,7217,37139,600,606,408,16.155524,Validation checklist,4,1,,,600
+Georgia,XGBoost,primary,0.15,overall,7807,7217,37139,600,606,408,16.155524,SHAP,1,0.25833333,,,155
+Georgia,XGBoost,primary,0.15,overall,7807,7217,37139,600,606,408,16.155524,SHAP,2,0.54833333,,,329
+Georgia,XGBoost,primary,0.15,overall,7807,7217,37139,600,606,408,16.155524,SHAP,4,1,,,600
+Georgia,XGBoost,primary,0.15,overall,7807,7217,37139,600,606,408,16.155524,Threshold sensitivity,1,0.635,,,381
+Georgia,XGBoost,primary,0.15,overall,7807,7217,37139,600,606,408,16.155524,Threshold sensitivity,2,0.90833333,,,545
+Georgia,XGBoost,primary,0.15,overall,7807,7217,37139,600,606,408,16.155524,Threshold sensitivity,4,1,,,600
+Georgia,XGBoost,stress_magnitude,0.15,overall,7807,7153,27112,941,831,686,34.707878,Random,1,0.25,,,235.25
+Georgia,XGBoost,stress_magnitude,0.15,overall,7807,7153,27112,941,831,686,34.707878,Random,2,0.5,,,470.5
+Georgia,XGBoost,stress_magnitude,0.15,overall,7807,7153,27112,941,831,686,34.707878,Random,4,1,,,941
+Georgia,XGBoost,stress_magnitude,0.15,overall,7807,7153,27112,941,831,686,34.707878,Fixed checklist,1,0.50265675,,,473
+Georgia,XGBoost,stress_magnitude,0.15,overall,7807,7153,27112,941,831,686,34.707878,Fixed checklist,2,0.8512221,,,801
+Georgia,XGBoost,stress_magnitude,0.15,overall,7807,7153,27112,941,831,686,34.707878,Fixed checklist,4,1,,,941
+Georgia,XGBoost,stress_magnitude,0.15,overall,7807,7153,27112,941,831,686,34.707878,Validation checklist,1,0.50265675,,,473
+Georgia,XGBoost,stress_magnitude,0.15,overall,7807,7153,27112,941,831,686,34.707878,Validation checklist,2,0.8512221,,,801
+Georgia,XGBoost,stress_magnitude,0.15,overall,7807,7153,27112,941,831,686,34.707878,Validation checklist,4,1,,,941
+Georgia,XGBoost,stress_magnitude,0.15,overall,7807,7153,27112,941,831,686,34.707878,SHAP,1,0.30393199,,,286
+Georgia,XGBoost,stress_magnitude,0.15,overall,7807,7153,27112,941,831,686,34.707878,SHAP,2,0.60573858,,,570
+Georgia,XGBoost,stress_magnitude,0.15,overall,7807,7153,27112,941,831,686,34.707878,SHAP,4,1,,,941
+Georgia,XGBoost,stress_magnitude,0.15,overall,7807,7153,27112,941,831,686,34.707878,Threshold sensitivity,1,0.49946865,,,470
+Georgia,XGBoost,stress_magnitude,0.15,overall,7807,7153,27112,941,831,686,34.707878,Threshold sensitivity,2,0.858661,,,808
+Georgia,XGBoost,stress_magnitude,0.15,overall,7807,7153,27112,941,831,686,34.707878,Threshold sensitivity,4,1,,,941
+Georgia,XGBoost,stress_pair,0.15,overall,7807,4579,7431,139,187,131,18.705423,Random,1,0.25359712,,,35.25
+Georgia,XGBoost,stress_pair,0.15,overall,7807,4579,7431,139,187,131,18.705423,Random,2,0.50479616,,,70.166667
+Georgia,XGBoost,stress_pair,0.15,overall,7807,4579,7431,139,187,131,18.705423,Random,4,1,,,139
+Georgia,XGBoost,stress_pair,0.15,overall,7807,4579,7431,139,187,131,18.705423,Fixed checklist,1,0.54676259,,,76
+Georgia,XGBoost,stress_pair,0.15,overall,7807,4579,7431,139,187,131,18.705423,Fixed checklist,2,1,,,139
+Georgia,XGBoost,stress_pair,0.15,overall,7807,4579,7431,139,187,131,18.705423,Fixed checklist,4,1,,,139
+Georgia,XGBoost,stress_pair,0.15,overall,7807,4579,7431,139,187,131,18.705423,Validation checklist,1,0.54676259,,,76
+Georgia,XGBoost,stress_pair,0.15,overall,7807,4579,7431,139,187,131,18.705423,Validation checklist,2,1,,,139
+Georgia,XGBoost,stress_pair,0.15,overall,7807,4579,7431,139,187,131,18.705423,Validation checklist,4,1,,,139
+Georgia,XGBoost,stress_pair,0.15,overall,7807,4579,7431,139,187,131,18.705423,SHAP,1,0.4028777,,,56
+Georgia,XGBoost,stress_pair,0.15,overall,7807,4579,7431,139,187,131,18.705423,SHAP,2,0.64028777,,,89
+Georgia,XGBoost,stress_pair,0.15,overall,7807,4579,7431,139,187,131,18.705423,SHAP,4,1,,,139
+Georgia,XGBoost,stress_pair,0.15,overall,7807,4579,7431,139,187,131,18.705423,Threshold sensitivity,1,0.86330935,,,120
+Georgia,XGBoost,stress_pair,0.15,overall,7807,4579,7431,139,187,131,18.705423,Threshold sensitivity,2,0.99280576,,,138
+Georgia,XGBoost,stress_pair,0.15,overall,7807,4579,7431,139,187,131,18.705423,Threshold sensitivity,4,1,,,139
+Georgia,XGBoost,primary,0.35,overall,7807,7217,37139,962,885,589,25.90269,Random,1,0.25,,,240.5
+Georgia,XGBoost,primary,0.35,overall,7807,7217,37139,962,885,589,25.90269,Random,2,0.5,,,481
+Georgia,XGBoost,primary,0.35,overall,7807,7217,37139,962,885,589,25.90269,Random,4,1,,,962
+Georgia,XGBoost,primary,0.35,overall,7807,7217,37139,962,885,589,25.90269,Fixed checklist,1,0.48752599,,,469
+Georgia,XGBoost,primary,0.35,overall,7807,7217,37139,962,885,589,25.90269,Fixed checklist,2,0.72661123,,,699
+Georgia,XGBoost,primary,0.35,overall,7807,7217,37139,962,885,589,25.90269,Fixed checklist,4,1,,,962
+Georgia,XGBoost,primary,0.35,overall,7807,7217,37139,962,885,589,25.90269,Validation checklist,1,0.48752599,,,469
+Georgia,XGBoost,primary,0.35,overall,7807,7217,37139,962,885,589,25.90269,Validation checklist,2,0.72661123,,,699
+Georgia,XGBoost,primary,0.35,overall,7807,7217,37139,962,885,589,25.90269,Validation checklist,4,1,,,962
+Georgia,XGBoost,primary,0.35,overall,7807,7217,37139,962,885,589,25.90269,SHAP,1,0.37110187,,,357
+Georgia,XGBoost,primary,0.35,overall,7807,7217,37139,962,885,589,25.90269,SHAP,2,0.6029106,,,580
+Georgia,XGBoost,primary,0.35,overall,7807,7217,37139,962,885,589,25.90269,SHAP,4,1,,,962
+Georgia,XGBoost,primary,0.35,overall,7807,7217,37139,962,885,589,25.90269,Threshold sensitivity,1,0.57588358,,,554
+Georgia,XGBoost,primary,0.35,overall,7807,7217,37139,962,885,589,25.90269,Threshold sensitivity,2,0.89189189,,,858
+Georgia,XGBoost,primary,0.35,overall,7807,7217,37139,962,885,589,25.90269,Threshold sensitivity,4,1,,,962
+Georgia,XGBoost,stress_magnitude,0.35,overall,7807,7153,27112,1342,1267,865,49.498377,Random,1,0.25,,,335.5
+Georgia,XGBoost,stress_magnitude,0.35,overall,7807,7153,27112,1342,1267,865,49.498377,Random,2,0.5,,,671
+Georgia,XGBoost,stress_magnitude,0.35,overall,7807,7153,27112,1342,1267,865,49.498377,Random,4,1,,,1342
+Georgia,XGBoost,stress_magnitude,0.35,overall,7807,7153,27112,1342,1267,865,49.498377,Fixed checklist,1,0.52309985,,,702
+Georgia,XGBoost,stress_magnitude,0.35,overall,7807,7153,27112,1342,1267,865,49.498377,Fixed checklist,2,0.79731744,,,1070
+Georgia,XGBoost,stress_magnitude,0.35,overall,7807,7153,27112,1342,1267,865,49.498377,Fixed checklist,4,1,,,1342
+Georgia,XGBoost,stress_magnitude,0.35,overall,7807,7153,27112,1342,1267,865,49.498377,Validation checklist,1,0.52309985,,,702
+Georgia,XGBoost,stress_magnitude,0.35,overall,7807,7153,27112,1342,1267,865,49.498377,Validation checklist,2,0.79731744,,,1070
+Georgia,XGBoost,stress_magnitude,0.35,overall,7807,7153,27112,1342,1267,865,49.498377,Validation checklist,4,1,,,1342
+Georgia,XGBoost,stress_magnitude,0.35,overall,7807,7153,27112,1342,1267,865,49.498377,SHAP,1,0.29061103,,,390
+Georgia,XGBoost,stress_magnitude,0.35,overall,7807,7153,27112,1342,1267,865,49.498377,SHAP,2,0.56780924,,,762
+Georgia,XGBoost,stress_magnitude,0.35,overall,7807,7153,27112,1342,1267,865,49.498377,SHAP,4,1,,,1342
+Georgia,XGBoost,stress_magnitude,0.35,overall,7807,7153,27112,1342,1267,865,49.498377,Threshold sensitivity,1,0.44113264,,,592
+Georgia,XGBoost,stress_magnitude,0.35,overall,7807,7153,27112,1342,1267,865,49.498377,Threshold sensitivity,2,0.80104322,,,1075
+Georgia,XGBoost,stress_magnitude,0.35,overall,7807,7153,27112,1342,1267,865,49.498377,Threshold sensitivity,4,1,,,1342
+Georgia,XGBoost,stress_pair,0.35,overall,7807,4579,7431,188,295,171,25.299421,Random,1,0.25132979,,,47.25
+Georgia,XGBoost,stress_pair,0.35,overall,7807,4579,7431,188,295,171,25.299421,Random,2,0.50177305,,,94.333333
+Georgia,XGBoost,stress_pair,0.35,overall,7807,4579,7431,188,295,171,25.299421,Random,4,1,,,188
+Georgia,XGBoost,stress_pair,0.35,overall,7807,4579,7431,188,295,171,25.299421,Fixed checklist,1,0.78191489,,,147
+Georgia,XGBoost,stress_pair,0.35,overall,7807,4579,7431,188,295,171,25.299421,Fixed checklist,2,1,,,188
+Georgia,XGBoost,stress_pair,0.35,overall,7807,4579,7431,188,295,171,25.299421,Fixed checklist,4,1,,,188
+Georgia,XGBoost,stress_pair,0.35,overall,7807,4579,7431,188,295,171,25.299421,Validation checklist,1,0.78191489,,,147
+Georgia,XGBoost,stress_pair,0.35,overall,7807,4579,7431,188,295,171,25.299421,Validation checklist,2,1,,,188
+Georgia,XGBoost,stress_pair,0.35,overall,7807,4579,7431,188,295,171,25.299421,Validation checklist,4,1,,,188
+Georgia,XGBoost,stress_pair,0.35,overall,7807,4579,7431,188,295,171,25.299421,SHAP,1,0.62765957,,,118
+Georgia,XGBoost,stress_pair,0.35,overall,7807,4579,7431,188,295,171,25.299421,SHAP,2,0.84042553,,,158
+Georgia,XGBoost,stress_pair,0.35,overall,7807,4579,7431,188,295,171,25.299421,SHAP,4,1,,,188
+Georgia,XGBoost,stress_pair,0.35,overall,7807,4579,7431,188,295,171,25.299421,Threshold sensitivity,1,0.82978723,,,156
+Georgia,XGBoost,stress_pair,0.35,overall,7807,4579,7431,188,295,171,25.299421,Threshold sensitivity,2,0.95744681,,,180
+Georgia,XGBoost,stress_pair,0.35,overall,7807,4579,7431,188,295,171,25.299421,Threshold sensitivity,4,1,,,188

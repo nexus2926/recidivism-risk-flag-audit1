@@ -1,0 +1,7 @@
+cohort,split,raw_rows,n,recorded_positive,outcome_rate
+Broward,training,7214,3564,1622,0.45510662
+Broward,validation,7214,1065,485,0.45539906
+Broward,held-out test,7214,1543,702,0.45495787
+Georgia,training,25835,13881,6645,0.47871191
+Georgia,validation,25835,4147,1985,0.47865927
+Georgia,held-out test,25835,7807,3661,0.46893813

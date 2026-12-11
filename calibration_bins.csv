@@ -1,0 +1,384 @@
+cohort,model,group,bin_low,bin_high,n,mean_probability,outcome_rate
+Broward,Age and recorded history baseline,overall,0,0.1,14,0.077924295,0.28571429
+Broward,Age and recorded history baseline,overall,0.1,0.2,120,0.15743063,0.23333333
+Broward,Age and recorded history baseline,overall,0.2,0.3,169,0.25757017,0.24260355
+Broward,Age and recorded history baseline,overall,0.3,0.4,239,0.35498698,0.27196653
+Broward,Age and recorded history baseline,overall,0.4,0.5,442,0.45477141,0.42081448
+Broward,Age and recorded history baseline,overall,0.5,0.6,268,0.54209459,0.62686567
+Broward,Age and recorded history baseline,overall,0.6,0.7,125,0.64466733,0.648
+Broward,Age and recorded history baseline,overall,0.7,0.8,79,0.74948912,0.79746835
+Broward,Age and recorded history baseline,overall,0.8,0.9,58,0.85191019,0.72413793
+Broward,Age and recorded history baseline,overall,0.9,1,29,0.94247088,0.82758621
+Broward,Age and recorded history baseline,Race | African-American,0,0.1,1,0.060299904,0
+Broward,Age and recorded history baseline,Race | African-American,0.1,0.2,30,0.15941069,0.26666667
+Broward,Age and recorded history baseline,Race | African-American,0.2,0.3,55,0.25842938,0.23636364
+Broward,Age and recorded history baseline,Race | African-American,0.3,0.4,96,0.35562361,0.28125
+Broward,Age and recorded history baseline,Race | African-American,0.4,0.5,243,0.45885402,0.46502058
+Broward,Age and recorded history baseline,Race | African-American,0.5,0.6,166,0.54397566,0.64457831
+Broward,Age and recorded history baseline,Race | African-American,0.6,0.7,81,0.64403629,0.69135802
+Broward,Age and recorded history baseline,Race | African-American,0.7,0.8,56,0.75179552,0.89285714
+Broward,Age and recorded history baseline,Race | African-American,0.8,0.9,45,0.84846618,0.8
+Broward,Age and recorded history baseline,Race | African-American,0.9,1,25,0.94051116,0.84
+Broward,Age and recorded history baseline,Race | Caucasian,0,0.1,9,0.084069114,0.33333333
+Broward,Age and recorded history baseline,Race | Caucasian,0.1,0.2,70,0.15752493,0.21428571
+Broward,Age and recorded history baseline,Race | Caucasian,0.2,0.3,88,0.25617966,0.26136364
+Broward,Age and recorded history baseline,Race | Caucasian,0.3,0.4,91,0.35564,0.27472527
+Broward,Age and recorded history baseline,Race | Caucasian,0.4,0.5,138,0.44864681,0.36956522
+Broward,Age and recorded history baseline,Race | Caucasian,0.5,0.6,71,0.53828719,0.56338028
+Broward,Age and recorded history baseline,Race | Caucasian,0.6,0.7,34,0.64408733,0.55882353
+Broward,Age and recorded history baseline,Race | Caucasian,0.7,0.8,17,0.74240365,0.64705882
+Broward,Age and recorded history baseline,Race | Caucasian,0.8,0.9,11,0.86146544,0.45454545
+Broward,Age and recorded history baseline,Race | Caucasian,0.9,1,3,0.94356677,0.66666667
+Broward,Age and recorded history baseline,Race | Hispanic,0,0.1,3,0.070326019,0.33333333
+Broward,Age and recorded history baseline,Race | Hispanic,0.1,0.2,12,0.15775964,0.25
+Broward,Age and recorded history baseline,Race | Hispanic,0.2,0.3,16,0.26049286,0.25
+Broward,Age and recorded history baseline,Race | Hispanic,0.3,0.4,33,0.3526738,0.3030303
+Broward,Age and recorded history baseline,Race | Hispanic,0.4,0.5,31,0.45138915,0.29032258
+Broward,Age and recorded history baseline,Race | Hispanic,0.5,0.6,22,0.53772551,0.77272727
+Broward,Age and recorded history baseline,Race | Hispanic,0.6,0.7,7,0.65192828,0.42857143
+Broward,Age and recorded history baseline,Race | Hispanic,0.7,0.8,4,0.73307034,0.25
+Broward,Age and recorded history baseline,Race | Hispanic,0.8,0.9,1,0.89894202,0
+Broward,Age and recorded history baseline,Race | Other,0.1,0.2,8,0.14868687,0.25
+Broward,Age and recorded history baseline,Race | Other,0.2,0.3,8,0.26818667,0.125
+Broward,Age and recorded history baseline,Race | Other,0.3,0.4,19,0.35266034,0.15789474
+Broward,Age and recorded history baseline,Race | Other,0.4,0.5,29,0.45238989,0.44827586
+Broward,Age and recorded history baseline,Race | Other,0.5,0.6,8,0.54729977,0.375
+Broward,Age and recorded history baseline,Race | Other,0.6,0.7,3,0.65133634,1
+Broward,Age and recorded history baseline,Race | Other,0.7,0.8,1,0.79431204,1
+Broward,Age and recorded history baseline,Race | Other,0.8,0.9,1,0.85475123,1
+Broward,Age and recorded history baseline,Race | Other,0.9,1,1,0.98817631,1
+Broward,Age and recorded history baseline,Sex or gender | Female,0,0.1,1,0.085697487,0
+Broward,Age and recorded history baseline,Sex or gender | Female,0.1,0.2,23,0.15873455,0.13043478
+Broward,Age and recorded history baseline,Sex or gender | Female,0.2,0.3,40,0.25296132,0.225
+Broward,Age and recorded history baseline,Sex or gender | Female,0.3,0.4,70,0.35973171,0.2
+Broward,Age and recorded history baseline,Sex or gender | Female,0.4,0.5,91,0.45600299,0.32967033
+Broward,Age and recorded history baseline,Sex or gender | Female,0.5,0.6,44,0.54398534,0.56818182
+Broward,Age and recorded history baseline,Sex or gender | Female,0.6,0.7,18,0.65686886,0.77777778
+Broward,Age and recorded history baseline,Sex or gender | Female,0.7,0.8,7,0.75095758,1
+Broward,Age and recorded history baseline,Sex or gender | Female,0.8,0.9,4,0.87628808,0.25
+Broward,Age and recorded history baseline,Sex or gender | Female,0.9,1,2,0.95198133,1
+Broward,Age and recorded history baseline,Sex or gender | Male,0,0.1,13,0.077326357,0.30769231
+Broward,Age and recorded history baseline,Sex or gender | Male,0.1,0.2,97,0.15712146,0.25773196
+Broward,Age and recorded history baseline,Sex or gender | Male,0.2,0.3,129,0.25899927,0.24806202
+Broward,Age and recorded history baseline,Sex or gender | Male,0.3,0.4,169,0.35302171,0.30177515
+Broward,Age and recorded history baseline,Sex or gender | Male,0.4,0.5,351,0.45445211,0.44444444
+Broward,Age and recorded history baseline,Sex or gender | Male,0.5,0.6,224,0.5417232,0.63839286
+Broward,Age and recorded history baseline,Sex or gender | Male,0.6,0.7,107,0.64261473,0.62616822
+Broward,Age and recorded history baseline,Sex or gender | Male,0.7,0.8,72,0.74934635,0.77777778
+Broward,Age and recorded history baseline,Sex or gender | Male,0.8,0.9,54,0.85010442,0.75925926
+Broward,Age and recorded history baseline,Sex or gender | Male,0.9,1,27,0.94176641,0.81481481
+Broward,Logistic,overall,0,0.1,14,0.078454749,0.21428571
+Broward,Logistic,overall,0.1,0.2,113,0.15800058,0.2300885
+Broward,Logistic,overall,0.2,0.3,169,0.2544798,0.26627219
+Broward,Logistic,overall,0.3,0.4,280,0.35363729,0.26071429
+Broward,Logistic,overall,0.4,0.5,398,0.45278171,0.44723618
+Broward,Logistic,overall,0.5,0.6,265,0.54712102,0.58867925
+Broward,Logistic,overall,0.6,0.7,135,0.64410621,0.65185185
+Broward,Logistic,overall,0.7,0.8,85,0.7502966,0.77647059
+Broward,Logistic,overall,0.8,0.9,53,0.84982976,0.81132075
+Broward,Logistic,overall,0.9,1,31,0.93916013,0.77419355
+Broward,Logistic,Race | African-American,0,0.1,1,0.060101629,0
+Broward,Logistic,Race | African-American,0.1,0.2,29,0.16332464,0.20689655
+Broward,Logistic,Race | African-American,0.2,0.3,51,0.25677677,0.29411765
+Broward,Logistic,Race | African-American,0.3,0.4,116,0.35609657,0.26724138
+Broward,Logistic,Race | African-American,0.4,0.5,218,0.45507477,0.46788991
+Broward,Logistic,Race | African-American,0.5,0.6,167,0.54805795,0.62275449
+Broward,Logistic,Race | African-American,0.6,0.7,87,0.64252546,0.72413793
+Broward,Logistic,Race | African-American,0.7,0.8,61,0.75122117,0.86885246
+Broward,Logistic,Race | African-American,0.8,0.9,44,0.84796676,0.84090909
+Broward,Logistic,Race | African-American,0.9,1,24,0.94128433,0.83333333
+Broward,Logistic,Race | Caucasian,0,0.1,9,0.082721861,0.22222222
+Broward,Logistic,Race | Caucasian,0.1,0.2,65,0.1565549,0.24615385
+Broward,Logistic,Race | Caucasian,0.2,0.3,90,0.25467366,0.25555556
+Broward,Logistic,Race | Caucasian,0.3,0.4,106,0.35351494,0.25471698
+Broward,Logistic,Race | Caucasian,0.4,0.5,123,0.44928549,0.43902439
+Broward,Logistic,Race | Caucasian,0.5,0.6,72,0.54498835,0.47222222
+Broward,Logistic,Race | Caucasian,0.6,0.7,36,0.64929466,0.55555556
+Broward,Logistic,Race | Caucasian,0.7,0.8,19,0.74554715,0.57894737
+Broward,Logistic,Race | Caucasian,0.8,0.9,7,0.86598388,0.57142857
+Broward,Logistic,Race | Caucasian,0.9,1,5,0.92136389,0.6
+Broward,Logistic,Race | Hispanic,0,0.1,3,0.072161829,0.33333333
+Broward,Logistic,Race | Hispanic,0.1,0.2,13,0.16475527,0.23076923
+Broward,Logistic,Race | Hispanic,0.2,0.3,18,0.25930315,0.33333333
+Broward,Logistic,Race | Hispanic,0.3,0.4,33,0.34525423,0.27272727
+Broward,Logistic,Race | Hispanic,0.4,0.5,30,0.44814005,0.36666667
+Broward,Logistic,Race | Hispanic,0.5,0.6,19,0.5482697,0.73684211
+Broward,Logistic,Race | Hispanic,0.6,0.7,8,0.6394544,0.25
+Broward,Logistic,Race | Hispanic,0.7,0.8,3,0.74735888,0.33333333
+Broward,Logistic,Race | Hispanic,0.8,0.9,1,0.81926921,1
+Broward,Logistic,Race | Hispanic,0.9,1,1,0.93014693,0
+Broward,Logistic,Race | Other,0.1,0.2,6,0.13329395,0.16666667
+Broward,Logistic,Race | Other,0.2,0.3,8,0.23777983,0.125
+Broward,Logistic,Race | Other,0.3,0.4,25,0.35381064,0.24
+Broward,Logistic,Race | Other,0.4,0.5,26,0.45392448,0.42307692
+Broward,Logistic,Race | Other,0.5,0.6,6,0.54034666,0.5
+Broward,Logistic,Race | Other,0.6,0.7,4,0.64109489,0.75
+Broward,Logistic,Race | Other,0.7,0.8,1,0.78458432,1
+Broward,Logistic,Race | Other,0.8,0.9,1,0.84928355,1
+Broward,Logistic,Race | Other,0.9,1,1,0.98617368,1
+Broward,Logistic,Sex or gender | Female,0,0.1,1,0.083369382,0
+Broward,Logistic,Sex or gender | Female,0.1,0.2,25,0.16712802,0.16
+Broward,Logistic,Sex or gender | Female,0.2,0.3,40,0.25742312,0.225
+Broward,Logistic,Sex or gender | Female,0.3,0.4,75,0.35228574,0.17333333
+Broward,Logistic,Sex or gender | Female,0.4,0.5,81,0.4499143,0.35802469
+Broward,Logistic,Sex or gender | Female,0.5,0.6,43,0.54317462,0.53488372
+Broward,Logistic,Sex or gender | Female,0.6,0.7,20,0.64686846,0.75
+Broward,Logistic,Sex or gender | Female,0.7,0.8,9,0.74743353,1
+Broward,Logistic,Sex or gender | Female,0.8,0.9,2,0.86233966,0.5
+Broward,Logistic,Sex or gender | Female,0.9,1,4,0.93065296,0.5
+Broward,Logistic,Sex or gender | Male,0,0.1,13,0.0780767,0.23076923
+Broward,Logistic,Sex or gender | Male,0.1,0.2,88,0.15540755,0.25
+Broward,Logistic,Sex or gender | Male,0.2,0.3,129,0.25356714,0.27906977
+Broward,Logistic,Sex or gender | Male,0.3,0.4,205,0.35413177,0.29268293
+Broward,Logistic,Sex or gender | Male,0.4,0.5,317,0.45351439,0.47003155
+Broward,Logistic,Sex or gender | Male,0.5,0.6,222,0.54788541,0.5990991
+Broward,Logistic,Sex or gender | Male,0.6,0.7,115,0.64362581,0.63478261
+Broward,Logistic,Sex or gender | Male,0.7,0.8,76,0.75063565,0.75
+Broward,Logistic,Sex or gender | Male,0.8,0.9,51,0.84933918,0.82352941
+Broward,Logistic,Sex or gender | Male,0.9,1,27,0.94042045,0.81481481
+Broward,Shallow tree,overall,0.1,0.2,101,0.15450644,0.1980198
+Broward,Shallow tree,overall,0.2,0.3,433,0.28011472,0.24942263
+Broward,Shallow tree,overall,0.4,0.5,470,0.41783995,0.45744681
+Broward,Shallow tree,overall,0.6,0.7,463,0.67083138,0.64578834
+Broward,Shallow tree,overall,0.8,0.9,76,0.88461538,0.78947368
+Broward,Shallow tree,Race | African-American,0.1,0.2,22,0.15450644,0.13636364
+Broward,Shallow tree,Race | African-American,0.2,0.3,162,0.28011472,0.25308642
+Broward,Shallow tree,Race | African-American,0.4,0.5,246,0.41669396,0.51626016
+Broward,Shallow tree,Race | African-American,0.6,0.7,309,0.67088642,0.6763754
+Broward,Shallow tree,Race | African-American,0.8,0.9,59,0.88461538,0.86440678
+Broward,Shallow tree,Race | Caucasian,0.1,0.2,58,0.15450644,0.22413793
+Broward,Shallow tree,Race | Caucasian,0.2,0.3,187,0.28011472,0.25668449
+Broward,Shallow tree,Race | Caucasian,0.4,0.5,166,0.41968518,0.38554217
+Broward,Shallow tree,Race | Caucasian,0.6,0.7,109,0.67384722,0.57798165
+Broward,Shallow tree,Race | Caucasian,0.8,0.9,12,0.88461538,0.5
+Broward,Shallow tree,Race | Hispanic,0.1,0.2,13,0.15450644,0.23076923
+Broward,Shallow tree,Race | Hispanic,0.2,0.3,54,0.28011472,0.25925926
+Broward,Shallow tree,Race | Hispanic,0.4,0.5,35,0.41682093,0.45714286
+Broward,Shallow tree,Race | Hispanic,0.6,0.7,25,0.66706833,0.56
+Broward,Shallow tree,Race | Hispanic,0.8,0.9,2,0.88461538,0.5
+Broward,Shallow tree,Race | Other,0.1,0.2,7,0.15450644,0.14285714
+Broward,Shallow tree,Race | Other,0.2,0.3,28,0.28011472,0.17857143
+Broward,Shallow tree,Race | Other,0.4,0.5,21,0.41797778,0.33333333
+Broward,Shallow tree,Race | Other,0.6,0.7,20,0.65824838,0.65
+Broward,Shallow tree,Race | Other,0.8,0.9,2,0.88461538,1
+Broward,Shallow tree,Sex or gender | Female,0.1,0.2,18,0.15450644,0.11111111
+Broward,Shallow tree,Sex or gender | Female,0.2,0.3,111,0.28011472,0.24324324
+Broward,Shallow tree,Sex or gender | Female,0.4,0.5,100,0.41619624,0.33
+Broward,Shallow tree,Sex or gender | Female,0.6,0.7,63,0.67353854,0.6031746
+Broward,Shallow tree,Sex or gender | Female,0.8,0.9,8,0.88461538,0.625
+Broward,Shallow tree,Sex or gender | Male,0.1,0.2,83,0.15450644,0.21686747
+Broward,Shallow tree,Sex or gender | Male,0.2,0.3,322,0.28011472,0.2515528
+Broward,Shallow tree,Sex or gender | Male,0.4,0.5,370,0.41828419,0.49189189
+Broward,Shallow tree,Sex or gender | Male,0.6,0.7,400,0.670405,0.6525
+Broward,Shallow tree,Sex or gender | Male,0.8,0.9,68,0.88461538,0.80882353
+Broward,XGBoost,overall,0.1,0.2,58,0.15974729,0.12068966
+Broward,XGBoost,overall,0.2,0.3,304,0.25173847,0.22697368
+Broward,XGBoost,overall,0.3,0.4,293,0.34333814,0.33447099
+Broward,XGBoost,overall,0.4,0.5,246,0.4503198,0.40650407
+Broward,XGBoost,overall,0.5,0.6,204,0.54998423,0.60294118
+Broward,XGBoost,overall,0.6,0.7,236,0.65115034,0.63559322
+Broward,XGBoost,overall,0.7,0.8,145,0.73948939,0.74482759
+Broward,XGBoost,overall,0.8,0.9,57,0.82707001,0.8245614
+Broward,XGBoost,Race | African-American,0.1,0.2,13,0.16702275,0.15384615
+Broward,XGBoost,Race | African-American,0.2,0.3,97,0.25932461,0.22680412
+Broward,XGBoost,Race | African-American,0.3,0.4,134,0.34566876,0.34328358
+Broward,XGBoost,Race | African-American,0.4,0.5,126,0.45404414,0.46031746
+Broward,XGBoost,Race | African-American,0.5,0.6,121,0.54843215,0.61983471
+Broward,XGBoost,Race | African-American,0.6,0.7,158,0.64953522,0.65189873
+Broward,XGBoost,Race | African-American,0.7,0.8,106,0.73963981,0.82075472
+Broward,XGBoost,Race | African-American,0.8,0.9,43,0.82708957,0.88372093
+Broward,XGBoost,Race | Caucasian,0.1,0.2,34,0.15720419,0.14705882
+Broward,XGBoost,Race | Caucasian,0.2,0.3,147,0.24803402,0.2244898
+Broward,XGBoost,Race | Caucasian,0.3,0.4,111,0.34292202,0.33333333
+Broward,XGBoost,Race | Caucasian,0.4,0.5,89,0.44854604,0.38202247
+Broward,XGBoost,Race | Caucasian,0.5,0.6,55,0.55390718,0.50909091
+Broward,XGBoost,Race | Caucasian,0.6,0.7,59,0.65429227,0.61016949
+Broward,XGBoost,Race | Caucasian,0.7,0.8,28,0.74145648,0.53571429
+Broward,XGBoost,Race | Caucasian,0.8,0.9,9,0.82554031,0.66666667
+Broward,XGBoost,Race | Hispanic,0.1,0.2,7,0.16204563,0
+Broward,XGBoost,Race | Hispanic,0.2,0.3,37,0.24554621,0.27027027
+Broward,XGBoost,Race | Hispanic,0.3,0.4,28,0.33843038,0.35714286
+Broward,XGBoost,Race | Hispanic,0.4,0.5,20,0.43911014,0.25
+Broward,XGBoost,Race | Hispanic,0.5,0.6,17,0.54582583,0.76470588
+Broward,XGBoost,Race | Hispanic,0.6,0.7,10,0.65770597,0.5
+Broward,XGBoost,Race | Hispanic,0.7,0.8,8,0.73338091,0.625
+Broward,XGBoost,Race | Hispanic,0.8,0.9,2,0.84828812,0
+Broward,XGBoost,Race | Other,0.1,0.2,3,0.15239265,0
+Broward,XGBoost,Race | Other,0.2,0.3,21,0.25443007,0.19047619
+Broward,XGBoost,Race | Other,0.3,0.4,20,0.33690334,0.25
+Broward,XGBoost,Race | Other,0.4,0.5,11,0.44239177,0.27272727
+Broward,XGBoost,Race | Other,0.5,0.6,9,0.55896187,0.66666667
+Broward,XGBoost,Race | Other,0.6,0.7,9,0.65162348,0.66666667
+Broward,XGBoost,Race | Other,0.7,0.8,2,0.70632511,0.5
+Broward,XGBoost,Race | Other,0.8,0.9,3,0.81723322,1
+Broward,XGBoost,Sex or gender | Female,0.1,0.2,13,0.16913275,0.076923077
+Broward,XGBoost,Sex or gender | Female,0.2,0.3,78,0.25411935,0.23076923
+Broward,XGBoost,Sex or gender | Female,0.3,0.4,67,0.33557332,0.1641791
+Broward,XGBoost,Sex or gender | Female,0.4,0.5,52,0.44866545,0.38461538
+Broward,XGBoost,Sex or gender | Female,0.5,0.6,34,0.55250474,0.52941176
+Broward,XGBoost,Sex or gender | Female,0.6,0.7,36,0.65132954,0.61111111
+Broward,XGBoost,Sex or gender | Female,0.7,0.8,14,0.73561738,0.85714286
+Broward,XGBoost,Sex or gender | Female,0.8,0.9,6,0.83733149,0.5
+Broward,XGBoost,Sex or gender | Male,0.1,0.2,45,0.15703593,0.13333333
+Broward,XGBoost,Sex or gender | Male,0.2,0.3,226,0.25091675,0.22566372
+Broward,XGBoost,Sex or gender | Male,0.3,0.4,226,0.3456401,0.38495575
+Broward,XGBoost,Sex or gender | Male,0.4,0.5,194,0.45076324,0.41237113
+Broward,XGBoost,Sex or gender | Male,0.5,0.6,170,0.54948013,0.61764706
+Broward,XGBoost,Sex or gender | Male,0.6,0.7,200,0.65111808,0.64
+Broward,XGBoost,Sex or gender | Male,0.7,0.8,131,0.73990319,0.73282443
+Broward,XGBoost,Sex or gender | Male,0.8,0.9,51,0.82586277,0.8627451
+Georgia,Age and recorded history baseline,overall,0,0.1,58,0.087487032,0.051724138
+Georgia,Age and recorded history baseline,overall,0.1,0.2,458,0.15066498,0.17467249
+Georgia,Age and recorded history baseline,overall,0.2,0.3,656,0.25338941,0.24695122
+Georgia,Age and recorded history baseline,overall,0.3,0.4,1145,0.35593049,0.32139738
+Georgia,Age and recorded history baseline,overall,0.4,0.5,1724,0.45087994,0.46519722
+Georgia,Age and recorded history baseline,overall,0.5,0.6,1799,0.54681282,0.53529739
+Georgia,Age and recorded history baseline,overall,0.6,0.7,1368,0.649929,0.62061404
+Georgia,Age and recorded history baseline,overall,0.7,0.8,548,0.74176693,0.70985401
+Georgia,Age and recorded history baseline,overall,0.8,0.9,51,0.81606348,0.88235294
+Georgia,Age and recorded history baseline,Race | BLACK,0,0.1,26,0.086636711,0.076923077
+Georgia,Age and recorded history baseline,Race | BLACK,0.1,0.2,214,0.15137751,0.21028037
+Georgia,Age and recorded history baseline,Race | BLACK,0.2,0.3,322,0.25397849,0.26708075
+Georgia,Age and recorded history baseline,Race | BLACK,0.3,0.4,695,0.35709366,0.31366906
+Georgia,Age and recorded history baseline,Race | BLACK,0.4,0.5,1020,0.45141483,0.4872549
+Georgia,Age and recorded history baseline,Race | BLACK,0.5,0.6,1093,0.54642976,0.53888381
+Georgia,Age and recorded history baseline,Race | BLACK,0.6,0.7,813,0.65116391,0.60393604
+Georgia,Age and recorded history baseline,Race | BLACK,0.7,0.8,318,0.74204387,0.68553459
+Georgia,Age and recorded history baseline,Race | BLACK,0.8,0.9,33,0.81657673,0.87878788
+Georgia,Age and recorded history baseline,Race | WHITE,0,0.1,32,0.088177917,0.03125
+Georgia,Age and recorded history baseline,Race | WHITE,0.1,0.2,244,0.15004006,0.14344262
+Georgia,Age and recorded history baseline,Race | WHITE,0.2,0.3,334,0.2528215,0.22754491
+Georgia,Age and recorded history baseline,Race | WHITE,0.3,0.4,450,0.35413404,0.33333333
+Georgia,Age and recorded history baseline,Race | WHITE,0.4,0.5,704,0.45010495,0.43323864
+Georgia,Age and recorded history baseline,Race | WHITE,0.5,0.6,706,0.54740586,0.52974504
+Georgia,Age and recorded history baseline,Race | WHITE,0.6,0.7,555,0.64812003,0.64504505
+Georgia,Age and recorded history baseline,Race | WHITE,0.7,0.8,230,0.74138403,0.74347826
+Georgia,Age and recorded history baseline,Race | WHITE,0.8,0.9,18,0.81512254,0.88888889
+Georgia,Age and recorded history baseline,Sex or gender | F,0,0.1,8,0.088592471,0.125
+Georgia,Age and recorded history baseline,Sex or gender | F,0.1,0.2,85,0.15191338,0.15294118
+Georgia,Age and recorded history baseline,Sex or gender | F,0.2,0.3,140,0.25317806,0.17142857
+Georgia,Age and recorded history baseline,Sex or gender | F,0.3,0.4,176,0.352124,0.26704545
+Georgia,Age and recorded history baseline,Sex or gender | F,0.4,0.5,185,0.44798519,0.34054054
+Georgia,Age and recorded history baseline,Sex or gender | F,0.5,0.6,172,0.54635778,0.47093023
+Georgia,Age and recorded history baseline,Sex or gender | F,0.6,0.7,131,0.64646989,0.58778626
+Georgia,Age and recorded history baseline,Sex or gender | F,0.7,0.8,50,0.74133629,0.62
+Georgia,Age and recorded history baseline,Sex or gender | F,0.8,0.9,3,0.81920635,0.66666667
+Georgia,Age and recorded history baseline,Sex or gender | M,0,0.1,50,0.087310162,0.04
+Georgia,Age and recorded history baseline,Sex or gender | M,0.1,0.2,373,0.1503805,0.17962466
+Georgia,Age and recorded history baseline,Sex or gender | M,0.2,0.3,516,0.25344675,0.26744186
+Georgia,Age and recorded history baseline,Sex or gender | M,0.3,0.4,969,0.35662186,0.33126935
+Georgia,Age and recorded history baseline,Sex or gender | M,0.4,0.5,1539,0.45122791,0.48018194
+Georgia,Age and recorded history baseline,Sex or gender | M,0.5,0.6,1627,0.54686093,0.54210203
+Georgia,Age and recorded history baseline,Sex or gender | M,0.6,0.7,1237,0.65029533,0.62409054
+Georgia,Age and recorded history baseline,Sex or gender | M,0.7,0.8,498,0.74181017,0.7188755
+Georgia,Age and recorded history baseline,Sex or gender | M,0.8,0.9,48,0.81586705,0.89583333
+Georgia,Logistic,overall,0,0.1,88,0.08430513,0.034090909
+Georgia,Logistic,overall,0.1,0.2,453,0.15302495,0.1589404
+Georgia,Logistic,overall,0.2,0.3,663,0.25313424,0.25490196
+Georgia,Logistic,overall,0.3,0.4,1159,0.35324393,0.33218292
+Georgia,Logistic,overall,0.4,0.5,1682,0.45149165,0.45422117
+Georgia,Logistic,overall,0.5,0.6,1770,0.54943688,0.53502825
+Georgia,Logistic,overall,0.6,0.7,1282,0.64709438,0.62870515
+Georgia,Logistic,overall,0.7,0.8,644,0.73675965,0.71428571
+Georgia,Logistic,overall,0.8,0.9,66,0.81730643,0.83333333
+Georgia,Logistic,Race | BLACK,0,0.1,34,0.085341803,0.058823529
+Georgia,Logistic,Race | BLACK,0.1,0.2,223,0.15499595,0.1838565
+Georgia,Logistic,Race | BLACK,0.2,0.3,333,0.25402933,0.28228228
+Georgia,Logistic,Race | BLACK,0.3,0.4,681,0.35323994,0.33480176
+Georgia,Logistic,Race | BLACK,0.4,0.5,1037,0.45150336,0.45612343
+Georgia,Logistic,Race | BLACK,0.5,0.6,1062,0.54971789,0.54896422
+Georgia,Logistic,Race | BLACK,0.6,0.7,744,0.64722499,0.61155914
+Georgia,Logistic,Race | BLACK,0.7,0.8,376,0.73592145,0.70478723
+Georgia,Logistic,Race | BLACK,0.8,0.9,44,0.81669967,0.77272727
+Georgia,Logistic,Race | WHITE,0,0.1,54,0.08365241,0.018518519
+Georgia,Logistic,Race | WHITE,0.1,0.2,230,0.15111394,0.13478261
+Georgia,Logistic,Race | WHITE,0.2,0.3,330,0.25223101,0.22727273
+Georgia,Logistic,Race | WHITE,0.3,0.4,478,0.35324961,0.32845188
+Georgia,Logistic,Race | WHITE,0.4,0.5,645,0.45147282,0.45116279
+Georgia,Logistic,Race | WHITE,0.5,0.6,708,0.54901537,0.51412429
+Georgia,Logistic,Race | WHITE,0.6,0.7,538,0.64691375,0.65241636
+Georgia,Logistic,Race | WHITE,0.7,0.8,268,0.73793564,0.72761194
+Georgia,Logistic,Race | WHITE,0.8,0.9,22,0.81851993,0.95454545
+Georgia,Logistic,Sex or gender | F,0,0.1,4,0.093393953,0
+Georgia,Logistic,Sex or gender | F,0.1,0.2,92,0.15742167,0.11956522
+Georgia,Logistic,Sex or gender | F,0.2,0.3,121,0.25079251,0.17355372
+Georgia,Logistic,Sex or gender | F,0.3,0.4,177,0.3489232,0.24293785
+Georgia,Logistic,Sex or gender | F,0.4,0.5,190,0.44680452,0.34736842
+Georgia,Logistic,Sex or gender | F,0.5,0.6,168,0.55270541,0.48214286
+Georgia,Logistic,Sex or gender | F,0.6,0.7,132,0.64627636,0.56818182
+Georgia,Logistic,Sex or gender | F,0.7,0.8,62,0.7424266,0.61290323
+Georgia,Logistic,Sex or gender | F,0.8,0.9,4,0.82656086,1
+Georgia,Logistic,Sex or gender | M,0,0.1,84,0.083872329,0.035714286
+Georgia,Logistic,Sex or gender | M,0.1,0.2,361,0.15190446,0.16897507
+Georgia,Logistic,Sex or gender | M,0.2,0.3,542,0.25365703,0.27306273
+Georgia,Logistic,Sex or gender | M,0.3,0.4,982,0.35402272,0.34826884
+Georgia,Logistic,Sex or gender | M,0.4,0.5,1492,0.45208854,0.46782842
+Georgia,Logistic,Sex or gender | M,0.5,0.6,1602,0.54909412,0.54057428
+Georgia,Logistic,Sex or gender | M,0.6,0.7,1150,0.64718827,0.63565217
+Georgia,Logistic,Sex or gender | M,0.7,0.8,582,0.73615596,0.72508591
+Georgia,Logistic,Sex or gender | M,0.8,0.9,62,0.81670937,0.82258065
+Georgia,Shallow tree,overall,0.1,0.2,565,0.15625,0.16460177
+Georgia,Shallow tree,overall,0.3,0.4,2494,0.35009429,0.34442662
+Georgia,Shallow tree,overall,0.5,0.6,3372,0.55251475,0.55071174
+Georgia,Shallow tree,overall,0.6,0.7,1376,0.67540152,0.61918605
+Georgia,Shallow tree,Race | BLACK,0.1,0.2,258,0.15625,0.19767442
+Georgia,Shallow tree,Race | BLACK,0.3,0.4,1361,0.34933412,0.33578251
+Georgia,Shallow tree,Race | BLACK,0.5,0.6,2117,0.55300864,0.5635333
+Georgia,Shallow tree,Race | BLACK,0.6,0.7,798,0.67540152,0.59398496
+Georgia,Shallow tree,Race | WHITE,0.1,0.2,307,0.15625,0.13680782
+Georgia,Shallow tree,Race | WHITE,0.3,0.4,1133,0.35100742,0.35481024
+Georgia,Shallow tree,Race | WHITE,0.5,0.6,1255,0.55168163,0.52908367
+Georgia,Shallow tree,Race | WHITE,0.6,0.7,578,0.67540152,0.65397924
+Georgia,Shallow tree,Sex or gender | F,0.1,0.2,104,0.15625,0.15384615
+Georgia,Shallow tree,Sex or gender | F,0.3,0.4,390,0.34768095,0.26923077
+Georgia,Shallow tree,Sex or gender | F,0.5,0.6,325,0.55196317,0.44615385
+Georgia,Shallow tree,Sex or gender | F,0.6,0.7,131,0.67540152,0.55725191
+Georgia,Shallow tree,Sex or gender | M,0.1,0.2,461,0.15625,0.1670282
+Georgia,Shallow tree,Sex or gender | M,0.3,0.4,2104,0.35054162,0.35836502
+Georgia,Shallow tree,Sex or gender | M,0.5,0.6,3047,0.55257358,0.56186413
+Georgia,Shallow tree,Sex or gender | M,0.6,0.7,1245,0.67540152,0.62570281
+Georgia,XGBoost,overall,0,0.1,58,0.081890424,0.034482759
+Georgia,XGBoost,overall,0.1,0.2,584,0.15507259,0.14726027
+Georgia,XGBoost,overall,0.2,0.3,748,0.25264312,0.25668449
+Georgia,XGBoost,overall,0.3,0.4,1097,0.35173676,0.34822242
+Georgia,XGBoost,overall,0.4,0.5,1385,0.45007593,0.45415162
+Georgia,XGBoost,overall,0.5,0.6,1685,0.54945107,0.52997033
+Georgia,XGBoost,overall,0.6,0.7,1561,0.6478353,0.62011531
+Georgia,XGBoost,overall,0.7,0.8,665,0.73571928,0.73684211
+Georgia,XGBoost,overall,0.8,0.9,24,0.81683859,0.79166667
+Georgia,XGBoost,Race | BLACK,0,0.1,11,0.083255819,0.090909091
+Georgia,XGBoost,Race | BLACK,0.1,0.2,297,0.15351342,0.15824916
+Georgia,XGBoost,Race | BLACK,0.2,0.3,394,0.25392171,0.26903553
+Georgia,XGBoost,Race | BLACK,0.3,0.4,668,0.35097504,0.35479042
+Georgia,XGBoost,Race | BLACK,0.4,0.5,806,0.45023893,0.44913151
+Georgia,XGBoost,Race | BLACK,0.5,0.6,999,0.54997045,0.53753754
+Georgia,XGBoost,Race | BLACK,0.6,0.7,932,0.64744416,0.6083691
+Georgia,XGBoost,Race | BLACK,0.7,0.8,411,0.73506435,0.74695864
+Georgia,XGBoost,Race | BLACK,0.8,0.9,16,0.8161353,0.6875
+Georgia,XGBoost,Race | WHITE,0,0.1,47,0.081570863,0.021276596
+Georgia,XGBoost,Race | WHITE,0.1,0.2,287,0.15668608,0.1358885
+Georgia,XGBoost,Race | WHITE,0.2,0.3,354,0.25122004,0.24293785
+Georgia,XGBoost,Race | WHITE,0.3,0.4,429,0.35292285,0.33799534
+Georgia,XGBoost,Race | WHITE,0.4,0.5,579,0.44984904,0.4611399
+Georgia,XGBoost,Race | WHITE,0.5,0.6,686,0.54869471,0.51895044
+Georgia,XGBoost,Race | WHITE,0.6,0.7,629,0.64841487,0.63751987
+Georgia,XGBoost,Race | WHITE,0.7,0.8,254,0.73677903,0.72047244
+Georgia,XGBoost,Race | WHITE,0.8,0.9,8,0.81824519,1
+Georgia,XGBoost,Sex or gender | F,0,0.1,3,0.094378678,0
+Georgia,XGBoost,Sex or gender | F,0.1,0.2,122,0.15786844,0.1147541
+Georgia,XGBoost,Sex or gender | F,0.2,0.3,125,0.25284608,0.184
+Georgia,XGBoost,Sex or gender | F,0.3,0.4,164,0.35144017,0.25609756
+Georgia,XGBoost,Sex or gender | F,0.4,0.5,158,0.4470492,0.39240506
+Georgia,XGBoost,Sex or gender | F,0.5,0.6,164,0.54891543,0.44512195
+Georgia,XGBoost,Sex or gender | F,0.6,0.7,152,0.64890905,0.57236842
+Georgia,XGBoost,Sex or gender | F,0.7,0.8,58,0.73627434,0.5862069
+Georgia,XGBoost,Sex or gender | F,0.8,0.9,4,0.81123118,1
+Georgia,XGBoost,Sex or gender | M,0,0.1,55,0.081209246,0.036363636
+Georgia,XGBoost,Sex or gender | M,0.1,0.2,462,0.15433429,0.15584416
+Georgia,XGBoost,Sex or gender | M,0.2,0.3,623,0.25260239,0.27126806
+Georgia,XGBoost,Sex or gender | M,0.3,0.4,933,0.3517889,0.36441586
+Georgia,XGBoost,Sex or gender | M,0.4,0.5,1227,0.45046568,0.46210269
+Georgia,XGBoost,Sex or gender | M,0.5,0.6,1521,0.54950882,0.539119
+Georgia,XGBoost,Sex or gender | M,0.6,0.7,1409,0.64771947,0.62526615
+Georgia,XGBoost,Sex or gender | M,0.7,0.8,607,0.73566624,0.75123558
+Georgia,XGBoost,Sex or gender | M,0.8,0.9,20,0.81796008,0.75

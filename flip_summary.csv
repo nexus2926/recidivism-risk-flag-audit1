@@ -1,0 +1,85 @@
+cohort,model,scenario_family,flag_rate_target,group,people,eligible_people,eligible_opportunities,induced_flags,removed_flags,unique_affected_people,induced_per_1000_opportunities
+Broward,Logistic,primary,0.25,overall,1543,1543,7461,278,130,171,37.260421
+Broward,Logistic,primary,0.25,Race | African-American,798,798,3952,178,81,107,45.040486
+Broward,Logistic,primary,0.25,Race | Caucasian,532,532,2520,66,40,43,26.190476
+Broward,Logistic,primary,0.25,Race | Hispanic,129,129,608,24,8,15,39.473684
+Broward,Logistic,primary,0.25,Race | Other,78,78,353,8,1,5,22.66289
+Broward,Logistic,primary,0.25,Sex or gender | Female,300,300,1397,49,20,28,35.075161
+Broward,Logistic,primary,0.25,Sex or gender | Male,1243,1243,6064,229,110,143,37.763852
+Broward,Logistic,stress_magnitude,0.25,overall,1543,1543,7000,683,173,433,97.571429
+Broward,Logistic,stress_pair,0.25,overall,1543,107,117,3,0,3,25.641026
+Broward,Logistic,primary,0.15,overall,1543,1543,7461,124,56,77,16.619756
+Broward,Logistic,stress_magnitude,0.15,overall,1543,1543,7000,328,94,208,46.857143
+Broward,Logistic,stress_pair,0.15,overall,1543,107,117,1,0,1,8.5470085
+Broward,Logistic,primary,0.35,overall,1543,1543,7461,440,146,259,58.973328
+Broward,Logistic,stress_magnitude,0.35,overall,1543,1543,7000,820,206,486,117.14286
+Broward,Logistic,stress_pair,0.35,overall,1543,107,117,1,0,1,8.5470085
+Broward,Shallow tree,primary,0.25,overall,1543,1543,7461,117,77,117,15.681544
+Broward,Shallow tree,primary,0.25,Race | African-American,798,798,3952,66,53,66,16.700405
+Broward,Shallow tree,primary,0.25,Race | Caucasian,532,532,2520,41,15,41,16.269841
+Broward,Shallow tree,primary,0.25,Race | Hispanic,129,129,608,7,6,7,11.513158
+Broward,Shallow tree,primary,0.25,Race | Other,78,78,353,2,3,2,5.6657224
+Broward,Shallow tree,primary,0.25,Sex or gender | Female,300,300,1397,23,17,23,16.463851
+Broward,Shallow tree,primary,0.25,Sex or gender | Male,1243,1243,6064,94,60,94,15.501319
+Broward,Shallow tree,stress_magnitude,0.25,overall,1543,1543,7000,316,130,316,45.142857
+Broward,Shallow tree,stress_pair,0.25,overall,1543,107,117,0,0,0,0
+Broward,Shallow tree,primary,0.15,overall,1543,1543,7461,81,49,81,10.856454
+Broward,Shallow tree,stress_magnitude,0.15,overall,1543,1543,7000,223,86,223,31.857143
+Broward,Shallow tree,stress_pair,0.15,overall,1543,107,117,0,0,0,0
+Broward,Shallow tree,primary,0.35,overall,1543,1543,7461,116,82,116,15.547514
+Broward,Shallow tree,stress_magnitude,0.35,overall,1543,1543,7000,298,139,298,42.571429
+Broward,Shallow tree,stress_pair,0.35,overall,1543,107,117,0,0,0,0
+Broward,XGBoost,primary,0.25,overall,1543,1543,7461,265,94,193,35.518027
+Broward,XGBoost,primary,0.25,Race | African-American,798,798,3952,166,63,119,42.004049
+Broward,XGBoost,primary,0.25,Race | Caucasian,532,532,2520,69,23,55,27.380952
+Broward,XGBoost,primary,0.25,Race | Hispanic,129,129,608,15,4,11,24.671053
+Broward,XGBoost,primary,0.25,Race | Other,78,78,353,15,4,8,42.492918
+Broward,XGBoost,primary,0.25,Sex or gender | Female,300,300,1397,39,12,29,27.916965
+Broward,XGBoost,primary,0.25,Sex or gender | Male,1243,1243,6064,226,82,164,37.269129
+Broward,XGBoost,stress_magnitude,0.25,overall,1543,1543,7000,416,136,331,59.428571
+Broward,XGBoost,stress_pair,0.25,overall,1543,107,117,0,0,0,0
+Broward,XGBoost,primary,0.15,overall,1543,1543,7461,194,69,158,26.001876
+Broward,XGBoost,stress_magnitude,0.15,overall,1543,1543,7000,263,80,198,37.571429
+Broward,XGBoost,stress_pair,0.15,overall,1543,107,117,0,0,0,0
+Broward,XGBoost,primary,0.35,overall,1543,1543,7461,299,122,200,40.075057
+Broward,XGBoost,stress_magnitude,0.35,overall,1543,1543,7000,455,163,346,65
+Broward,XGBoost,stress_pair,0.35,overall,1543,107,117,0,0,0,0
+Georgia,Logistic,primary,0.25,overall,7807,7217,37139,792,631,445,21.325291
+Georgia,Logistic,primary,0.25,Race | BLACK,4534,4208,21684,495,373,274,22.827892
+Georgia,Logistic,primary,0.25,Race | WHITE,3273,3009,15455,297,258,171,19.217082
+Georgia,Logistic,primary,0.25,Sex or gender | F,950,901,4803,83,66,45,17.280866
+Georgia,Logistic,primary,0.25,Sex or gender | M,6857,6316,32336,709,565,400,21.926027
+Georgia,Logistic,stress_magnitude,0.25,overall,7807,7153,27112,1321,1058,843,48.723812
+Georgia,Logistic,stress_pair,0.25,overall,7807,4579,7431,98,70,98,13.187996
+Georgia,Logistic,primary,0.15,overall,7807,7217,37139,559,475,328,15.051563
+Georgia,Logistic,stress_magnitude,0.15,overall,7807,7153,27112,891,748,598,32.863677
+Georgia,Logistic,stress_pair,0.15,overall,7807,4579,7431,69,62,69,9.2854259
+Georgia,Logistic,primary,0.35,overall,7807,7217,37139,893,855,480,24.044805
+Georgia,Logistic,stress_magnitude,0.35,overall,7807,7153,27112,1473,1326,881,54.330186
+Georgia,Logistic,stress_pair,0.35,overall,7807,4579,7431,115,116,115,15.47571
+Georgia,Shallow tree,primary,0.25,overall,7807,7217,37139,547,534,547,14.728453
+Georgia,Shallow tree,primary,0.25,Race | BLACK,4534,4208,21684,347,332,347,16.002583
+Georgia,Shallow tree,primary,0.25,Race | WHITE,3273,3009,15455,200,202,200,12.940796
+Georgia,Shallow tree,primary,0.25,Sex or gender | F,950,901,4803,51,54,51,10.618364
+Georgia,Shallow tree,primary,0.25,Sex or gender | M,6857,6316,32336,496,480,496,15.338941
+Georgia,Shallow tree,stress_magnitude,0.25,overall,7807,7153,27112,1017,985,1017,37.511065
+Georgia,Shallow tree,stress_pair,0.25,overall,7807,4579,7431,339,408,339,45.619701
+Georgia,Shallow tree,primary,0.15,overall,7807,7217,37139,443,493,443,11.928162
+Georgia,Shallow tree,stress_magnitude,0.15,overall,7807,7153,27112,852,927,852,31.425199
+Georgia,Shallow tree,stress_pair,0.15,overall,7807,4579,7431,244,348,244,32.835419
+Georgia,Shallow tree,primary,0.35,overall,7807,7217,37139,654,600,654,17.609521
+Georgia,Shallow tree,stress_magnitude,0.35,overall,7807,7153,27112,1126,1045,1126,41.531425
+Georgia,Shallow tree,stress_pair,0.35,overall,7807,4579,7431,416,438,416,55.981698
+Georgia,XGBoost,primary,0.25,overall,7807,7217,37139,804,784,504,21.648402
+Georgia,XGBoost,primary,0.25,Race | BLACK,4534,4208,21684,524,480,323,24.165283
+Georgia,XGBoost,primary,0.25,Race | WHITE,3273,3009,15455,280,304,181,18.117114
+Georgia,XGBoost,primary,0.25,Sex or gender | F,950,901,4803,66,82,41,13.741412
+Georgia,XGBoost,primary,0.25,Sex or gender | M,6857,6316,32336,738,702,463,22.82286
+Georgia,XGBoost,stress_magnitude,0.25,overall,7807,7153,27112,1178,1108,759,43.449395
+Georgia,XGBoost,stress_pair,0.25,overall,7807,4579,7431,153,208,139,20.589423
+Georgia,XGBoost,primary,0.15,overall,7807,7217,37139,600,606,408,16.155524
+Georgia,XGBoost,stress_magnitude,0.15,overall,7807,7153,27112,941,831,686,34.707878
+Georgia,XGBoost,stress_pair,0.15,overall,7807,4579,7431,139,187,131,18.705423
+Georgia,XGBoost,primary,0.35,overall,7807,7217,37139,962,885,589,25.90269
+Georgia,XGBoost,stress_magnitude,0.35,overall,7807,7153,27112,1342,1267,865,49.498377
+Georgia,XGBoost,stress_pair,0.35,overall,7807,4579,7431,188,295,171,25.299421

@@ -1,0 +1,45 @@
+cohort,model,params,mean_test_score,std_test_score,rank_test_score
+Broward,Logistic,"{""model__C"": 0.05}",0.7261649999915687,0.01178197842481757,4
+Broward,Logistic,"{""model__C"": 0.2}",0.7263887642376211,0.011871343227924172,1
+Broward,Logistic,"{""model__C"": 1.0}",0.7263571054708411,0.01185447418519982,2
+Broward,Logistic,"{""model__C"": 5.0}",0.7263253585905709,0.01187855048810306,3
+Broward,Shallow tree,"{""model__max_depth"": 2, ""model__min_samples_leaf"": 30}",0.6677531536311428,0.019769397426207626,4
+Broward,Shallow tree,"{""model__max_depth"": 2, ""model__min_samples_leaf"": 75}",0.6677531536311428,0.019769397426207626,4
+Broward,Shallow tree,"{""model__max_depth"": 2, ""model__min_samples_leaf"": 150}",0.6677531536311428,0.019769397426207626,4
+Broward,Shallow tree,"{""model__max_depth"": 3, ""model__min_samples_leaf"": 30}",0.6993924560129077,0.020197437384824348,2
+Broward,Shallow tree,"{""model__max_depth"": 3, ""model__min_samples_leaf"": 75}",0.6991623630236029,0.02030710860149275,3
+Broward,Shallow tree,"{""model__max_depth"": 3, ""model__min_samples_leaf"": 150}",0.7004632206905173,0.019235570345228555,1
+Broward,XGBoost,"{""model__max_depth"": 2, ""model__min_child_weight"": 5, ""model__n_estimators"": 65}",0.7301015870961078,0.017999979302616674,1
+Broward,XGBoost,"{""model__max_depth"": 2, ""model__min_child_weight"": 5, ""model__n_estimators"": 110}",0.7297343490332143,0.017885912879279268,4
+Broward,XGBoost,"{""model__max_depth"": 2, ""model__min_child_weight"": 15, ""model__n_estimators"": 65}",0.7299297751968401,0.017236424562161935,2
+Broward,XGBoost,"{""model__max_depth"": 2, ""model__min_child_weight"": 15, ""model__n_estimators"": 110}",0.7297567445264245,0.017613660885430087,3
+Broward,XGBoost,"{""model__max_depth"": 3, ""model__min_child_weight"": 5, ""model__n_estimators"": 65}",0.7291323068476666,0.018017917670451102,5
+Broward,XGBoost,"{""model__max_depth"": 3, ""model__min_child_weight"": 5, ""model__n_estimators"": 110}",0.727097957322416,0.01775682825152128,10
+Broward,XGBoost,"{""model__max_depth"": 3, ""model__min_child_weight"": 15, ""model__n_estimators"": 65}",0.7290596823172686,0.017582704450334146,6
+Broward,XGBoost,"{""model__max_depth"": 3, ""model__min_child_weight"": 15, ""model__n_estimators"": 110}",0.7278842789501453,0.017900746481745843,7
+Broward,XGBoost,"{""model__max_depth"": 4, ""model__min_child_weight"": 5, ""model__n_estimators"": 65}",0.7276675487202037,0.017358540957925737,9
+Broward,XGBoost,"{""model__max_depth"": 4, ""model__min_child_weight"": 5, ""model__n_estimators"": 110}",0.7248895806968184,0.01791565559063619,12
+Broward,XGBoost,"{""model__max_depth"": 4, ""model__min_child_weight"": 15, ""model__n_estimators"": 65}",0.727841156847323,0.017560508653269087,8
+Broward,XGBoost,"{""model__max_depth"": 4, ""model__min_child_weight"": 15, ""model__n_estimators"": 110}",0.7251833905366313,0.01829914771711262,11
+Georgia,Logistic,"{""model__C"": 0.05}",0.6948601658235122,0.012405058386633515,1
+Georgia,Logistic,"{""model__C"": 0.2}",0.6948397135152165,0.012389789878779395,2
+Georgia,Logistic,"{""model__C"": 1.0}",0.6948286000148652,0.012366027240024448,3
+Georgia,Logistic,"{""model__C"": 5.0}",0.6948245480794519,0.012362979870365306,4
+Georgia,Shallow tree,"{""model__max_depth"": 2, ""model__min_samples_leaf"": 30}",0.627542337586082,0.011061660029930599,4
+Georgia,Shallow tree,"{""model__max_depth"": 2, ""model__min_samples_leaf"": 75}",0.627542337586082,0.011061660029930599,4
+Georgia,Shallow tree,"{""model__max_depth"": 2, ""model__min_samples_leaf"": 150}",0.627542337586082,0.011061660029930599,4
+Georgia,Shallow tree,"{""model__max_depth"": 3, ""model__min_samples_leaf"": 30}",0.6592715874025359,0.010847479599398264,1
+Georgia,Shallow tree,"{""model__max_depth"": 3, ""model__min_samples_leaf"": 75}",0.6592715874025359,0.010847479599398264,1
+Georgia,Shallow tree,"{""model__max_depth"": 3, ""model__min_samples_leaf"": 150}",0.6592715874025359,0.010847479599398264,1
+Georgia,XGBoost,"{""model__max_depth"": 2, ""model__min_child_weight"": 5, ""model__n_estimators"": 65}",0.6974529225149602,0.011420974262183284,10
+Georgia,XGBoost,"{""model__max_depth"": 2, ""model__min_child_weight"": 5, ""model__n_estimators"": 110}",0.6990262947818658,0.011527891917943909,4
+Georgia,XGBoost,"{""model__max_depth"": 2, ""model__min_child_weight"": 15, ""model__n_estimators"": 65}",0.6975008377016451,0.011422477313722592,9
+Georgia,XGBoost,"{""model__max_depth"": 2, ""model__min_child_weight"": 15, ""model__n_estimators"": 110}",0.6990794552192335,0.011417098138422533,3
+Georgia,XGBoost,"{""model__max_depth"": 3, ""model__min_child_weight"": 5, ""model__n_estimators"": 65}",0.6990205399418584,0.010613608844374652,5
+Georgia,XGBoost,"{""model__max_depth"": 3, ""model__min_child_weight"": 5, ""model__n_estimators"": 110}",0.6995590996531853,0.010670725769126574,1
+Georgia,XGBoost,"{""model__max_depth"": 3, ""model__min_child_weight"": 15, ""model__n_estimators"": 65}",0.6988322927253574,0.010637211852285342,6
+Georgia,XGBoost,"{""model__max_depth"": 3, ""model__min_child_weight"": 15, ""model__n_estimators"": 110}",0.6991462346557554,0.011206098307421168,2
+Georgia,XGBoost,"{""model__max_depth"": 4, ""model__min_child_weight"": 5, ""model__n_estimators"": 65}",0.6985444855090364,0.01057564562700981,7
+Georgia,XGBoost,"{""model__max_depth"": 4, ""model__min_child_weight"": 5, ""model__n_estimators"": 110}",0.6971576332417067,0.010111450710487389,11
+Georgia,XGBoost,"{""model__max_depth"": 4, ""model__min_child_weight"": 15, ""model__n_estimators"": 65}",0.6984133973002893,0.010699110009469754,8
+Georgia,XGBoost,"{""model__max_depth"": 4, ""model__min_child_weight"": 15, ""model__n_estimators"": 110}",0.6970853622350391,0.010809827659035076,12

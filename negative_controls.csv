@@ -1,0 +1,19 @@
+cohort,model,flag_rate_target,people,unchanged_flagged_people,flags_changed,max_absolute_score_change
+Broward,Logistic,0.25,1543,370,0,0
+Broward,Logistic,0.15,1543,196,0,0
+Broward,Logistic,0.35,1543,545,0,0
+Broward,Shallow tree,0.25,1543,361,0,0
+Broward,Shallow tree,0.15,1543,212,0,0
+Broward,Shallow tree,0.35,1543,509,0,0
+Broward,XGBoost,0.25,1543,367,0,0
+Broward,XGBoost,0.15,1543,199,0,0
+Broward,XGBoost,0.35,1543,536,0,0
+Georgia,Logistic,0.25,7807,1989,0,0
+Georgia,Logistic,0.15,7807,1223,0,0
+Georgia,Logistic,0.35,7807,2827,0,0
+Georgia,Shallow tree,0.25,7807,2055,0,0
+Georgia,Shallow tree,0.15,7807,1233,0,0
+Georgia,Shallow tree,0.35,7807,2844,0,0
+Georgia,XGBoost,0.25,7807,2108,0,0
+Georgia,XGBoost,0.15,7807,1291,0,0
+Georgia,XGBoost,0.35,7807,2772,0,0
